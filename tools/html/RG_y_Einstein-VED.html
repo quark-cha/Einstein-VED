@@ -1,0 +1,138 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {{ box-sizing: border-box; }}
+body {{
+    font-family: "DejaVu Sans", "Noto Sans", "Arial", sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}}
+.container {{
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 15mm;
+}}
+img {{
+    max-width: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    display: block;
+    margin: 1em auto;
+}}
+pre {{
+    background: #f6f8fa;
+    padding: 10px;
+    border-radius: 6px;
+    overflow: auto;
+    max-width: 100%;
+}}
+code {{ font-family: monospace; }}
+table {{
+    width: 100% !important;
+    max-width: 100% !important;
+    border-collapse: collapse;
+}}
+</style>
+<script>
+window.MathJax = {{
+  tex: {{
+    inlineMath: [['$', '$'], ['\(', '\)']],
+    displayMath: [['$$', '$$'], ['\[', '\]']]
+  }},
+  svg: {{ fontCache: 'global' }},
+  options: {{
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }}
+}};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+<div class="container">
+<h1>Relatividad Holográfica Determinista (Versión Extendida)</h1>
+<h2>1. Idea central</h2>
+<p>La <strong>constante gravitacional \(G\)</strong> puede ser reemplazada por un <strong>acoplamiento holográfico exacto</strong> \(g_\text{hol}\), derivable de principios holográficos:</p>
+<ul>
+<li>Resuelve las ecuaciones de Einstein de forma <strong>determinista</strong>.  </li>
+<li>Elimina parámetros empíricos.  </li>
+<li>Integra la <strong>masa como longitud de onda</strong> \(\lambda_h\), uniendo gravedad y cuántica.</li>
+</ul>
+<hr />
+<h2>2. Definiciones fundamentales</h2>
+<ol>
+<li><strong>Longitud asociada a la masa:</strong></li>
+</ol>
+<p>\[\lambda_h = \frac{h}{M c} \quad \Rightarrow \quad M = \frac{h}{\lambda_h c}.\]</p>
+<ol>
+<li><strong>Gravedad holográfica exacta:</strong></li>
+</ol>
+<p>\[g_\text{hol} = \alpha \frac{\hbar c}{\ell^2}\]</p>
+<p>donde:<br />
+- \(\ell\) = longitud holográfica.<br />
+- \(\alpha\) = factor numérico puro.  </p>
+<ol>
+<li><strong>Ecuación de Einstein determinista:</strong></li>
+</ol>
+<p>\[G_{\mu\nu} = \frac{8 \pi g_\text{hol}}{c^4} T_{\mu\nu} = \frac{8 \pi \alpha \hbar}{c^3 \ell^2} T_{\mu\nu}.\]</p>
+<blockquote>
+<p>Ahora \(G_{\mu\nu}\) está completamente determinado por \(T_{\mu\nu}\) y \(g_\text{hol}\), sin parámetros experimentales.</p>
+</blockquote>
+<hr />
+<h2>3. Métrica de Schwarzschild holográfica</h2>
+<p>Radio gravitacional exacto:</p>
+<p>\[r_s^\text{hol} = \frac{2 g_\text{hol} M}{c^2} = \frac{2 \alpha \hbar}{c^2 \ell^2} \cdot \frac{h}{\lambda_h c} = \frac{\alpha h^2}{\pi \ell^2 c^3 \lambda_h}.\]</p>
+<p>Métrica:</p>
+<p>\[ds^2 = -\left(1 - \frac{\alpha h^2}{\pi \ell^2 c^3 \lambda_h r}\right)c^2 dt^2 + \left(1 - \frac{\alpha h^2}{\pi \ell^2 c^3 \lambda_h r}\right)^{-1} dr^2 + r^2 d\Omega^2\]</p>
+<blockquote>
+<p>Todo se expresa en términos de <strong>constantes fundamentales, longitud holográfica \(\ell\), longitud de onda \(\lambda_h\) y \(\alpha\)</strong>.</p>
+</blockquote>
+<hr />
+<h2>4. Cosmología holográfica determinista (FLRW)</h2>
+<p>Ecuación de Friedmann:</p>
+<p>\[\left(\frac{\dot a}{a}\right)^2 + \frac{k c^2}{a^2} = \frac{8 \pi g_\text{hol}}{3 c^4} \rho + \frac{\Lambda}{3} = \frac{8 \pi \alpha \hbar}{3 c^3 \ell^2} \rho + \frac{\Lambda}{3}.\]</p>
+<p>Si la densidad \(\rho\) se escribe en términos de longitudes de onda de las partículas:</p>
+<p>\[\rho = \sum_i \frac{h}{\lambda_{h,i} c} / V\]</p>
+<p>la cosmología también se vuelve <strong>determinista y exacta</strong>.</p>
+<hr />
+<h2>5. Tensores y flujo holográfico</h2>
+<ol>
+<li><strong>Tensor energía-momento \(T_{\mu\nu}\):</strong> definido por las masas como ondas \(\lambda_h\).  </li>
+<li><strong>Tensor de Einstein \(G_{\mu\nu}\):</strong> calculado exactamente usando \(g_\text{hol}\).  </li>
+<li><strong>Curvatura \(R_{\mu\nu}, R\):</strong> determinada a partir de \(G_{\mu\nu}\).  </li>
+<li><strong>Geometría exacta:</strong> la métrica del espacio-tiempo surge de manera completamente derivable.</li>
+</ol>
+<hr />
+<h2>6. Concepto de masa como onda</h2>
+<ul>
+<li>Cada masa se representa por su <strong>longitud de onda \(\lambda_h\)</strong>.  </li>
+<li>Esto convierte la gravedad en un <strong>fenómeno emergente de información</strong>.  </li>
+<li>Permite que \(T_{\mu\nu}\) y \(G_{\mu\nu}\) se calculen <strong>exactamente</strong>.</li>
+</ul>
+<hr />
+<h2>7. Diagrama conceptual (Mermaid)</h2>
+<p>```mermaid
+flowchart LR
+    A[λ_h: Longitud de onda de la masa] --&gt; B[T_{μν}: Tensor energía-momento]
+    C[ℓ: Longitud holográfica] --&gt; D[g_hol: Gravedad holográfica exacta]
+    B --&gt; E[G_{μν}: Tensor de Einstein]
+    D --&gt; E
+    E --&gt; F[Curvatura del espacio-tiempo]
+    F --&gt; G[Geometría exacta del espacio]</p>
+<pre><code>style A fill:#f9f,stroke:#333,stroke-width:2px
+style B fill:#9f9,stroke:#333,stroke-width:2px
+style C fill:#ff9,stroke:#333,stroke-width:2px
+style D fill:#9ff,stroke:#333,stroke-width:2px
+style E fill:#f99,stroke:#333,stroke-width:2px
+style F fill:#ccf,stroke:#333,stroke-width:2px
+style G fill:#ffc,stroke:#333,stroke-width:2px
+</code></pre>
+</div>
+</body>
+</html>

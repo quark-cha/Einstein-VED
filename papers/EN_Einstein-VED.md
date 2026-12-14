@@ -4,10 +4,10 @@ Independent Researcher | Foundations of Physics
 Academic email: quark-cha@estradad.es 
 ORCID: 0000-0001-9942-1021 Personal website: https://estradad.es/teorias  
 ©Víctor Estrada Díaz– 2023 This work is licensed under a Creative Commons  
-Attribution 4.0 International License (CC BY 4.0).  
+Attribution 4.0 International License $CC BY 4.0$.  
 
 # Reconciliation of Quantum Mechanics with Einstein's Relativity
-"This work starts from the conviction that Einstein was right to question the probabilistic interpretation of quantum mechanics as a fundamental property of nature. By demonstrating that quantum phenomena can be described through relativistic and non-hidden variables (λ) —where probability is no longer a physical entity, but a measure of epistemic ignorance— the contradictions with special relativity are eliminated.  
+"This work starts from the conviction that Einstein was right to question the probabilistic interpretation of quantum mechanics as a fundamental property of nature. By demonstrating that quantum phenomena can be described through relativistic and non-hidden variables $λ$ —where probability is no longer a physical entity, but a measure of epistemic ignorance— the contradictions with special relativity are eliminated.  
 
 If adopted, this framework would finally reconcile Einstein's relativistic world with the quantum domain, resolving paradoxes such as entanglement without action at a distance and the instantaneous collapse of the wave function. Gaia astrometric data supports this view, revealing dynamic anomalies that standard models cannot explain.  
 
@@ -17,11 +17,11 @@ Beyond resolving theoretical debates, this proposal opens a new panorama for phy
 
 **Figure 1: space-time**
 
-![Geometric figure of space-time deduced by the author from Lorentz equations. Applying this graph we can see that two entangled particles on antipodal points of a spherical wavefront. From the external frame they appear separated, but in their own space-time they share the same point of origin. dt′ (dm to distinguish from dt) tends to zero, and t = t₀ + 0.](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Geometric figure of space-time deduced by the author from Lorentz equations. Applying this graph we can see that two entangled particles on antipodal points of a spherical wavefront. From the external frame they appear separated, but in their own space-time they share the same point of origin. dt′ $dm to distinguish from dt$ tends to zero, and t = t₀ + 0.$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 **Description for blind people:**
 
-This figure represents an original geometric deduction of space-time performed by the author from Lorentz equations, first published in the year 2000 and maintained until today (2025).
+This figure represents an original geometric deduction of space-time performed by the author from Lorentz equations, first published in the year 2000 and maintained until today $2025$.
 
 It is crucial because it defines space-time at the differential level in the four dimensions —three spatial and one temporal— and is applicable to any point in the universe. From the diagram it can be observed that two entangled particles located at opposite positions on a spherical wavefront share their proper time. From an external perspective, they appear separated by a great distance. However, in their own frame of reference, both share the same point of origin and the same temporal instant.
 
@@ -29,7 +29,7 @@ The mathematical relationship that expresses this is **dt′ → 0** and **t = t
 
 In fact, we are already measuring space-time in compatible units when we define the meter as the distance light travels in a vacuum during a fraction of a second. So, if we use the second as a temporal unit, why not use the "light-second" as a spatial unit? This unit coherence reveals that space and time are not independent, and that their entanglement gives rise to phenomena such as superposition, quantum entanglement, space-time uncertainty, and the reconciliation between Einstein's relativity and quantum mechanics.
 
-The figure also allows observing the trigonometric relationship between the differentials: the hypotenuse is **dt**, the legs are **ds** (space) and **dm** or **dt′** (proper time of the observed). On a wavefront where **c = 1**, it holds that **ds/dt = 1**, therefore **ds = dt**, which implies that all particles —even those situated at antipodal points— share the same instant: **t = t₀ + dm = t₀**. They share a proper space-time: **t₀, e₀**.
+The figure also allows observing the trigonometric relationship between the differentials: the hypotenuse is **dt**, the legs are **ds** $space$ and **dm** or **dt′** $proper time of the observed$. On a wavefront where **c = 1**, it holds that **ds/dt = 1**, therefore **ds = dt**, which implies that all particles —even those situated at antipodal points— share the same instant: **t = t₀ + dm = t₀**. They share a proper space-time: **t₀, e₀**.
 
 From this figure, multiple implications are deduced:
 - The fusion of space and time as non-independent entities.
@@ -39,7 +39,7 @@ From this figure, multiple implications are deduced:
 - The understanding of extreme states as complementary dualities: space-time, matter-energy, observer-observed.
 - And an even more ambitious implication which is to establish that everything observed in the universe arises from the properties of time, affirming that space itself arises from the differential separation of the flow between two distinct points in space.
 
-The reader can observe the trigonometric relationship between the differentials: the hypotenuse is **dt**, the legs are **ds** (space) and **dm** or **dt′** (proper time of the observed). On a wavefront where **c = 1**, it holds that **ds/dt = 1**, therefore **ds = dt**, which implies that all particles —even those situated at antipodal points— share the same instant: **t = t₀ + dm = t₀**. They share a proper space-time: **t₀, e₀**.
+The reader can observe the trigonometric relationship between the differentials: the hypotenuse is **dt**, the legs are **ds** $space$ and **dm** or **dt′** $proper time of the observed$. On a wavefront where **c = 1**, it holds that **ds/dt = 1**, therefore **ds = dt**, which implies that all particles —even those situated at antipodal points— share the same instant: **t = t₀ + dm = t₀**. They share a proper space-time: **t₀, e₀**.
 
 ## A universal non-negotiable principle: No privileged observer
 We establish as a starting point the following principle, compatible with special relativity:  
@@ -58,20 +58,20 @@ Both carry autonomous measurement and analysis systems, which will act according
 
 The environment is considered closed: the spacecraft receive no external signals, emit no information during the experiment, and the systems are designed not to share data between them until the experiment has concluded. A and B cannot observe the exterior nor communicate with each other while in motion.  
 
-![Two alien spacecraft facing each other in the vacuum of space. One is piloted by a human visible in the cockpit; the other, slightly different, appears empty. Both are suspended in perfect symmetry, without external references indicating which will initiate the relativistic journey.](https://estradad.es/teorias/img/espacio/two-alien-spacecraft.png)
+!$$Two alien spacecraft facing each other in the vacuum of space. One is piloted by a human visible in the cockpit; the other, slightly different, appears empty. Both are suspended in perfect symmetry, without external references indicating which will initiate the relativistic journey.$$$https://estradad.es/teorias/img/espacio/two-alien-spacecraft.png$
 
 **Extended description for blind people:**
 
 The image shows two alien spacecraft with saucer shapes suspended in deep space. The spacecraft on the left has a transparent dome where a human pilot is clearly visible, with a concentrated expression. The spacecraft on the right is similar but slightly different, with no visible pilot. Both are facing each other, floating in perfect symmetry, without stars, planets, or background to indicate which will move. The scene represents a relativistic dilemma: without external references, it cannot be determined which of the two will initiate the journey or who is moving away from whom. The ambiguity is total, and causality is suspended.
 
 ### Initial situation
-From the midpoint between both spacecraft, a pair of entangled particles (e.g., photons with opposite polarization) is emitted, traveling in opposite directions: one towards A and the other towards B.  
+From the midpoint between both spacecraft, a pair of entangled particles $e.g., photons with opposite polarization$ is emitted, traveling in opposite directions: one towards A and the other towards B.  
 
 The automated devices of both spacecraft are programmed to perform a specific measurement on the received particle —for example, measuring its polarization relative to a determined axis— and store the result locally.
 
 ### Figure 2: Relativistic symmetry between two spacecraft
 
-![Two alien spacecraft facing each other in perfect symmetry. One is piloted by a human visible in the cockpit; the other, slightly different, appears autonomous. From the center, a pair of entangled particles is emitted traveling towards each spacecraft. There are no external references allowing to know which will initiate the relativistic journey.](https://estradad.es/teorias/img/espacio/naves-1.png)
+!$$Two alien spacecraft facing each other in perfect symmetry. One is piloted by a human visible in the cockpit; the other, slightly different, appears autonomous. From the center, a pair of entangled particles is emitted traveling towards each spacecraft. There are no external references allowing to know which will initiate the relativistic journey.$$$https://estradad.es/teorias/img/espacio/naves-1.png$
 
 **Description for blind people:**
 
@@ -127,20 +127,20 @@ This observation is of supreme importance, as it forces us to ask:
 - How is the "collapse" coordinated between A and B if both can claim to have been the first to perform their measurement, depending on the frame used?  
 - Does the universe have a hidden hierarchy of observers, contrary to what relativistic physics postulates?  
 
-The mere fact that the quantum formalism allows (and in some cases requires) such contradictions shows that the problem is not physical, but epistemological.  
+The mere fact that the quantum formalism allows $and in some cases requires$ such contradictions shows that the problem is not physical, but epistemological.  
 
 Quantum mechanics inconsistently mixes the observer's knowledge with the physical evolution of the system, creating paradoxes that cannot be resolved without violating some fundamental principle.  
 
 As we will see later, this structural ambiguity cannot be saved with more sophisticated interpretations or formal adjustments. A foundational revision is necessary, clearly distinguishing between:  
-- What the system is (ontology), and  
-- What the observer knows or ignores (epistemology).  
+- What the system is $ontology$, and  
+- What the observer knows or ignores $epistemology$.  
 
 ---
 
 ### Reunion: observer B returns
 After a period of separation, observer B —located in an automated spacecraft and initially in relative motion with respect to A— returns to the point of origin. This return can be seen as a symmetric trajectory, in which B accelerates, reverses, and coincides again with A.  
 
-At this point, A and B are again in direct contact and can compare their measurements, proper times, and observed (or unobserved) quantum states.  
+At this point, A and B are again in direct contact and can compare their measurements, proper times, and observed $or unobserved$ quantum states.  
 
 Here we introduce the key to the conflict between relativity and quantum mechanics:  
 **What happened to the shared quantum system while A and B were separated?**  
@@ -162,7 +162,7 @@ Any of these answers leads to serious contradictions:
 
 ### Reunion and quantum-relativistic conflict
 
-![Two spacecraft facing each other in perfect symmetry. One is piloted by a human; the other appears autonomous. A parabolic arrow represents the return journey of observer B. In the center, two entangled waves symbolize the shared quantum system. Below, the question: "WHO COLLAPSED THE WAVE FUNCTION?"](https://estradad.es/teorias/img/espacio/naves-2.png)
+!$$Two spacecraft facing each other in perfect symmetry. One is piloted by a human; the other appears autonomous. A parabolic arrow represents the return journey of observer B. In the center, two entangled waves symbolize the shared quantum system. Below, the question: "WHO COLLAPSED THE WAVE FUNCTION?"$$$https://estradad.es/teorias/img/espacio/naves-2.png$
 
 **Description for blind people:**
 
@@ -178,7 +178,7 @@ The image illustrates the fundamental dilemma between relativity and quantum mec
 The thought experiment of the two automated spacecraft highlights that the probabilistic interpretation of quantum mechanics inevitably leads to irresolvable conflicts with special relativity.  
 
 Specifically:  
-1. It introduces a privileged observer (the one who measures first), contradicting relativity.  
+1. It introduces a privileged observer $the one who measures first$, contradicting relativity.  
 2. It makes the physical reality of a system depend on the information available to an observer, confusing epistemology with ontology.  
 3. It implies instantaneous action at a distance to explain correlations, violating relativistic causality.  
 
@@ -284,7 +284,7 @@ The function f, introduced in this work, can offer a formal tool to model that c
 ## General conclusion
 This work argues that:
 - Quantum mechanics, in its standard interpretation, is incompatible with Einstein's relativity because it grants the observer a privileged role and mixes epistemology with ontology.
-- Quantum paradoxes (collapse, entanglement, action at a distance) dissolve when it is recognized that probability is not a physical property, but a valid tool while ignorance exists.
+- Quantum paradoxes $collapse, entanglement, action at a distance$ dissolve when it is recognized that probability is not a physical property, but a valid tool while ignorance exists.
 - The key is not to postulate hidden variables, but to understand that each event in space-time causally defines its future from the observer's frame.
 - This approach is coherent with relativity, preserves local causality, and allows reinterpreting astrophysical phenomena without resorting to hypothetical entities.
 - In particular, models like dark matter, MOND or ΛCDM are revealed as conceptually wrong: they do not contemplate the propagation time of the gravitational force, which at galactic scales can be thousands or hundreds of thousands of years.
@@ -309,13 +309,13 @@ The path is not traced. It is being traced, event by event, by each observer who
 ---
 
 **References**  
-1. Einstein, A., Podolsky, B., & Rosen, N. (1935). *Can quantum-mechanical description of physical reality be considered complete?* Physical Review, 47(10), 777.  
-2. Bell, J. S. (1964). *On the Einstein Podolsky Rosen paradox.* Physics Physique Физика, 1(3), 195–200.  
-3. Gaia Collaboration (2022). *Gaia Data Release 3.* Astronomy & Astrophysics.  
+1. Einstein, A., Podolsky, B., & Rosen, N. $1935$. *Can quantum-mechanical description of physical reality be considered complete?* Physical Review, 47$10$, 777.  
+2. Bell, J. S. $1964$. *On the Einstein Podolsky Rosen paradox.* Physics Physique Физика, 1$3$, 195–200.  
+3. Gaia Collaboration $2022$. *Gaia Data Release 3.* Astronomy & Astrophysics.  
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)# VED Theory: Deterministic Explanation of Quantum Entanglement
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$# VED Theory: Deterministic Explanation of Quantum Entanglement
 
 **Author:** Víctor Estrada Díaz  
 **Date:** July 23, 2025  
@@ -331,10 +331,10 @@ The **VED Theory** I present proposes an explanation for quantum entanglement, d
 
 ## Figure 1: Geometric representation of space-time
 
-![Geometric figure of space-time](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Geometric figure of space-time$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 **Description for people with visual disabilities:**
-Triangular diagram showing the relationship between temporal and spatial differentials. The hypotenuse (dt) represents the observer's time, the vertical leg (dm) the observed object's time, and the horizontal leg (ds) the spatial separation. The mathematical relationship is $dt^2 = ds^2 + dm^2$.
+Triangular diagram showing the relationship between temporal and spatial differentials. The hypotenuse $dt$ represents the observer's time, the vertical leg $dm$ the observed object's time, and the horizontal leg $ds$ the spatial separation. The mathematical relationship is $dt^2 = ds^2 + dm^2$.
 
 ---
 
@@ -343,24 +343,24 @@ Triangular diagram showing the relationship between temporal and spatial differe
 Three differentials associated with space-time are defined:
 
 - **dt**: time flow in the observer
-- **dm**: time flow in the observed or mobile object ($dm = dt'$)
+- **dm**: time flow in the observed or mobile object $$dm = dt'$$
 - **ds**: flow of spatial separation between observer and observed
 
 Units are unified in seconds:
 - Time in **time-seconds**
 - Length in **length-seconds**
-- With $C = 1$ ($ds/dt = 1$)
+- With $C = 1$ $$ds/dt = 1$$
 
 ---
 
 ## Relation with Lorentz Equations
 
-For one-dimensional motion (only X coordinate):
+For one-dimensional motion $only X coordinate$:
 
 $$dt^2 = ds^2 + dm^2$$
 
 where:
-- **dm** = proper time of the mobile (observed)
+- **dm** = proper time of the mobile $observed$
 - **dm** is used instead of dt' to emphasize the geometric interpretation
 
 ---
@@ -391,7 +391,7 @@ Entanglement and superposition are interpreted as a relativistic consequence: pa
 - **dx, dy, dz**: spatial differentials
 
 In light-second units:
-$$dt^2 = (dx^2 + dy^2 + dz^2) + dm^2$$
+$$dt^2 = $dx^2 + dy^2 + dz^2$ + dm^2$$
 
 For one-dimensional motion:
 $$dt^2 = ds^2 + dm^2$$
@@ -407,7 +407,7 @@ $$ds^2 = dt^2 - dm^2$$
 ### Unification of units
 - Time in **seconds**
 - Length in **length-seconds**
-- $C = 1$ (no conversions needed)
+- $C = 1$ $no conversions needed$
 
 ### Geometric interpretation of Lorentz
 
@@ -450,7 +450,7 @@ $$dm^2 = dt^2 - dt^2 = 0 \Rightarrow dm \to 0$$
 
 $$t_{\text{proper}} = t_2 + dm = t_2$$
 
-## Conclusion (1): the **particle's time remains anchored**, simultaneous for all particles in the wavefront, while the observer measures normal intervals ($dt \neq 0$)
+## Conclusion $1$: the **particle's time remains anchored**, simultaneous for all particles in the wavefront, while the observer measures normal intervals $$dt \neq 0$$
 
 ---
 
@@ -462,7 +462,7 @@ $$t_{\text{proper}} = t_2 + dm = t_2$$
 
 ---
 
-## Conclusion (2)
+## Conclusion $2$
 
 1. **Time and space are not independent**; their relationship is determined by the intrinsic geometry of space-time
 2. **Differentials viewed from the observer** allow access to the mobile's proper space-time
@@ -475,7 +475,7 @@ $$t_{\text{proper}} = t_2 + dm = t_2$$
 
 ---
 
-![Space-time geometry graph](https://estradad.es/teorias/img/espacio/en_tiempo.gif)
+!$$Space-time geometry graph$$$https://estradad.es/teorias/img/espacio/en_tiempo.gif$
 
 **Accessible description for blind people:**
 This graph shows how the velocity of the observed system modifies the geometry of space-time from the observer's point of view. Two axes are represented: horizontal for space and vertical for time. At increasing speeds, the trajectory tilts toward the spatial axis, losing orthogonality with the temporal one. This tilt represents the interdependence between space and time.
@@ -500,36 +500,36 @@ The velocity $V = ds/dt$ implies that time and space are not independent. Whenev
 
 ## References
 
-- Estrada Díaz, Víctor (2000). *The Dimensions of Space*.  
-  [Available online](https://estradad.es/teorias/pdf/ES%20tiempo.pdf)
+- Estrada Díaz, Víctor $2000$. *The Dimensions of Space*.  
+  $$Available online$$$https://estradad.es/teorias/pdf/ES%20tiempo.pdf$
 
 ## Author and Links
 
 - **Author:** Víctor Estrada Díaz  
-- **ORCID:** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)  
-- **Zenodo:** [All works](https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22)  
-- **Website:** [estradad.es/catalogo.html](https://estradad.es/catalogo.html)  
-- **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)  
-- **Ethics:** [estradad.es/licencia.php](https://estradad.es/licencia.php)
+- **ORCID:** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$  
+- **Zenodo:** $$All works$$$https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22$  
+- **Website:** $$estradad.es/catalogo.html$$$https://estradad.es/catalogo.html$  
+- **License:** $$CC BY-SA 4.0$$$https://creativecommons.org/licenses/by-sa/4.0/$  
+- **Ethics:** $$estradad.es/licencia.php$$$https://estradad.es/licencia.php$
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)# COMPLETE ARGUMENTATION: EINSTEINIAN RECONCILIATION AND QUANTUM REFUTATION
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$# COMPLETE ARGUMENTATION: EINSTEINIAN RECONCILIATION AND QUANTUM REFUTATION
 **Author:** Víctor Estrada Díaz
 
 ---
 
 ## REFUTATION OF STANDARD QUANTUM MECHANICS
 ### Probability is ignorance, not physics
-_"Probability only makes sense when referring to incomplete knowledge. If the state of a system is known, there is no probability; there is certainty. QM treats superposition as physical reality, but this is a mistake: two observers (one informed, one ignorant) assign different probabilities to the same system. This demonstrates that probability describes the observer, not the system."_
-![Image of galaxies representing the large-scale structure of the universe](https://estradad.es/teorias/img/universo/galaxias.png)
+_"Probability only makes sense when referring to incomplete knowledge. If the state of a system is known, there is no probability; there is certainty. QM treats superposition as physical reality, but this is a mistake: two observers $one informed, one ignorant$ assign different probabilities to the same system. This demonstrates that probability describes the observer, not the system."_
+!$$Image of galaxies representing the large-scale structure of the universe$$$https://estradad.es/teorias/img/universo/galaxias.png$
 
 ### Collapse is an unnecessary patch
-_"The wave function collapse is introduced to restore a single reality after measurement. But this does not solve the problem: it relocates it. The real solution is that the state is not defined by so-called relativistic hidden variables (λ), since such variables do not exist; it is the space-time proper to the particles, since they remain in the original causal event (E₀). To measure is to reveal λ, not to collapse anything.
-It is simply a matter of having access to a proper time and space where the particles are, since their proper time does not flow from the origin (dt' → 0 when velocity → c).
+_"The wave function collapse is introduced to restore a single reality after measurement. But this does not solve the problem: it relocates it. The real solution is that the state is not defined by so-called relativistic hidden variables $λ$, since such variables do not exist; it is the space-time proper to the particles, since they remain in the original causal event $E₀$. To measure is to reveal λ, not to collapse anything.
+It is simply a matter of having access to a proper time and space where the particles are, since their proper time does not flow from the origin $dt' → 0 when velocity → c$.
 This makes particles accessible even if they are antipodal to the wave front."_
 
-![Diagram illustrating the geometry of space-time with the relationships between time, space, and mass differentials](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Diagram illustrating the geometry of space-time with the relationships between time, space, and mass differentials$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 ### Entanglement without action at a distance
 _"Quantum correlations are not 'spooky action': they are consequences of a common causal origin. When two particles become entangled at E₀, their λ states are already correlated. Measuring them with delays Δt = Δx/c, the correlations emerge without violating causality. Non-locality is an illusion of absolute simultaneity."_
@@ -540,7 +540,7 @@ _"Quantum correlations are not 'spooky action': they are consequences of a commo
 ### Time as the primordial field
 _"Space is a derived illusion: it arises from differences in temporal flows. The real metric is:
 `ds² = dt_obs² - dv_rel²`
-where dv_rel is the difference in temporal flow between points. Matter are vortices in the field τ = (τ_x, τ_y, τ_z), with mass `m ∝ ∮ τ·dl`."_
+where dv_rel is the difference in temporal flow between points. Matter are vortices in the field τ = $τ_x, τ_y, τ_z$, with mass `m ∝ ∮ τ·dl`."_
 
 ### Gravity = Temporal flow gradient
 _"Gravity is not the curvature of space-time, but a gradient in τ:
@@ -549,60 +549,60 @@ This explains gravitational time dilation without the need for general relativit
 
 ---
 
-## DEATH OF DARK MATTER (GAIA DATA)
+## DEATH OF DARK MATTER $GAIA DATA$
 ### Observational evidence
 _"Gaia DR3 data shows:
-- **Orbital velocity v ∝ r⁰·⁵** (positive radial acceleration).
-- **Velocity dispersion σ_v ∝ r** (increasing chaos with distance).
-This is incompatible with dark matter halos (which predict v = constant, σ_v = constant) and with MOND."_
-![Gaia DR3 plot showing the orbital velocity asymmetry between the northern and southern hemispheres of the galaxy as a function of distance](https://estradad.es/teorias/gaia_analisis/plots/velocidad_asimetria_norte_sur.png)
+- **Orbital velocity v ∝ r⁰·⁵** $positive radial acceleration$.
+- **Velocity dispersion σ_v ∝ r** $increasing chaos with distance$.
+This is incompatible with dark matter halos $which predict v = constant, σ_v = constant$ and with MOND."_
+!$$Gaia DR3 plot showing the orbital velocity asymmetry between the northern and southern hemispheres of the galaxy as a function of distance$$$https://estradad.es/teorias/gaia_analisis/plots/velocidad_asimetria_norte_sur.png$
 
 ### Explanation by gravitational delays
-_"Gravity propagates at c. At galactic scales (Δt = r/c ≈ 300,000 years for r = 30 kpc), this causes a disconnection between the central mass and the distant stars. Like a cosmic whip: the force arrives late, allowing the stars to accelerate freely."_
+_"Gravity propagates at c. At galactic scales $Δt = r/c ≈ 300,000 years for r = 30 kpc$, this causes a disconnection between the central mass and the distant stars. Like a cosmic whip: the force arrives late, allowing the stars to accelerate freely."_
 
 ### Ejection waves from black holes
-_"Graph analysis reveals concentric waves of stars emanating from Sagittarius A* (spaced ≈3 kpc apart). This indicates periodic matter ejections, refuting the Big Bang and primordial neutron nucleosynthesis."_
-![Plot showing concentric waves of stars radiating from the center of the Milky Way, according to Gaia data](https://estradad.es/teorias/gaia_analisis/plots/influencia%20de%20las%20estrellas%20grafo%20revela%20oleadas%20que%20parten%20del%20centro.png)
+_"Graph analysis reveals concentric waves of stars emanating from Sagittarius A* $spaced ≈3 kpc apart$. This indicates periodic matter ejections, refuting the Big Bang and primordial neutron nucleosynthesis."_
+!$$Plot showing concentric waves of stars radiating from the center of the Milky Way, according to Gaia data$$$https://estradad.es/teorias/gaia_analisis/plots/influencia%20de%20las%20estrellas%20grafo%20revela%20oleadas%20que%20parten%20del%20centro.png$
 
 ---
 
 ## ONTOLOGY OF THE SPACE-TIME BLOCK
 ### Reality of the past
-_"All instants t < t₀ are as real as t₀. If not, t₀ would not exist. This implies that Turing in 1936 is *right now* writing 'On Computable Numbers' at his coordinates (t_T, x_T). Death is an illusion of perspective: your loved ones live eternally in their time."_
+_"All instants t < t₀ are as real as t₀. If not, t₀ would not exist. This implies that Turing in 1936 is *right now* writing 'On Computable Numbers' at his coordinates $t_T, x_T$. Death is an illusion of perspective: your loved ones live eternally in their time."_
 
 ### Freedom and undefined future
-_"At t₀, the future (t > t₀) is undefined. This is not a limitation, but a cosmic design:
-- **Knowing the future** would make it immutable (determinism without freedom).
-- **Ignoring it** allows free choice (turning left/right defines new real futures).
-Thus, God gave us 'dice' (ignorance of the future) so that we may be free while the space-time block expands with our choices."_
+_"At t₀, the future $t > t₀$ is undefined. This is not a limitation, but a cosmic design:
+- **Knowing the future** would make it immutable $determinism without freedom$.
+- **Ignoring it** allows free choice $turning left/right defines new real futures$.
+Thus, God gave us 'dice' $ignorance of the future$ so that we may be free while the space-time block expands with our choices."_
 
 ### Final reconciliation with Einstein
-_"'God does not play dice' (outside the block, everything is deterministic), 'but gave them to us' (inside the block, ignorance of the future) 'so that we may play' (we exercise creative freedom). QM is reconciled with Einstein when we understand that probability is the price of freedom in a geometrically determined universe."_
+_"'God does not play dice' $outside the block, everything is deterministic$, 'but gave them to us' $inside the block, ignorance of the future$ 'so that we may play' $we exercise creative freedom$. QM is reconciled with Einstein when we understand that probability is the price of freedom in a geometrically determined universe."_
 
 ---
 
 ## REFERENCES AND DATA
-- **GitHub Repository:** [quark-cha/materia_oscura](https://github.com/quark-cha/materia_oscura)
-- **Gaia Data:** [Radial Velocities](https://estradad.es/teorias/gaia_analisis/)
-- **Documents:** [Complete Theories](https://estradad.es/teorias/)
+- **GitHub Repository:** $$quark-cha/materia_oscura$$$https://github.com/quark-cha/materia_oscura$
+- **Gaia Data:** $$Radial Velocities$$$https://estradad.es/teorias/gaia_analisis/$
+- **Documents:** $$Complete Theories$$$https://estradad.es/teorias/$
 
 ---
 
 ## Author and Links / Author and Links
 
 - **Author / Author:** Víctor Estrada Díaz
-- **ORCID:** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)
-- **Zenodo (all works via ORCID):** [All works on Zenodo](https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22)
-- **Website & Catalog / Website & Catalog:** [estradad.es/catalogo.html](https://estradad.es/catalogo.html)
-- **License / License:** [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)
-- **Ethics / Ethics:** [estradad.es/licencia.php](https://estradad.es/licencia.php)
+- **ORCID:** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$
+- **Zenodo $all works via ORCID$:** $$All works on Zenodo$$$https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22$
+- **Website & Catalog / Website & Catalog:** $$estradad.es/catalogo.html$$$https://estradad.es/catalogo.html$
+- **License / License:** $$Creative Commons Attribution-ShareAlike 4.0 International $CC BY-SA 4.0$$$$https://creativecommons.org/licenses/by-sa/4.0/$
+- **Ethics / Ethics:** $$estradad.es/licencia.php$$$https://estradad.es/licencia.php$
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)# Einstein-VED Theory: A Paradigm of Time, Space, and Probability
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$# Einstein-VED Theory: A Paradigm of Time, Space, and Probability
 
 **Author:** Víctor Estrada
 **Publications:**
-- [PDF Einstein-VED at estradad.es](https://estradad.es/teorias/pdf/ES_Teoria_Einstein_VED.pdf)
-- [Zenodo Einstein-VED](https://zenodo.org/records/16342597)
+- $$PDF Einstein-VED at estradad.es$$$https://estradad.es/teorias/pdf/ES_Teoria_Einstein_VED.pdf$
+- $$Zenodo Einstein-VED$$$https://zenodo.org/records/16342597$
 
 ---
 
@@ -615,29 +615,29 @@ Its goal is to **invite critical analysis and shared reasoning**, not to confron
 
 ## Proper Time and Wavefront
 
-- All particles generated in an event share an **initial proper time \(t_0\)**.
+- All particles generated in an event share an **initial proper time \$t_0\$**.
 - This defines a **shared proper space-time**, the basis of their correlations.
-- The existence of time is **independent of the observer**, although the relative flow may collapse (\(dt' \to 0\)).
-![Observer watching a wavefront](https://estradad.es/teorias/img/espacio/observandoelfondas.png)
-![Allegorical illustration of accessing the proper space-time of a traveling particle. In the center of the image is the silhouette of an observer, from behind, holding a magnifying glass. Through it, two particles with colored halos are seen: one red and one green. The particles remain in their original positions, but the magnifying glass reveals their shared correlation. Concentric waves expand from the observer and from the particles, representing wavefronts in space-time. The starry background and curved strokes suggest cosmic continuity. The image conveys that the observer does not alter the system, but rather accesses its internal causal structure, where entanglement ceases to be a paradox and becomes geometric coherence, because the observer is accessing the proper space-time of the particles, which by traveling at speed c are in a time t = t₀ + dt′ = t₀.](https://estradad.es/teorias/img/espacio/entrelazamientof.png)
+- The existence of time is **independent of the observer**, although the relative flow may collapse $\$dt' \to 0\$$.
+!$$Observer watching a wavefront$$$https://estradad.es/teorias/img/espacio/observandoelfondas.png$
+!$$Allegorical illustration of accessing the proper space-time of a traveling particle. In the center of the image is the silhouette of an observer, from behind, holding a magnifying glass. Through it, two particles with colored halos are seen: one red and one green. The particles remain in their original positions, but the magnifying glass reveals their shared correlation. Concentric waves expand from the observer and from the particles, representing wavefronts in space-time. The starry background and curved strokes suggest cosmic continuity. The image conveys that the observer does not alter the system, but rather accesses its internal causal structure, where entanglement ceases to be a paradox and becomes geometric coherence, because the observer is accessing the proper space-time of the particles, which by traveling at speed c are in a time t = t₀ + dt′ = t₀.$$$https://estradad.es/teorias/img/espacio/entrelazamientof.png$
 
 ---
 
 ## 3. Relative Flow and Velocity
 
-- **Independence of space and time** only exists if \(v=0\).
-- For any relative velocity \(v \neq 0\) (positive or negative):
+- **Independence of space and time** only exists if \$v=0\$.
+- For any relative velocity \$v \neq 0\$ $positive or negative$:
   - Time and space become intertwined → measuring one affects the other.
   - **Quantum indeterminacy** emerges as a geometric effect.
 
 - Fundamental metric:
-\[
+\$$
 ds^2 = dt^2 - dt'^2
-\]
+\$$
 
 - **Key image `ds_dt_dm`**: illustrates how the flow of time and spatial projection generate space-time separation:
 
-![Graph representing the relationship between the flow of time, spatial projection, and the space-time metric. Three components are shown: the time differential \(dt\), the relative time differential \(dt'\), and the metric \(ds\), which defines the geometric differential separation between events resulting from relative velocity. The lines and vectors illustrate how, when relative velocity exists between the observed system and the observer, proper time is projected onto space, generating an inclination in the trajectory. This inclination breaks the orthogonality between space and time, revealing their interdependence. The graph shows that quantum indeterminacy does not arise from physical chance, but from the geometry of shared space-time.](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Graph representing the relationship between the flow of time, spatial projection, and the space-time metric. Three components are shown: the time differential \$dt\$, the relative time differential \$dt'\$, and the metric \$ds\$, which defines the geometric differential separation between events resulting from relative velocity. The lines and vectors illustrate how, when relative velocity exists between the observed system and the observer, proper time is projected onto space, generating an inclination in the trajectory. This inclination breaks the orthogonality between space and time, revealing their interdependence. The graph shows that quantum indeterminacy does not arise from physical chance, but from the geometry of shared space-time.$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 ---
 
@@ -651,7 +651,7 @@ ds^2 = dt^2 - dt'^2
 ## 5. Indeterminism and Free Will
 
 - Indeterminism appears **within space-time**, because the future is unknown.
-- The function \(f\) limits the influence of future events on the present.
+- The function \$f\$ limits the influence of future events on the present.
 - This allows for **free will**, while the universe viewed from outside is **deterministic**.
 
 ---
@@ -659,12 +659,12 @@ ds^2 = dt^2 - dt'^2
 ## 6. Connection with Relativity
 
 - Lorentzian geometry: space and time are projected according to velocity:
-  - \(v = 0\) → perfect orthogonality
-  - \(v > 0\) → time tilts relative to space
-  - \(v = c\) → time is "plasmated" into space
+  - \$v = 0\$ → perfect orthogonality
+  - \$v > 0\$ → time tilts relative to space
+  - \$v = c\$ → time is "plasmated" into space
 - The Lorentz formulas and the Pythagorean relation emerge **naturally from the geometry** of space-time.
 
-![Relativity and Relative Flow](https://estradad.es/teorias/img/espacio/entrelazamiento_causal.png)
+!$$Relativity and Relative Flow$$$https://estradad.es/teorias/img/espacio/entrelazamiento_causal.png$
 
 ---
 
@@ -681,7 +681,7 @@ ds^2 = dt^2 - dt'^2
 
 This work builds on previous ideas documented in:
 
-- Víctor Estrada, *Dimensions of Space*, Zenodo, [https://zenodo.org/records/16342597](https://zenodo.org/records/16342597)
+- Víctor Estrada, *Dimensions of Space*, Zenodo, $$https://zenodo.org/records/16342597$$$https://zenodo.org/records/16342597$
   - Included so readers can explore the original ideas that gave rise to the Einstein-VED theory.
 
 ---
@@ -689,15 +689,15 @@ This work builds on previous ideas documented in:
 ## Author and Links
 
 - **Author:** Víctor Estrada Díaz
-- **ORCID:** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)
-- **Zenodo:** [All works](https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22)
-- **Website:** [estradad.es/catalogo.html](https://estradad.es/catalogo.html)
-- **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-- **Ethics:** [estradad.es/licencia.php](https://estradad.es/licencia.php)
+- **ORCID:** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$
+- **Zenodo:** $$All works$$$https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22$
+- **Website:** $$estradad.es/catalogo.html$$$https://estradad.es/catalogo.html$
+- **License:** $$CC BY-SA 4.0$$$https://creativecommons.org/licenses/by-sa/4.0/$
+- **Ethics:** $$estradad.es/licencia.php$$$https://estradad.es/licencia.php$
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)# COMPLETE ARGUMENTATION: EINSTEINIAN RECONCILIATION AND QUANTUM REFUTATION
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$# COMPLETE ARGUMENTATION: EINSTEINIAN RECONCILIATION AND QUANTUM REFUTATION
 **Author:** Víctor Estrada Díaz
 
 ---
@@ -705,21 +705,21 @@ This work builds on previous ideas documented in:
 ## REFUTATION OF STANDARD QUANTUM MECHANICS
 
 ### Probability is ignorance, not physics
-_"Probability only makes sense when referring to incomplete knowledge. If the state of a system is known, there is no probability; there is certainty. QM treats superposition as physical reality, but this is a mistake: two observers (one informed, one ignorant) assign different probabilities to the same system. This demonstrates that probability describes the observer, not the system."_
+_"Probability only makes sense when referring to incomplete knowledge. If the state of a system is known, there is no probability; there is certainty. QM treats superposition as physical reality, but this is a mistake: two observers $one informed, one ignorant$ assign different probabilities to the same system. This demonstrates that probability describes the observer, not the system."_
 
 ## The lottery ticket and probability as ignorance
 "Imagine a friend mails you a lottery ticket in a sealed envelope, without having looked at the number. The draw has already occurred, but you haven't opened the envelope yet. Does it make sense to talk about probability? Yes, but not because the ticket is in multiple states, but because you are ignorant of its real state. The probability here does not describe the ticket, but your ignorance about it."
 This example clarifies that probability is not a physical property of the system, but an epistemological tool of the observer. Quantum mechanics, by treating probability as if it were part of physical reality, confuses knowledge with ontology. Two observers —one informed, one ignorant— assign different probabilities to the same system, which demonstrates that probability describes the observer, not the universe.
 In the Einstein-VED framework, this distinction is fundamental: quantum indeterminacy does not arise from physical chance, but from the geometry of shared space-time and limited causal access. The universe is not in multiple states: it is in a single one, and what varies is the observer's capacity to access it.
 
-![Image of galaxies representing the large-scale structure of the universe, showing clusters and filaments of galaxies](https://estradad.es/teorias/img/universo/galaxias.png)
+!$$Image of galaxies representing the large-scale structure of the universe, showing clusters and filaments of galaxies$$$https://estradad.es/teorias/img/universo/galaxias.png$
 
 ### Collapse is an unnecessary patch
-_"The wavefunction collapse is introduced to restore a single reality after measurement. But this does not solve the problem: it relocates it. The real solution is that the state is not defined by the misnamed relativistic hidden variables (λ), since such variables do not exist; it is the proper space-time of the particles, since they remain in the original causal event (E₀). To measure is to reveal λ, not to collapse anything.  
-It simply is about having access to a proper time and space where the particles are, since their proper time does not flow from the origin (dt' → 0 when velocity → c).  
+_"The wavefunction collapse is introduced to restore a single reality after measurement. But this does not solve the problem: it relocates it. The real solution is that the state is not defined by the misnamed relativistic hidden variables $λ$, since such variables do not exist; it is the proper space-time of the particles, since they remain in the original causal event $E₀$. To measure is to reveal λ, not to collapse anything.  
+It simply is about having access to a proper time and space where the particles are, since their proper time does not flow from the origin $dt' → 0 when velocity → c$.  
 This makes the particles accessible even if they are antipodal to the wavefront."_
 
-![Diagram illustrating the geometry of space-time showing the relationships between time, space and mass differentials, with flow lines and vectors](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Diagram illustrating the geometry of space-time showing the relationships between time, space and mass differentials, with flow lines and vectors$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 ### Entanglement without action at a distance
 _"Quantum correlations are not 'spooky action': they are consequences of a common causal origin. When two particles become entangled at E₀, their λ states are already correlated. When measuring them with delays Δt = Δx/c, the correlations emerge without violating causality. Non-locality is an illusion of absolute simultaneity."_
@@ -731,7 +731,7 @@ _"Quantum correlations are not 'spooky action': they are consequences of a commo
 ### Time as a primordial field
 _"Space is a derived illusion: it arises from differences in temporal flows. The real metric is:  
 `ds² = dt_obs² - dv_rel²`  
-where dv_rel is the difference in temporal flow between points. Matter are vortices in the field τ = (τ_x, τ_y, τ_z), with mass `m ∝ ∮ τ·dl`."_
+where dv_rel is the difference in temporal flow between points. Matter are vortices in the field τ = $τ_x, τ_y, τ_z$, with mass `m ∝ ∮ τ·dl`."_
 
 ### 2. Gravity = Gradient of temporal flow
 _"Gravity is not the curvature of space-time, but a gradient in τ:  
@@ -740,20 +740,20 @@ This explains gravitational time dilation without the need for general relativit
 
 ---
 
-## DEATH OF DARK MATTER (GAIA DATA)
+## DEATH OF DARK MATTER $GAIA DATA$
 
 ### Observational evidence
 _"Gaia DR3 data shows:  
-- **Orbital velocity v ∝ r⁰·⁵** (positive radial acceleration).  
-- **Velocity dispersion σ_v ∝ r** (increasing chaos with distance).  
-This is incompatible with dark matter halos (which predict v = constant, σ_v = constant) and with MOND."_
+- **Orbital velocity v ∝ r⁰·⁵** $positive radial acceleration$.  
+- **Velocity dispersion σ_v ∝ r** $increasing chaos with distance$.  
+This is incompatible with dark matter halos $which predict v = constant, σ_v = constant$ and with MOND."_
 
 ## Force propagation and the collapse of standard cosmology
 
-![Gaia DR3 plot showing orbital velocity as a function of distance, with north-south asymmetry and positive radial acceleration.](https://estradad.es/teorias/gaia_analisis/plots/velocidad_asimetria_norte_sur.png)
+!$$Gaia DR3 plot showing orbital velocity as a function of distance, with north-south asymmetry and positive radial acceleration.$$$https://estradad.es/teorias/gaia_analisis/plots/velocidad_asimetria_norte_sur.png$
 
 **Accessible description for blind people:**  
-Scatter plot representing stellar orbital velocities (in km/s) as a function of distance to the galactic center (in kpc), according to Gaia DR3 data. A clear north-south asymmetry and a positive radial acceleration are observed: velocities increase with distance, contrary to what classical models predict. The dispersion also grows with distance, showing a chaotic and non-stabilized structure. The plot contradicts the predictions of dark matter and MOND, and suggests that current cosmological foundations require revision.
+Scatter plot representing stellar orbital velocities $in km/s$ as a function of distance to the galactic center $in kpc$, according to Gaia DR3 data. A clear north-south asymmetry and a positive radial acceleration are observed: velocities increase with distance, contrary to what classical models predict. The dispersion also grows with distance, showing a chaotic and non-stabilized structure. The plot contradicts the predictions of dark matter and MOND, and suggests that current cosmological foundations require revision.
 
 ---
 
@@ -761,50 +761,50 @@ Current theories on galactic dynamics predict that the orbital velocity of stars
 
 Dark matter was introduced as an ad hoc term after the studies of Vera Rubin, who observed that velocities in galactic clusters did not match classical predictions. But this exotic particle has never been detected, and current data not only fails to confirm it, but openly contradicts it.
 
-Motivated by this incoherence, I propose a deeper cause: **no current theory contemplates that the gravitational force has a propagation time**, limited by the speed of light \(c\). This omission is critical. The **LIGO project has confirmed** that gravitational waves propagate at \(c\), not instantaneously. If gravity takes time to propagate, then **stellar dynamics cannot be treated as a system of instantaneous interaction**.
+Motivated by this incoherence, I propose a deeper cause: **no current theory contemplates that the gravitational force has a propagation time**, limited by the speed of light \$c\$. This omission is critical. The **LIGO project has confirmed** that gravitational waves propagate at \$c\$, not instantaneously. If gravity takes time to propagate, then **stellar dynamics cannot be treated as a system of instantaneous interaction**.
 
 This directly affects the calculation of orbits, velocities, and galactic stability. Ignoring the propagation time of the force undermines current models, including MOND and standard cosmology. If dark matter does not exist —as the data suggests— and the models ignore the propagation of the interaction, then **large-scale cosmology also fails**, including intergalactic structure, the interpretation of gravitational lenses, and cosmic expansion.
 
-In the Einstein-VED framework, this correction is not an add-on, but a direct consequence of the **causal geometry of space-time**. The function \(f\) delimits the influence of future events on the present, and the finite propagation of the interaction reinforces the need for a complete reformulation of cosmic dynamics.
+In the Einstein-VED framework, this correction is not an add-on, but a direct consequence of the **causal geometry of space-time**. The function \$f\$ delimits the influence of future events on the present, and the finite propagation of the interaction reinforces the need for a complete reformulation of cosmic dynamics.
 
 ### Explanation by gravitational delays
-_"Gravity propagates at c. At galactic scales (Δt = r/c ≈ 300,000 years for r = 30 kpc), this causes a disconnection between the central mass and the distant stars. Like a cosmic whip: the force arrives late, allowing the stars to accelerate freely."_
+_"Gravity propagates at c. At galactic scales $Δt = r/c ≈ 300,000 years for r = 30 kpc$, this causes a disconnection between the central mass and the distant stars. Like a cosmic whip: the force arrives late, allowing the stars to accelerate freely."_
 
 ### Ejection waves from black holes
-_"Graph analysis reveals concentric waves of stars emanating from Sagittarius A* (spaced ≈3 kpc). This indicates periodic matter ejections, refuting the Big Bang and primordial neutron nucleosynthesis."_
+_"Graph analysis reveals concentric waves of stars emanating from Sagittarius A* $spaced ≈3 kpc$. This indicates periodic matter ejections, refuting the Big Bang and primordial neutron nucleosynthesis."_
 
-![Plot showing concentric waves of stars radiating from the center of the Milky Way according to Gaia data, evidencing periodic ejections](https://estradad.es/teorias/gaia_analisis/plots/influencia%20de%20las%20estrellas%20grafo%20revela%20oleadas%20que%20parten%20del%20centro.png)
+!$$Plot showing concentric waves of stars radiating from the center of the Milky Way according to Gaia data, evidencing periodic ejections$$$https://estradad.es/teorias/gaia_analisis/plots/influencia%20de%20las%20estrellas%20grafo%20revela%20oleadas%20que%20parten%20del%20centro.png$
 
 ---
 
 ## ONTOLOGY OF THE SPACE-TIME BLOCK
 
 ### Reality of the past
-_"All instants t < t₀ are as real as t₀. If not, t₀ would not exist. This implies that Turing in 1936 is *right now* writing 'On Computable Numbers' at his coordinates (t_T, x_T). Death is an illusion of perspective: your loved ones live eternally in their time."_
+_"All instants t < t₀ are as real as t₀. If not, t₀ would not exist. This implies that Turing in 1936 is *right now* writing 'On Computable Numbers' at his coordinates $t_T, x_T$. Death is an illusion of perspective: your loved ones live eternally in their time."_
 
 ### Freedom and undefined future
-_"At t₀, the future (t > t₀) is undefined. This is not a limitation, but a cosmic design:  
-- **Knowing the future** would make it immutable (determinism without freedom).  
-- **Ignoring it** allows free choice (turning left/right defines new real futures).  
-Thus, God gave us 'dice' (ignorance of the future) so that we may be free while the space-time block expands with our choices."_
+_"At t₀, the future $t > t₀$ is undefined. This is not a limitation, but a cosmic design:  
+- **Knowing the future** would make it immutable $determinism without freedom$.  
+- **Ignoring it** allows free choice $turning left/right defines new real futures$.  
+Thus, God gave us 'dice' $ignorance of the future$ so that we may be free while the space-time block expands with our choices."_
 
 ### Final reconciliation with Einstein
-_'God does not play dice' (outside the block, everything is deterministic), 'but gave them to us' (inside the block, ignorance of the future) 'so that we may play' (we exercise creative freedom). QM is reconciled with Einstein when we understand that probability is the price of freedom in a geometrically determined universe."_
+_'God does not play dice' $outside the block, everything is deterministic$, 'but gave them to us' $inside the block, ignorance of the future$ 'so that we may play' $we exercise creative freedom$. QM is reconciled with Einstein when we understand that probability is the price of freedom in a geometrically determined universe."_
 
 ---
 
 ## REFERENCES AND DATA
 
-- **GitHub Repository:** [quark-cha/materia_oscura](https://github.com/quark-cha/materia_oscura)  
-- **Gaia Data:** [Radial Velocities](https://estradad.es/teorias/gaia_analisis/)  
-- **Documents:** [Complete Theories](https://estradad.es/teorias/)  
+- **GitHub Repository:** $$quark-cha/materia_oscura$$$https://github.com/quark-cha/materia_oscura$  
+- **Gaia Data:** $$Radial Velocities$$$https://estradad.es/teorias/gaia_analisis/$  
+- **Documents:** $$Complete Theories$$$https://estradad.es/teorias/$  
 
 ---
 
 ## Einstein-VED Theory: Reconciliation of Quantum Mechanics with Einstein
 
 ### Introduction
-Quantum Mechanics (QM) does not intuitively explain phenomena such as wavefunction collapse, superposition, or entanglement. However, by analyzing these phenomena from Einstein's relativistic framework, it is understood that the observed indeterminacy originates from our position as observers within time. This theory demonstrates that QM must be reconciled with Einstein, because from his framework, phenomena perceived by QM as "magical" are explained naturally.
+Quantum Mechanics $QM$ does not intuitively explain phenomena such as wavefunction collapse, superposition, or entanglement. However, by analyzing these phenomena from Einstein's relativistic framework, it is understood that the observed indeterminacy originates from our position as observers within time. This theory demonstrates that QM must be reconciled with Einstein, because from his framework, phenomena perceived by QM as "magical" are explained naturally.
 
 ---
 
@@ -823,8 +823,8 @@ Imagine a spacecraft with a 200-meter radius:
   - No reduction in volume or curvature is perceived.
   - Perception depends on your position as an observer: "inside" you experience indeterminacy and free will, "outside" you observe determinism.
 
-![Zeno's paradox: illustration of movement perceived inside and outside the spacecraft with volume reduction effect](https://estradad.es/teorias/img/espacio/es_zenon.png)
-![Alien spacecraft experiment: diagram showing internal vs external frame, curvature and space perception](https://estradad.es/teorias/img/espacio/espacio-tiempo-experimento-1.png)
+!$$Zeno's paradox: illustration of movement perceived inside and outside the spacecraft with volume reduction effect$$$https://estradad.es/teorias/img/espacio/es_zenon.png$
+!$$Alien spacecraft experiment: diagram showing internal vs external frame, curvature and space perception$$$https://estradad.es/teorias/img/espacio/espacio-tiempo-experimento-1.png$
 
 #### Observer and definition of universe
 - Being inside → indeterminacy, superposition, free will.
@@ -834,17 +834,17 @@ Imagine a spacecraft with a 200-meter radius:
 ---
 
 ### Wavefronts and proper time
-- All particles in a wavefront share an **emission time (t₀)**.
+- All particles in a wavefront share an **emission time $t₀$**.
 - For particles traveling at the speed of light, **proper time does not flow**, but it still exists and is anchored to t₀.
 - This condition naturally explains **superposition and entanglement**, without the need for a mysterious collapse.
 
-![Relativistic entanglement: particles sharing proper time t₀ and correlation without action at a distance](https://estradad.es/teorias/img/espacio/entrelazamiento-relativista.png)
+!$$Relativistic entanglement: particles sharing proper time t₀ and correlation without action at a distance$$$https://estradad.es/teorias/img/espacio/entrelazamiento-relativista.png$
 
 ---
 
 ### Function f and free will
 - Inside time, at t₀, the **function f** acts.
-- f is defined for t < t₀ (past that influences you) and **undefined for t > t₀** (unknown future).
+- f is defined for t < t₀ $past that influences you$ and **undefined for t > t₀** $unknown future$.
 - Indeterminacy derives from ignorance of the future, allowing **free will**: you can act and decide at each instant.
 
 ---
@@ -885,17 +885,17 @@ $d_s = \sqrt{d_t^2 - d_{t'}^2}$
 
 ## Other related documents
 
-You can view the previous document at: [ES_Einstein-VED-00.pdf](https://estradad.es/teorias/pdf/Universo/EN_Einstein-VED-03.pdf)
+You can view the previous document at: $$ES_Einstein-VED-00.pdf$$$https://estradad.es/teorias/pdf/Universo/EN_Einstein-VED-03.pdf$
 
 ## Author and Links
 
 - **Author:** Víctor Estrada Díaz
-- **ORCID:** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)
-- **Zenodo (all works via ORCID):** [All works on Zenodo](https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22)
-- **Website & Catalog:** [estradad.es/catalogo.html](https://estradad.es/catalogo.html)
-- **License:** [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)
-- **Ethics:** [estradad.es/licencia.php](https://estradad.es/licencia.php)
+- **ORCID:** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$
+- **Zenodo $all works via ORCID$:** $$All works on Zenodo$$$https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22$
+- **Website & Catalog:** $$estradad.es/catalogo.html$$$https://estradad.es/catalogo.html$
+- **License:** $$Creative Commons Attribution-ShareAlike 4.0 International $CC BY-SA 4.0$$$$https://creativecommons.org/licenses/by-sa/4.0/$
+- **Ethics:** $$estradad.es/licencia.php$$$https://estradad.es/licencia.php$
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$

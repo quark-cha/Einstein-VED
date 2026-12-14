@@ -1,0 +1,163 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {{ box-sizing: border-box; }}
+body {{
+    font-family: "DejaVu Sans", "Noto Sans", "Arial", sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}}
+.container {{
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 15mm;
+}}
+img {{
+    max-width: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    display: block;
+    margin: 1em auto;
+}}
+pre {{
+    background: #f6f8fa;
+    padding: 10px;
+    border-radius: 6px;
+    overflow: auto;
+    max-width: 100%;
+}}
+code {{ font-family: monospace; }}
+table {{
+    width: 100% !important;
+    max-width: 100% !important;
+    border-collapse: collapse;
+}}
+</style>
+<script>
+window.MathJax = {{
+  tex: {{
+    inlineMath: [['$', '$'], ['\(', '\)']],
+    displayMath: [['$$', '$$'], ['\[', '\]']]
+  }},
+  svg: {{ fontCache: 'global' }},
+  options: {{
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }}
+}};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+<div class="container">
+<h1>Relatividad Holográfica Determinista — Versión Rigurosa (esqueleto)</h1>
+<h2>0. Notación y objetivo</h2>
+<ul>
+<li>\(c\) velocidad de la luz, \(h\) y \(\hbar=h/2\pi\) constantes de Planck.</li>
+<li>\(\ell\) longitud holográfica (escala a definir por hipótesis).</li>
+<li>\(\lambda_h\) longitud de onda asociada a una masa: \(\lambda_h = h/(M c)\).</li>
+<li>Queremos: (i) definir \(n\) de forma física y matemática rigurosa; (ii) derivar las consecuencias formales para \(g(n)\) y para el reemplazo \(G \to g_\text{hol}\); (iii) separar demostraciones de conjeturas.</li>
+</ul>
+<hr />
+<h2>1. Supuestos (explícitos — <strong>deben</strong> mantenerse)</h2>
+<blockquote>
+<p><strong>A1 (Holografía de confinamiento).</strong> El confinamiento físico de grados de libertad relevantes para la masa de una partícula se realiza en una <strong>superficie</strong> \(S\) de dimensión \(d_S\) (en nuestro caso \(d_S=2\)).<br />
+<strong>A2 (Ondas y condiciones de contorno).</strong> Las excitaciones asociadas a una partícula se describen, en régimen apropiado, por un campo escalar \(\psi\) que satisface en la superficie \(S\) una ecuación de onda lineal homogénea (p. ej. \((\square_S + \kappa)\psi = 0\)) con condiciones de contorno que definen un problema de valores propios auto-adjunto.<br />
+<strong>A3 (Estabilidad ↔ modos estacionarios).</strong> Un estado es estable y permanente sólo si corresponde a un modo estacionario (autoparte temporal \(e^{-i\omega t}\)) del problema de valores propios en \(S\).<br />
+<strong>A4 (Modo entero).</strong> Para garantizar estabilidad y conservación por simetrías de la frontera, definimos un número entero \(n\) que cuenta el número efectivo de ciclos/winding de la función de onda a lo largo de la(s) dirección(es) cerradas relevantes de \(S\) (esto requiere hipótesis geométricas que se hacen explícitas más abajo).<br />
+<strong>A5 (Empírica).</strong> Los valores observados de la gravedad están alineados con una ley exponencial en \(n\), es decir, los datos sugieren \(\log g(n)\) lineal en \(n\). (Esta hipótesis será tratada como empírica/conjetural y usada sólo para ajustar constantes).</p>
+<p><strong>Comentario:</strong> si alguna de A1–A4 no se cumple en un modelo microscópico concreto, las proposiciones que siguen deben reinterpretarse en ese contexto.</p>
+</blockquote>
+<hr />
+<h2>2. Definición matemática de \(n\)</h2>
+<p>Bajo A2–A4, consideremos el problema de valores propios sobre la superficie cerrada \(S\) con métrica inducida \(g_{ab}^S\). Sea \(\Delta_S\) el laplaciano de \(S\). Buscamos soluciones separables de la forma
+\[\psi(\mathbf{x},t) = \Phi(\mathbf{x}) e^{-i\omega t},
+\qquad
+(-\Delta_S + V(\mathbf{x}))\Phi = \lambda \Phi,\]
+con condiciones de contorno auto-adjuntas en \(S\). Denotemos por \(\{\Phi_{k}\}\) la base ortonormal de autofunciones y \(\{\lambda_k\}\) los autovalores discretos (ordenados).</p>
+<p><strong>Definición 2.1 (Número de modos efectivo \(n\)).</strong><br />
+Si existe una dirección cerrada (o conjunto de ciclos independientes) \(\gamma\) en \(S\) tal que la autofunción relevante tiene un comportamiento oscilatorio dominante a lo largo de \(\gamma\), podemos definir el número de ciclos \(n\) mediante la condición de cuantización (en la aproximación eikonal o de onda estacionaria)
+\[k L_\gamma = 2\pi n,\]
+donde \(k=\sqrt{\lambda}\) es el número de onda efectivo y \(L_\gamma\) la longitud geométrica del ciclo \(\gamma\). Aquí \(n\in\mathbb{Z}^+\) por construcción de ciclos completos.</p>
+<blockquote>
+<p><strong>Observación:</strong> esta definición es local y requiere la existencia de ciclos bien definidos donde la aproximación de onda plana sea válida. En superficies con alta curvatura o sin ciclos globales simples, se requiere una generalización (ver sección de Conjeturas).</p>
+</blockquote>
+<hr />
+<h2>3. Proposición (discreción de \(n\) por estabilidad)</h2>
+<p><strong>Proposición 3.1.</strong> Bajo A2–A4 y si la frontera \(S\) admite una o varias direcciones cerradas \(\{\gamma_i\}\) con longitudes \(L_i\), los estados estacionarios físicamente estables están indexados por un conjunto de enteros \(n_i\in\mathbb{Z}^+\) que cumplen \(k_i L_i=2\pi n_i\). En particular, el número total de ciclos efectivo \(n\) es entero.</p>
+<p><strong>Demostración (esquemática).</strong> El problema de valores propios en \(S\) es auto-adjunto ⇒ espectro real y base discreta de autofunciones. En la aproximación semiclasica (WKB) sobre ciclos cerrados, la condición de fase bohr–sommerfeld \( \oint k \, dl = 2\pi n \) es necesaria para obtener modos cuasi-estacionarios que se reproducen una vuelta tras otra sin interferencia destructiva. Por tanto \(n\) entero. (Detalles técnicos: requiere que la longitud de coherencia sea mayor que la escala de curvatura local y que no existan pérdidas dissipativas significativas; ver referencias estándar de WKB en variedades compactas). ∎</p>
+<blockquote>
+<p><strong>Comentario técnico:</strong> la demostración completa exige hipótesis de regularidad y ausencia de dispersión hacia el exterior; éstas están recogidas en A1–A4.</p>
+</blockquote>
+<hr />
+<h2>4. Relación con masa y energía</h2>
+<p>Bajo la hipótesis de que la energía asociada al modo estacionario \((n)\) se interpreta como masa \(M\) (relación de Planck–Einstein local), podemos escribir:
+\[M(n) \sim \frac{h}{\lambda_h c},\qquad \lambda_h \sim \frac{\alpha_1}{k(n)}.\]
+La constante \(\alpha_1\) depende del modelo (p. ej. factores geométricos).</p>
+<hr />
+<h2>5. Definición y forma funcional propuesta de \(g(n)\)</h2>
+<p><strong>Hecho empírico / ajuste inicial (conjetural).</strong> Los datos y los argumentos heurísticos conducen a modelar la familia de acoplamientos por
+\[\boxed{\,g(n)=A\,e^{-n}\,}\]
+con \(A\) una normalización que puede fijarse por condiciones físicas (por ejemplo, exigir que \(g(2)\) reproduzca la constante Newtoniana observable \(G\), o que \(A=\alpha\hbar c/\ell^2\) según una hipótesis holográfica más fuerte).  </p>
+<ul>
+<li>Si se impone la coincidencia con Newton clásico: \(g(2)=G\) ⇒ \(A=G e^{2}\).  </li>
+<li>Alternativamente, si se adopta la forma holográfica \(g(n)=\big(\alpha\hbar c/\ell^2\big)e^{-n}\), se deja explícito el origen micros-cópio del acoplamiento.</li>
+</ul>
+<p><strong>Nota de rigor:</strong> la relación exponencial es una <strong>conjetura empírica</strong> en tanto que requiere justificación teórica a partir de un modelo microfísico (por ejemplo, un conteo discreto de microestados cuyo número escala como \(e^{n}\) o una penalización energética por añadir modos). Hasta que exista ese derivación, la tratamos como hipótesis a contrastar.</p>
+<hr />
+<h2>6. Consecuencias formales (derivaciones condicionales)</h2>
+<p>Bajo las definiciones previas:</p>
+<ul>
+<li>
+<p>Reemplazo en Einstein:
+  \[G_{\mu\nu} = \frac{8\pi g(n)}{c^4} T_{\mu\nu}.\]
+  Expresando \(g(n)\) por \(A e^{-n}\) o por \((\alpha\hbar c/\ell^2)e^{-n}\) obtenemos fórmulas explícitas para radios de Schwarzschild, Friedmann, etc., que se pueden escribir de forma exacta en términos de \(n,\ell,\alpha,\lambda_h\). (Estos pasos son algebraicos y se incluyen en el apéndice técnico.)</p>
+</li>
+<li>
+<p><strong>Testabilidad:</strong> fijando \(n=2\) y eligiendo \(A\) para reproducir \(G\) se obtienen predicciones coincidentes con GR a gran escala; variaciones en \(n\) conducen a desviaciones cuantificables que pueden compararse con datos PPN, ondas gravitacionales y cosmología.</p>
+</li>
+</ul>
+<hr />
+<h2>7. Lo que <strong>podemos demostrar</strong> hoy (resumen)</h2>
+<ul>
+<li>Bajo A1–A4 y con suposiciones regulares, los modos estacionarios sobre una frontera cerrada conducen a un índice entero \(n\) (Proposición 3.1).  </li>
+<li>El formalismo de valores propios en superficies compactas garantiza discreción del espectro y la posibilidad de aplicar condiciones de cuantización semiclasicas.  </li>
+<li>Dado un \(g(n)\) funcional, las consecuencias para las métricas (Schwarzschild, FLRW) se deducen algebraicamente y son exactas (no heurísticas).</li>
+</ul>
+<hr />
+<h2>8. Lo que <strong>no podemos demostrar todavía</strong> (conjeturas a probar)</h2>
+<ul>
+<li>Derivar desde primera-principios microfísicos (p. ej. un modelo de frontera cuántica, CFT o conteo de microestados) la forma exacta \(g(n)=A e^{-n}\).  </li>
+<li>Probar que para cualquier superficie \(S\) relevante físicamente la cantidad \(n\) definida por (Def. 2.1) exista y sea la variable que gobierna la fuerza gravitatoria universal.  </li>
+<li>Demostrar riguroso-mente la igualdad entre la energía del modo estacionario y la masa observada, más allá de escalas y factores de orden.  </li>
+<li>Justificar la elección específica \(n=2\) como estabilidad global (aunque hay argumentos físicos plausibles: 2D es la mínima dimensión de frontera para codificar área/entropía; se necesita una prueba dinámica de estabilidad de vacíos para cerrarlo).</li>
+</ul>
+<hr />
+<h2>9. Estrategia para completar las demostraciones (próximos pasos formales)</h2>
+<ol>
+<li><strong>Modelo microfísico</strong>: proponer una teoría de frontera (p. ej. CFT o red cuántica discreta) donde se pueda contar microestados y derivar la penalización exponencial por modos.  </li>
+<li><strong>Análisis espectral</strong>: estudiar la familia de problemas \((- \Delta_S + V)\Phi = \lambda\Phi\) en superficies topológicas relevantes (esfera \(S^2\), toro \(T^2\), etc.) y relacionar \(n\) con índices topológicos (winding numbers, índices de Morse) en casos simétricos.  </li>
+<li><strong>Estimación energética</strong>: calcular la energía del modo estacionario en modelos sencillos (cavidad esférica, membrana) y comparar con la relación masa–longitud de onda.  </li>
+<li><strong>Contraste observacional</strong>: convertir la libertad de \(A,\ell,\alpha\) en límites numéricos usando tests PPN, LIGO, cosmología y datos de agujeros negros.  </li>
+<li><strong>Publicación</strong>: redactar artículos separando resultados demostrados de las conjeturas, con apéndices técnicos.</li>
+</ol>
+<hr />
+<h2>10. Apéndice técnico (esquema de derivaciones algebraicas)</h2>
+<p><em>(Se incluye derivación formal de Schwarzschild y Friedmann sustituyendo \(G\mapsto g(n)\); se calcula \(r_s(n)\) y se expone la forma del potencial newtoniano efectivo. Estas son manipulaciones algebraicas, válidas si se acepta \(g(n)\).)</em></p>
+<hr />
+<h2>11. Conclusión (rigurosa y honesta)</h2>
+<ul>
+<li><strong>Hecho demostrable:</strong> la discreción de los modos estacionarios en una frontera auto-adjunta lleva a índices cuantizados \(n\in\mathbb{Z}^+\).  </li>
+<li><strong>Hipótesis plausible pero no demostrada aún:</strong> la familia \(g(n)\) depende exponencialmente de \(n\) con la forma \(g(n)=A e^{-n}\). Eso demanda un modelo microscópico para ser una afirmación de primera-principios.  </li>
+<li><strong>Compromiso:</strong> todas las afirmaciones del trabajo final deben etiquetarse como “Teorema/Proposición (demostrable bajo A1–A4)” o “Conjetura/Modelo (requerir derivación microfísica)”.</li>
+</ul>
+<hr />
+</div>
+</body>
+</html>

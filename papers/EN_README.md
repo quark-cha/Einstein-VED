@@ -1,17 +1,17 @@
 # 🌌 Einstein-VED Theory: A Deterministic Solution of the Universe
 
-[![GitHub repo size](https://img.shields.io/github/repo-size/quark-cha/Einstein-VED?color=blue)](https://github.com/quark-cha/Einstein-VED)
+$$!$$GitHub repo size$$$https://img.shields.io/github/repo-size/quark-cha/Einstein-VED?color=blue$$$$https://github.com/quark-cha/Einstein-VED$
 
-[![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.17371253-blue)](https://doi.org/10.5281/zenodo.17371253)
+$$!$$Zenodo$$$https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.17371253-blue$$$$https://doi.org/10.5281/zenodo.17371253$
 
-[![License](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/)
+$$!$$License$$$https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey$$$$https://creativecommons.org/licenses/by-sa/4.0/$
 
-[![Python](https://img.shields.io/badge/Python-3.11-blue)](https://www.python.org/downloads/release/python-311/)
+$$!$$Python$$$https://img.shields.io/badge/Python-3.11-blue$$$$https://www.python.org/downloads/release/python-311/$
 
-[![Download Repository](https://img.shields.io/badge/Download-Repository-blue)](https://github.com/quark-cha/Einstein-VED)
+$$!$$Download Repository$$$https://img.shields.io/badge/Download-Repository-blue$$$$https://github.com/quark-cha/Einstein-VED$
 
 **Author:** Victor Estrada Diaz  
-[ORCID](https://orcid.org/0000-0001-9942-1021) · [Website](https://estradad.es)
+$$ORCID$$$https://orcid.org/0000-0001-9942-1021$ · $$Website$$$https://estradad.es$
 
 ---
 
@@ -19,10 +19,10 @@
 
 **Einstein-VED** proposes a **deterministic resolution to the Einstein–Bohr dilemma**, coherently integrating:
 
-- Complete determinism *outside of time* (Einstein).  
-- Experiential indeterminacy *within time* (Bohr).  
+- Complete determinism *outside of time* $Einstein$.  
+- Experiential indeterminacy *within time* $Bohr$.  
 - Deterministic derivation of the **proton radius**.  
-- Explanation of why the **electron is not point-like**, but a **geometric surface** (origin of atomic orbitals).  
+- Explanation of why the **electron is not point-like**, but a **geometric surface** $origin of atomic orbitals$.  
 - Derivation of the **fine-structure constant**.  
 - Deduction of fundamental constants, particularly **$G$**, and its connection to the **holographic principle**.  
 - Multilingual accessibility and visualization tools.
@@ -33,9 +33,9 @@
 
 | Resource | Link |
 |-------|-------|
-| Zenodo (original work) | https://doi.org/10.5281/zenodo.17371253 |
-| Zenodo (derived work) | https://zenodo.org/records/18011024 |
-| GitHub (code & calculations) | https://github.com/quark-cha/Einstein-VED |
+| Zenodo $original work$ | https://doi.org/10.5281/zenodo.17371253 |
+| Zenodo $derived work$ | https://zenodo.org/records/18011024 |
+| GitHub $code & calculations$ | https://github.com/quark-cha/Einstein-VED |
 | Website & audio transcription | https://estradad.es/catalogo.php?grupo=Einstein-VED |
 
 ---
@@ -68,5 +68,5 @@
 
 - Automatic access via the website based on **browser language**.  
 - Language can be explicitly selected by adding the parameter to the URL:  
-    - `&idioma=pt` (Português)  
-    - `&idioma=el` (Greek)
+    - `&idioma=pt` $Português$  
+    - `&idioma=el` $Greek$

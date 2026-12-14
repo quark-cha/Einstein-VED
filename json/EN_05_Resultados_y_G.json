@@ -1,0 +1,395 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "EINSTEIN-VED THEORY: COMPLETE AND RIGOROUS DEVELOPMENT",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "EN_05_Resultados_y_G.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "einstein_ved_theory_complete_and_rigorous_development",
+      "kind": "concept",
+      "name": "EINSTEIN-VED THEORY: COMPLETE AND RIGOROUS DEVELOPMENT",
+      "description": "EINSTEIN-VED THEORY: COMPLETE AND RIGOROUS DEVELOPMENT",
+      "deps": []
+    },
+    {
+      "id": "index",
+      "kind": "concept",
+      "name": "INDEX",
+      "description": "1. [FUNDAMENTAL PRINCIPLES](#1-fundamental-principles)\n2. [MATHEMATICAL DEVELOPMENT](#2-mathematical-development)\n3. [VED RADIUS AND MASS](#3-ved-radius-and-mass)\n4. [RELATIONSHIP WITH GRAVITY](#4-relationship-with-gravity)\n5. [EMPIRICAL PROOF: THE QUANTIZATION OF G](#5-empirical-proof-the-quantization-of-g)\n6. [SPECTRUM OF n AND PARTICLES](#6-spectrum-of-n-and-particles)\n7. [CONFINEMENT VS FREE ENERGY](#7-confinement-vs-free-energy)\n8. [CONTAINER AND CONTENT](#8-container-and-content)\n9. [DETERMINISM AND REALISM](#9-determinism-and-realism)\n10. [CONCLUSIONS AND PREDICTIONS](#10-conclusions-and-predictions)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_fundamental_principles",
+      "kind": "concept",
+      "name": "1. FUNDAMENTAL PRINCIPLES",
+      "description": "1. FUNDAMENTAL PRINCIPLES",
+      "deps": []
+    },
+    {
+      "id": "1_1_ontology_of_spacetime",
+      "kind": "concept",
+      "name": "1.1 Ontology of spacetime",
+      "description": "Spacetime is the only existing physical reality. Coordinates: $(T, X, Y, Z)$ or $3S + T$. It is continuous: $\\mathbb{R}^4$.",
+      "deps": []
+    },
+    {
+      "id": "1_2_matter_and_energy_as_modes_of_spacetime",
+      "kind": "concept",
+      "name": "1.2 Matter and energy as modes of spacetime",
+      "description": "There is no separation between \"container\" (spacetime) and \"content\" (matter). **Matter** is a confined wave of spacetime, while **energy** is an unconfined wave.\n\n![Conceptual representation of matter as a confined wave resonating on a two-dimensional holographic yellow surface. Green arrows indicate the emergence process of the gravitational constant G from this geometry.](img/EN_figura_8_materia_holograma.png \"Matter as confined wave on 2D hologram\")\n*Figure 1: Conceptual representation of matter as a confined wave resonating on a two-dimensional holographic surface (yellow). The green arrows indicate the emergence of the gravitational constant G from this geometry.*",
+      "deps": []
+    },
+    {
+      "id": "1_3_principle_of_geometric_confinement",
+      "kind": "concept",
+      "name": "1.3 Principle of geometric confinement",
+      "description": "A wave can only be stable if it satisfies the resonance condition:\n$$\nL = n\\lambda, \\quad n \\in \\mathbb{Z}^+\n$$\nwhere:\n- $L$ = confinement path length\n- $\\lambda$ = wavelength\n- $n$ = integer number of complete waves",
+      "deps": []
+    },
+    {
+      "id": "1_4_absolute_determinism",
+      "kind": "concept",
+      "name": "1.4 Absolute determinism",
+      "description": "Reality is 100% deterministic. Quantum probability is epistemic ignorance, not ontological. There is no fundamental wavefunction collapse.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_mathematical_development",
+      "kind": "concept",
+      "name": "2. MATHEMATICAL DEVELOPMENT",
+      "description": "2. MATHEMATICAL DEVELOPMENT",
+      "deps": []
+    },
+    {
+      "id": "2_1_relativistic_basis_natural_units_c_1",
+      "kind": "concept",
+      "name": "2.1 Relativistic basis (natural units $c=1$)",
+      "description": "Lorentz transformations:\n$$\nt' = \\gamma(t - vS), \\quad S' = \\gamma(S - vt), \\quad \\gamma = \\frac{1}{\\sqrt{1-v^2}}\n$$\n\nDifferential form:\n$$\ndt' = \\gamma(dt - v\\,dS), \\quad dS' = \\gamma(dS - v\\,dt)\n$$\n\nDifferential Pythagorean relation (fundamental) deduced directly:\n$$\ndt^2 = dS^2 + d\\tau^2\n$$\nwhere $d\\tau$ is the proper time of the observed and $dt$ is the time of the observer.",
+      "deps": []
+    },
+    {
+      "id": "2_2_container_3s_t",
+      "kind": "concept",
+      "name": "2.2 Container (3S + T)",
+      "description": "- Differentiable manifold of 4 dimensions:  \n  M_container = R^3 × R  \n  where 3S are spatial dimensions and T is temporal.  \n- Temporal cut T(t0) allows observing the geometry of the content at an instant.\n\n![Diagram representing the continuous spacetime container 3S+T and its relativistic metric. Shows the relationship between the proper time of the observed (dm or dt'), the time of the observer (dt) and the traversed space (dS), forming the geometric basis of the theory.](https://estradad.es/teorias/img/espacio/dt_ds_dm.png \"Continuous 3S+T container and relativistic metric\")\n\n**Description for the blind:** Diagram showing the continuous relativistic metric $3S+T$. $dm$ ($dt'$) represents the proper time of the observed; $dt$ is the time of the observer. This figure reflects the basis of the Einstein-VED theory and its derivation from Lorentz.\n\n![Illustration of the fundamental development of the theory starting from the Lorentz transformations. Shows the base geometry of spacetime leading to the differential Pythagorean relation.](img/EN_1_n1_fundamental.svg \"Fundamental development from Lorentz\")\n*Figure 2: Fundamental basis from Lorentz. More at [estradad.es](https://estradad.es/teorias/pdf/Einstein-VED/img/)*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_3_content_matter_and_energy",
+      "kind": "concept",
+      "name": "2.3 Content: matter and energy",
+      "description": "| Type               | Dimension n | Example               | Geometry         |\n|-------------------|-------------|------------------------|-------------------|\n| 3D volumetric     | 3           | Proton                | Volume           |\n| 2D surface        | 2           | Electron              | Surface          |\n| 2D limit          | 2           | Black hole horizon    | Saturated surface |\n\n![Diagram comparing the fundamental mode n=1 with the excited mode n=3. Shows how the configuration of standing waves within the geometric confinement changes as the quantum number n increases.](https://estradad.es/teorias/pdf/Einstein-VED/img/EN_2_n3_excitado.svg \"Excitation n=3 vs n=1\")\n*Figure 3: Comparison of excited and fundamental modes.*\n\n![Direct comparative graph between the geometry and wave distribution for the n=1 state and the n=3 state. Illustrates the evolution of the internal structure according to the number of modes n.](img/EN_3_comparacion_n1_n3.svg \"Comparison n1 vs n3\")\n*Figure 4: Evolution of internal geometry according to the number of modes n.*",
+      "deps": []
+    },
+    {
+      "id": "2_4_einstein_planck_unification",
+      "kind": "concept",
+      "name": "2.4 Einstein-Planck unification",
+      "description": "From Einstein: $E = mc^2$  \nFrom Planck: $E = h\\nu = \\frac{hc}{\\lambda}$\n\nEquating both expressions for energy:\n$$\nmc^2 = \\frac{hc}{\\lambda} \\quad \\Rightarrow \\quad \\lambda = \\frac{h}{mc}\n$$\nThis is the **Compton wavelength** reinterpreted as the natural wavelength of spacetime vibration associated with mass $m$.",
+      "deps": []
+    },
+    {
+      "id": "2_5_geometric_confinement_condition",
+      "kind": "concept",
+      "name": "2.5 Geometric confinement condition",
+      "description": "For circular confinement:\n$$\n2\\pi R = n\\lambda = n\\cdot\\frac{h}{mc}\n$$\n\nSimplifying with $\\hbar = h/(2\\pi)$ we obtain the **fundamental equation of the VED radius**:\n$$\n\\boxed{R = \\frac{n\\hbar}{mc}}\n$$\nor equivalently:\n$$\n\\boxed{m = \\frac{n\\hbar}{Rc}}\n$$\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_ved_radius_and_mass",
+      "kind": "concept",
+      "name": "3. VED RADIUS AND MASS",
+      "description": "3. VED RADIUS AND MASS",
+      "deps": []
+    },
+    {
+      "id": "3_1_definition_of_ved_radius",
+      "kind": "concept",
+      "name": "3.1 Definition of VED radius",
+      "description": "$$\nR_{\\text{VED}} = \\frac{n\\hbar}{mc}\n$$",
+      "deps": []
+    },
+    {
+      "id": "3_2_mass_as_an_emergent_phenomenon",
+      "kind": "concept",
+      "name": "3.2 Mass as an emergent phenomenon",
+      "description": "Mass is not a primitive property, but **emerges** from:\n- $n$: number of confinement modes (integer)\n- $R$: confinement radius (length)\n\nThe relation $m \\propto n/R$ shows that for a fixed radius, more modes (larger n) imply more mass, and for a fixed n, a larger radius implies less mass.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_relationship_with_gravity",
+      "kind": "concept",
+      "name": "4. RELATIONSHIP WITH GRAVITY",
+      "description": "4. RELATIONSHIP WITH GRAVITY",
+      "deps": []
+    },
+    {
+      "id": "4_1_schwarzschild_radius",
+      "kind": "concept",
+      "name": "4.1 Schwarzschild radius",
+      "description": "From the Schwarzschild solution in General Relativity:\n$$\nR_s = \\frac{2Gm}{c^2}\n$$\n\n![Representation of a black hole as a solid black sphere, along with its two-dimensional holographic surface represented by a yellow perimeter circle. Illustrates the conceptual duality between the volumetric description of the interior (black hole) and the surface description of its boundary (hologram), key for the holographic interpretation of gravity in VED.](img/EN_figura_2_proton.png \"Black hole and 2D holographic surface\")\n*Figure 5: Representation of a black hole (black sphere) and its two-dimensional holographic surface (yellow circle). Illustrates the duality between the volumetric description (interior) and the surface description (boundary), key for the holographic interpretation of gravity in VED.*",
+      "deps": []
+    },
+    {
+      "id": "4_2_relationship_between_ved_and_schwarzschild_radii",
+      "kind": "concept",
+      "name": "4.2 Relationship between VED and Schwarzschild radii",
+      "description": "For the **same physical mass** $m$, we equate both expressions:\n$$\n\\frac{n\\hbar}{R_{\\text{VED}} c} = \\frac{R_s c^2}{2G}\n$$\n\nRearranging we obtain the **fundamental geometric relation**:\n$$\n\\boxed{R_{\\text{VED}} \\cdot R_s = \\frac{2n\\hbar G}{c^3}}\n$$",
+      "deps": []
+    },
+    {
+      "id": "4_3_the_gravitational_constant_as_an_emergent_quantity",
+      "kind": "concept",
+      "name": "4.3 The gravitational constant as an emergent quantity",
+      "description": "Solving for $G$ from the previous relation:\n$$\nG = \\frac{R_{\\text{VED}} \\cdot R_s \\cdot c^3}{2n\\hbar}\n$$\n\nIn natural units ($c = \\hbar = 1$), this simplifies to:\n$$\nG = \\frac{R_{\\text{VED}} \\cdot R_s}{2n}\n$$\nThis shows that $G$ is essentially an **\"area per mode\" divided by 2**.\n\n![Four-column table that conceptually compares the frameworks of VED theory and the Schwarzschild solution. Contrasts their formulations of mass, length, the treatment of quantization and their dimensionality, showing how equating their expressions for mass leads to the unified formula for G.](img/EN_figura_10_tabla_conceptual.png \"Conceptual comparison VED vs Schwarzschild\")\n*Figure 6: Comparative table that contrasts the formulations of mass, length, quantization and dimensionality in the VED and Schwarzschild frameworks. Shows how equating their expressions for mass leads to the unified formula for G.*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "5_empirical_proof_the_quantization_of_g",
+      "kind": "concept",
+      "name": "5. EMPIRICAL PROOF: THE QUANTIZATION OF G",
+      "description": "5. EMPIRICAL PROOF: THE QUANTIZATION OF G",
+      "deps": []
+    },
+    {
+      "id": "5_1_the_predictive_formula_g_n",
+      "kind": "concept",
+      "name": "5.1 The predictive formula $G(n)$",
+      "description": "Substituting the explicit expressions of $R_{\\text{VED}}$ and $R_s$ into the formula for $G$, we obtain the **quantized prediction**:\n$$\nG(n) = G_{\\text{exp}} \\cdot \\frac{2}{n}\n$$\nwhere $G_{\\text{exp}} = 6.67430 \\times 10^{-11} \\, \\text{m}^3/\\text{kg·s}^2$ is the experimentally measured value.",
+      "deps": []
+    },
+    {
+      "id": "5_2_experimental_verification_the_target_of_g",
+      "kind": "concept",
+      "name": "5.2 Experimental verification: the \"target\" of G",
+      "description": "This formula makes a **testable prediction**: for each integer $n$, $G$ takes a different discrete value.\n\n![Target-type graph representing the values of G calculated by the theory for n=1 to n=5 (blue points and one green point), compared with the experimentally measured value G_exp (black dashed horizontal line) and its experimental uncertainty band of ±3σ (semitransparent gray area). Only the green point corresponding to n=2 is within the error band, validating the central prediction.](img/EN_figura_3_G_diana_3sigma.png \"Target of experimental G vs calculated G(n) ±3σ\")\n*Figure 7: Values of G(n) calculated for n=1,...,5 (blue and green points) compared with the experimental measurement G_exp (black dashed line) and its uncertainty of ±3σ (gray band). **Only n=2 (green point)** falls exactly within the experimental band, validating the central prediction of the theory.*",
+      "deps": []
+    },
+    {
+      "id": "5_3_exact_numerical_precision_for_n_2",
+      "kind": "concept",
+      "name": "5.3 Exact numerical precision for n=2",
+      "description": "![Seven-row data table quantifying the precision of the coincidence between the experimental G value and the G calculated by VED for n=2. Includes limit values, the experimental value, the VED value, absolute difference and relative error, demonstrating a numerical coincidence within the experimental margin.](img/EN_figura_7_tabla_n2.png \"Numerical precision table for G with n=2\")\n*Figure 8: Table quantifying the precision of the coincidence. Shows that G(n=2) calculated by VED coincides with G_exp within a minimal relative error, demonstrating that the prediction is not a visual approximation but an exact numerical coincidence within the experimental margin.*\n\n**Crucial result**: The theory predicts that **our observable universe corresponds to mode n=2**, since this is the only value that exactly reproduces the measured gravitational constant.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "6_spectrum_of_n_and_particles",
+      "kind": "concept",
+      "name": "6. SPECTRUM OF n AND PARTICLES",
+      "description": "6. SPECTRUM OF n AND PARTICLES",
+      "deps": []
+    },
+    {
+      "id": "6_1_n_as_fundamental_geometric_quantum_number",
+      "kind": "concept",
+      "name": "6.1 n as fundamental geometric quantum number",
+      "description": "In VED, $n$ is not a postulated quantum number, but **completely determines** the properties of each system:\n- Small $n$ → strong confinement, small radius for given mass\n- Large $n$ → weak confinement, large radius for given mass",
+      "deps": []
+    },
+    {
+      "id": "6_2_specific_values_for_known_particles",
+      "kind": "concept",
+      "name": "6.2 Specific values for known particles",
+      "description": "**For the proton**:  \nWith $m_p = 1.6726 \\times 10^{-27} \\, \\text{kg}$ and $R_p = 0.841 \\times 10^{-15} \\, \\text{m}$:\n$$\nn_p = \\frac{R_p m_p c}{\\hbar} \\approx 4.00\n$$\n\n**For the electron in the hydrogen atom**:  \nWith $m_e = 9.109 \\times 10^{-31} \\, \\text{kg}$ and $R_{\\text{Bohr}} = 5.292 \\times 10^{-11} \\, \\text{m}$:\n$$\nn_e = \\frac{R_{\\text{Bohr}} m_e c}{\\hbar} \\approx 137.036 \\approx \\frac{1}{\\alpha}\n$$\nwhere $\\alpha \\approx 1/137.036$ is the **fine structure constant**.\n\n![Side-by-side comparison in two panels of the structures of the proton and the atomic electron. The left panel shows the proton at femtometric scale (10⁻¹⁵ m) with n=4. The right panel shows the electron at Bohr scale (10⁻¹¹ m) with n≈137. Both illustrate radial waves and 2D undulations, demonstrating that they obey the same fundamental geometric law.](img/EN_figura_9_proton_electron.png \"Proton and electron: same geometric law, different scales\")\n*Figure 9: Side-by-side comparison of the structures of the proton (left, femtometric scale ~10⁻¹⁵ m, n=4) and the atomic electron (right, Bohr scale ~10⁻¹¹ m, n≈137). Both obey the same law R = nħ/(mc), demonstrating the universality of the theory across scales.*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "7_confinement_vs_free_energy",
+      "kind": "concept",
+      "name": "7. CONFINEMENT VS FREE ENERGY",
+      "description": "7. CONFINEMENT VS FREE ENERGY",
+      "deps": []
+    },
+    {
+      "id": "7_1_the_continuous_spectrum_of_n",
+      "kind": "concept",
+      "name": "7.1 The continuous spectrum of n",
+      "description": "- **Finite $n$** → **MATTER** (confined wave, defined mass, measurable gravity)\n- **$n \\to \\infty$** → **ENERGY** (free wave, null mass, negligible gravity)",
+      "deps": []
+    },
+    {
+      "id": "7_2_asymptotic_behavior_of_g_n",
+      "kind": "concept",
+      "name": "7.2 Asymptotic behavior of G(n)",
+      "description": "![Double logarithmic scale graph (log-log) showing how the value of G(n) tends asymptotically to zero as n tends to infinity. A continuous purple curve represents the function G(n) = G_exp·(2/n). Colored points (red, green, blue) mark specific discrete values of n. Illustrates the continuous transition between matter (finite n, measurable G) and pure energy (n→∞, G→0).](img/EN_figura_5_G_asintotica_log.png \"Asymptotic behavior of G(n) in log-log scale\")\n*Figure 10: Log-log graph showing how G(n) tends to zero when n tends to infinity. The purple curve represents the continuous function G(n) = G_exp·(2/n), while the colored points show specific discrete values. Illustrates the continuous transition between matter (finite n) and pure energy (n→∞).*",
+      "deps": []
+    },
+    {
+      "id": "7_3_physical_transitions",
+      "kind": "concept",
+      "name": "7.3 Physical transitions",
+      "description": "- **Particle-antiparticle annihilation**: finite $n$ → $n \\to \\infty$ (matter → energy)\n- **Photon emission**: change of $n$ + release of unconfined energy\n- **Absorption**: $n \\to \\infty$ → finite $n$ (energy → matter)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "8_container_and_content",
+      "kind": "concept",
+      "name": "8. CONTAINER AND CONTENT",
+      "description": "8. CONTAINER AND CONTENT",
+      "deps": []
+    },
+    {
+      "id": "8_1_the_container_spacetime",
+      "kind": "concept",
+      "name": "8.1 The container (spacetime)",
+      "description": "- Continuous: $\\mathbb{R}^4$\n- Cardinality: $\\mathfrak{c}$ (uncountable infinity)\n- Can contain infinite points",
+      "deps": []
+    },
+    {
+      "id": "8_2_the_content_stable_modes",
+      "kind": "concept",
+      "name": "8.2 The content (stable modes)",
+      "description": "- Discrete: $n \\in \\mathbb{N}$\n- Cardinality: $< \\aleph_0$ (finite or countable infinity)\n- Each mode occupies a finite region of the container",
+      "deps": []
+    },
+    {
+      "id": "8_3_number_of_particles_in_the_universe",
+      "kind": "concept",
+      "name": "8.3 Number of \"particles\" in the universe",
+      "description": "- At any finite time $t$: $N_{\\text{particles}}(t) < \\infty$\n- Only in the mathematical limit $t \\to \\infty$: possible tendency to infinity\n- Always: $|\\{n_{\\text{stable}}\\}| < \\aleph_0$ (set of stable modes is countable)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "9_determinism_and_realism",
+      "kind": "concept",
+      "name": "9. DETERMINISM AND REALISM",
+      "description": "9. DETERMINISM AND REALISM",
+      "deps": []
+    },
+    {
+      "id": "9_1_critique_of_standard_quantum_mechanics_interpretation",
+      "kind": "concept",
+      "name": "9.1 Critique of standard Quantum Mechanics interpretation",
+      "description": "In VED, QM describes **our knowledge** of systems, not their fundamental reality. The wavefunction \"collapse\" is a **Bayesian updating** of information, not a physical process.",
+      "deps": []
+    },
+    {
+      "id": "9_2_geometric_resolution_of_quantum_paradoxes",
+      "kind": "concept",
+      "name": "9.2 Geometric resolution of quantum paradoxes",
+      "description": "**Quantum entanglement**:\n![Diagram representing quantum entanglement not as 'spooky action at a distance', but as two systems sharing a single global geometric mode, denoted by a common quantum number n. Shows the non-local connection as a unified geometric structure.](img/EN_entrelazamiento_geometrico_final.svg \"Entanglement as shared geometric mode\")\n*Figure 11: Representation of quantum entanglement as a shared geometric mode between two systems. Instead of \"spooky action at a distance\", entangled systems share a single global quantum number n, which explains their correlations without violating locality.*\n\n**Other resolved paradoxes**:\n- **Schrödinger's cat**: Only one real state exists (determined by exact $n$)\n- **Double slit**: Interference pattern of a single wave with defined $n$\n- **Uncertainty principle**: Practical measurement limit, not fundamental",
+      "deps": []
+    },
+    {
+      "id": "9_3_recovery_of_einsteinian_realism",
+      "kind": "concept",
+      "name": "9.3 Recovery of Einsteinian realism",
+      "description": "VED realizes Einstein's dream: a theory where:\n1. There is an objective reality independent of the observer\n2. Reality is deterministic\n3. The geometry of spacetime is fundamental\n\n---",
+      "deps": []
+    },
+    {
+      "id": "10_conclusions_and_predictions",
+      "kind": "concept",
+      "name": "10. CONCLUSIONS AND PREDICTIONS",
+      "description": "10. CONCLUSIONS AND PREDICTIONS",
+      "deps": []
+    },
+    {
+      "id": "10_1_achievements_of_einstein_ved_theory",
+      "kind": "concept",
+      "name": "10.1 Achievements of Einstein-VED theory",
+      "description": "1. **Derivation of G from first principles**: $G$ emerges as $G = \\frac{R_{\\text{VED}} \\cdot R_s \\cdot c^3}{2n\\hbar}$\n2. **Quantization of G**: $G(n) = G_{\\text{exp}} \\cdot (2/n)$ with experimental verification for $n=2$\n3. **Unification of scales**: Same law $R = n\\hbar/(mc)$ applies from proton ($n=4$, $R\\sim 10^{-15}$ m) to atomic electron ($n\\approx 137$, $R\\sim 10^{-11}$ m)\n4. **Determinism and realism**: Elimination of fundamental probability, recovery of objective reality\n5. **Resolution of quantum paradoxes**: Entanglement, wave-particle duality, collapse explained geometrically",
+      "deps": []
+    },
+    {
+      "id": "10_2_specific_and_verifiable_predictions",
+      "kind": "concept",
+      "name": "10.2 Specific and verifiable predictions",
+      "description": "1. **Complete spectrum of stable $n$**: The theory predicts that there exists a discrete set (finite or countable) of $n$ values corresponding to stable particles.\n2. **Relation $n_{\\text{electron}} = 1/\\alpha$**: The coincidence $n_e \\approx 137.036 \\approx 1/\\alpha$ suggests that the fine structure constant emerges from the geometry of electron confinement.\n3. **Null gravity for $n \\to \\infty$**: Photons and pure radiation should exhibit negligible gravitational coupling.\n4. **Exact atomic geometries**: The theory allows calculating deterministic electron positions in atoms and molecules.",
+      "deps": []
+    },
+    {
+      "id": "10_3_philosophical_implications_and_future_direction",
+      "kind": "concept",
+      "name": "10.3 Philosophical implications and future direction",
+      "description": "The Einstein-VED theory proposes a **paradigm shift**: gravity is not a \"fundamental force\" but an emergent manifestation of the discrete geometry of spacetime. The universe is understandable because it has **countable structure on a continuous background**.\n\n**Future research lines**:\n1. Complete determination of the spectrum of stable $n$\n2. Derivation of dynamic equations for transitions between $n$ modes\n3. Extension of the geometry to non-gravitational interactions\n4. Formal connection with complete General Relativity\n5. Predictions for quantum foundations experiments\n\n---",
+      "deps": []
+    },
+    {
+      "id": "final_summary",
+      "kind": "concept",
+      "name": "FINAL SUMMARY",
+      "description": "The **Einstein-VED** theory demonstrates that:\n\n1. **All mass** obeys $R = \\frac{n\\hbar}{mc}$ with $n$ integer\n2. **Gravity** emerges as $G = \\frac{R_{\\text{VED}} \\cdot R_s \\cdot c^3}{2n\\hbar}$\n3. **Matter and energy** are extremes of a continuous spectrum of confinement or propagation freedom\n4. **Determinism** is recovered through pure geometry\n5. **The universe** is conceived as a continuous spacetime container housing a discrete and countable content of waves, representing matter and stable energy modes\n\n**Einstein's dream: a deterministic, realistic, and geometric theory that unifies the very small with the very large.**",
+      "deps": []
+    },
+    {
+      "id": "main_figures_of_the_work",
+      "kind": "concept",
+      "name": "Main figures of the work",
+      "description": "Main figures of the work",
+      "deps": []
+    },
+    {
+      "id": "figure_1_confined_ved_wave_of_the_proton_n_2",
+      "kind": "concept",
+      "name": "Figure 1: Confined VED wave of the proton, n=2",
+      "description": "![Proton's confined wave showing radial lines and radius midline](img/EN_figura_1_proton.png)\n**Description:** The figure shows a polar graph where the proton is represented as a confined wave. The blue dashed line indicates the average radius of the proton, and the red lines show the radial waves for n=2, illustrating the quantization of energy in VED. This visualization highlights how the wave geometry determines the structure of the proton.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figure_2_black_hole_and_2d_holographic_surface",
+      "kind": "concept",
+      "name": "Figure 2: Black hole and 2D holographic surface",
+      "description": "![Representation of a black hole with black circle and yellow 2D surface](img/EN_figura_2_proton.png)\n**Description:** Shows a black circle representing a black hole and a yellow contour indicating the associated 2D holographic surface. This figure conceptualizes the holography of gravity, showing the equivalence between volume and surface as proposed in the emergent theory.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figure_3_g_target_3",
+      "kind": "concept",
+      "name": "Figure 3: G target ±3σ",
+      "description": "![Scatter plot of gravitational constant G with ±3σ bands](img/EN_figura_3_G_diana_3sigma.png)\n**Description:** Graph showing the calculated values of the gravitational constant G for n=1 to 5 over a ±3σ band of the experimental measurement. The target visualizes how n=2 coincides with the experimental value, highlighting the precision of VED for predicting G.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figure_4_g_target_4_with_arrows",
+      "kind": "concept",
+      "name": "Figure 4: G target ±4σ with arrows",
+      "description": "![Graph of constant G showing upward and downward arrows for n≠2](img/EN_figura_4_G_diana_4sigma.png)\n**Description:** Variant of the previous figure with indicative arrows: n=1 points upward and n>2 downward, showing deviations of G relative to the experimental value. n=2 is highlighted in green, reinforcing its coincidence with the official measurement.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figure_5_hyperlogarithmic_scale_n",
+      "kind": "concept",
+      "name": "Figure 5: Hyperlogarithmic scale n → ∞",
+      "description": "![Log-log graph of G(n) showing its asymptotic behavior and specific points](img/EN_figura_5_G_asintotica_log.png)\n**Description:** Log-log representation of the behavior of G(n) for n up to 10^6. Shows that as n grows, G approaches zero. Specific points highlight discrete values of n, including n=2, indicating that gravity emerges without affecting the system's energy. This figure emphasizes the holographic role of gravity in VED.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figure_6_independent_table_for_n_2_with_3",
+      "kind": "concept",
+      "name": "Figure 6: Independent table for n=2 with ±3σ",
+      "description": "![Table with maximum, minimum, experimental and exact values of G for n=2, including differences and relative errors](img/EN_Figura_6_tabla_n2.png)\n**Description:** Table summarizing the values of the gravitational constant for n=2, showing maximum and minimum G ±3σ, experimental value, exact VED value, absolute difference and relative error. Highlights the precision of VED's prediction for the proton radius.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figure_7_matter_as_confined_wave_on_2d_hologram",
+      "kind": "concept",
+      "name": "Figure 7: Matter as confined wave on 2D hologram",
+      "description": "![Conceptual polar graph with proton waves on an orange circle representing a 2D hologram, with green arrows indicating emergence of G](img/EN_figura_7_materia_holograma.png)\n**Description:** Conceptual representation of matter as confined waves on a 2D hologram. Green arrows indicate the emergence of gravity from the holographic surface. The figure illustrates the relationship between wave geometry and the appearance of G without affecting internal energy.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figure_8_proton_and_electron_with_two_separate_scales",
+      "kind": "concept",
+      "name": "Figure 8: Proton and electron with two separate scales",
+      "description": "![Double polar panel showing radial waves and 2D undulation of the proton at femtometric scale and the electron at atomic scale](img/EN_figura_8_proton_electron.png)\n**Description:** Left panel: proton with radial waves and 2D undulation at femtometric scale. Right panel: electron with radial waves and 2D undulation at atomic scale. The figure visualizes the comparison between particles of different scales and how holography and 2D waves apply to each case.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figure_9_conceptual_table_ved_vs_schwarzschild",
+      "kind": "concept",
+      "name": "Figure 9: Conceptual table VED vs Schwarzschild",
+      "description": "![Conceptual table comparing VED and Schwarzschild in mass, length, quantization and dimensionality](img/EN_figura_9_tabla_conceptual.png)\n**Description:** Table comparing the characteristics of VED and the Schwarzschild solution: mass, length, quantization and dimensionality. Highlights how n=2 in VED coincides with the experimental gravitational constant and how gravity emerges from the 2D surface, showing the concordance and conceptual differences between the models.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figure_10_conceptual_table_ved_vs_schwarzschild_alternative",
+      "kind": "concept",
+      "name": "Figure 10: Conceptual table VED vs Schwarzschild (alternative)",
+      "description": "![Conceptual table comparing VED and Schwarzschild](img/EN_figura_10_tabla_conceptual.png)\n**Description:** Table that compares the characteristics of VED and the Schwarzschild solution: mass, length, quantization and dimensionality. Highlights how n=2 in VED coincides with the experimental gravitational constant.",
+      "deps": []
+    }
+  ]
+}

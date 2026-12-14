@@ -1,0 +1,17 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "EN_02_Base_Matematica_Intro",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "EN_02_Base_Matematica_Intro.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "complementary_clarifications_to_the_einstein_ved_theory",
+      "kind": "concept",
+      "name": "Complementary clarifications to the Einstein-VED theory",
+      "description": "This document provides a mathematical basis to understand the concepts of this theory.\nI intend to expose the most elementary mathematical bases that need to be known to understand this work.\nThis includes basic concepts of algebra and set theory within reach of any person with a minimum of mathematical culture, not with the intention of making a confusing text but so that the rigor of my statements can be verified.\nThat is why it is necessary to briefly explain basic concepts such as the differential, the limit, and the Lorentz transformations that give rise to this extension of Einstein's theory of spatial relativity.\n\nWith this basis, my Einstein-VED theory can be better understood.\n\n$$The theory that will reconcile Quantum Mechanics with Einstein's Relativity $PDF in Spanish$$$$https://estradad.es/teorias/pdf/EN_Teoria_Einstein-VED.pdf$  \n\n- $$Zenodo Record$$$https://zenodo.org/records/17203234$  \n- $$ORCID$$$https://orcid.org/0000-0001-9942-1021$  \n- $$License$$$https://estradad.es/licencia.php$\n- $$Web$$$https://estradad.es$\n\nI see a deep connection between mathematics and the laws that define nature.\nThrough number theory we can bound and describe the rules that govern the universe.\n\nFirst, let's think about matter:\neven if the universe contained infinite particles, that set would still be countable.\nIn other words, each particle could correspond to a natural number:\n\n> n ∈ ℕ\n\nTherefore, matter is subject to the properties of natural numbers.\n\n---\n\nNow, nature also shows continuity: between two instants or two points there is always another intermediate.\nIf we take two real numbers t₀ and t₁, there always exists a number t such that:\n\n> t₀ < t < t₁\n\nAnd this holds even if t₀ and t₁ are as close as we want.\nFrom here the concept of differential arises.\n\nWhen we consider the difference Δt = t₁ − t₀,\nand we make that quantity smaller and smaller without reaching zero,\nwe enter the domain of infinitesimals.\nWe can make Δt as small as we want, and yet there will always be another smaller one.\nThis process naturally leads to the concept of limit.\n\nA limit is that which we can approach infinitely:\nno matter how close we are, there is always a closer value.\nThat is why, when in calculus we speak of differentials, it is not about dividing by zero,\nbut about approaching an impossible division without actually performing it.\n\nDifferentials allow us to work with magnitudes that tend to zero but are never zero,\nand that gives us the mathematical basis for the continuity of space-time.\n\n---\n\nThus, we take ℝ as the representation of that continuity in each dimension.\nThe universe, in this sense, can be seen as a space of four real dimensions:\n\n> ℝ⁴\n\nwhich contains a number n of particles, with:\n\n> n ⊂ ℕ\n\nIn this way, the universe combines the discrete $matter, natural numbers$\nand the continuous $space-time, real numbers$.\nBoth are related through the concepts of limit, differential and continuity,\nwhich are also reflected in Lorentz's laws and in the structure of modern physics.",
+      "deps": []
+    }
+  ]
+}

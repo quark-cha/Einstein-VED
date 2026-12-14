@@ -17,31 +17,31 @@
 
 2. **FINE DELL'INDETERMINISMO QUANTISTICO**: Proviamo che **la probabilità non è un attributo fisico** della natura, ma solo una misura della nostra ignoranza della geometria sottostante. Calcoliamo **valori esatti** dove prima c'erano solo distribuzioni probabilistiche.
 
-3. **RAGGI ATOMICI ESATTI**: Per la prima volta, forniamo **calcoli deterministici** dei raggi atomici (1s: 5,29×10⁻¹¹ m, 2p: 2,12×10⁻¹⁰ m, 3d: 4,76×10⁻¹⁰ m) che coincidono esattamente con i massimi probabilistici della MQ, ma **senza ricorrere a probabilità**.
+3. **RAGGI ATOMICI ESATTI**: Per la prima volta, forniamo **calcoli deterministici** dei raggi atomici $1s: 5,29×10⁻¹¹ m, 2p: 2,12×10⁻¹⁰ m, 3d: 4,76×10⁻¹⁰ m$ che coincidono esattamente con i massimi probabilistici della MQ, ma **senza ricorrere a probabilità**.
 
 4. **SPIEGAZIONE GEOMETRICA DELL'ENTANGLEMENT**: Scopriamo che le particelle possiedono un **spazio-tempo proprio** la cui struttura spiega l'entanglement quantistico e la sovrapposizione come effetti relativistici, non come "magia" quantistica.
 
 5. **ELIMINAZIONE DEL COLLASSO DELLA FUNZIONE D'ONDA**: **Demoliamo il concetto stesso di "collasso"** — non c'è funzione d'onda da collassare perché non c'è sovrapposizione reale. Ciò che la MQ interpreta come collasso è semplicemente **accesso allo spazio-tempo proprio** della particella.
 
-6. **PREVISIONI VERIFICABILI**: Dimostriamo che i quark **NON POSSONO essere puntiformi** (dimensione minima ~0,05 fm) e prediciamo strutture nucleari con **precisione >99%** rispetto ai dati LHC.
+6. **PREVISIONI VERIFICABILI**: Dimostriamo che i quark **NON POSSONO essere puntiformi** $dimensione minima ~0,05 fm$ e prediciamo strutture nucleari con **precisione >99%** rispetto ai dati LHC.
 
 ---
 
 ## Visualizzazione Iniziale: L'Onda che si È Confinata ed È Diventata Materia
 
-![Processo di confinamento geometrico onda-particella: mostra un'onda sinusoidale piana che si avvolge progressivamente formando un tubo tridimensionale, culminando in un'onda stazionaria circolare confinata con 3 lunghezze d'onda complete](img/IT_confinamiento.svg)
+!$$Processo di confinamento geometrico onda-particella: mostra un'onda sinusoidale piana che si avvolge progressivamente formando un tubo tridimensionale, culminando in un'onda stazionaria circolare confinata con 3 lunghezze d'onda complete$$$img/IT_confinamiento.svg$
 *Figura 1: Processo completo di confinamento onda-particella - Transizione da onda libera a struttura confinata stabile*
 
-![Stato iniziale di confinamento: onda sinusoidale estesa su superficie rettangolare piana, mostrando pattern periodico uniforme](img/IT_confinamiento_frame_0.svg)
+!$$Stato iniziale di confinamento: onda sinusoidale estesa su superficie rettangolare piana, mostrando pattern periodico uniforme$$$img/IT_confinamiento_frame_0.svg$
 *Figura 1a: Stato iniziale - Onda piana libera prima del confinamento*
 
-![Transizione intermedia: onda che comincia a curvarsi, mostrando fase di avvolgimento con connessioni parziali tra estremità](img/IT_confinamiento_frame_30.svg)  
+!$$Transizione intermedia: onda che comincia a curvarsi, mostrando fase di avvolgimento con connessioni parziali tra estremità$$$img/IT_confinamiento_frame_30.svg$  
 *Figura 1b: Transizione - Fase iniziale di avvolgimento progressivo*
 
-![Confinamento avanzato: struttura semicircolare con onda che mostra pattern di interferenza e formazione di geometria tubolare](img/IT_confinamiento_frame_60.svg)
+!$$Confinamento avanzato: struttura semicircolare con onda che mostra pattern di interferenza e formazione di geometria tubolare$$$img/IT_confinamiento_frame_60.svg$
 *Figura 1c: Confinamento parziale - Formazione di struttura geometrica intermedia*
 
-![Stato finale confinato: onda circolare completa con 3 cicli perfettamente distribuiti, formando struttura particellare stabile](img/IT_confinamiento_frame_89.svg)
+!$$Stato finale confinato: onda circolare completa con 3 cicli perfettamente distribuiti, formando struttura particellare stabile$$$img/IT_confinamiento_frame_89.svg$
 *Figura 1d: Stato finale - Onda auto-confinata stabile con risonanza completa*
 
 **Interpretazione Einstein-VED:**  
@@ -63,7 +63,7 @@ La teoria Einstein-VED si basa sull'estensione radicale del principio di equival
 
 ### 1.2 La Relazione Fondamentale che Spiega Tutto
 
-In unità naturali (c = 1):
+In unità naturali $c = 1$:
 
 E = m = λ h
 
@@ -88,44 +88,44 @@ La teoria Einstein-VED rivela che il **tempo non è un parametro esterno** ma un
 
 #### 1.4.1 I Due Tempi Fondamentali: dt e δt
 
-**dt - Tempo di Generazione (Evolutivo):**
+**dt - Tempo di Generazione $Evolutivo$:**
 - Rappresenta la **dimensione temporale attiva** durante il processo di confinamento
 - Ogni istante dt genera una **sezione spaziale caratteristica** della struttura
 - L'accumulazione di queste sezioni attraverso dt costruisce la **geometria completa 4D**
 - Corrisponde al **tempo coordinato** nella relatività generale
 
-**δt - Tempo Proprio (Strutturale):**
+**δt - Tempo Proprio $Strutturale$:**
 - È il **tempo interno congelato** della particella una volta confinata
-- Per particelle a velocità c, si ha **dt' → 0** (dilatazione temporale infinita)
+- Per particelle a velocità c, si ha **dt' → 0** $dilatazione temporale infinita$
 - La struttura esiste in un **"presente eterno" δt = t₀** dalla sua creazione
 - Spiega la **stabilità temporale** delle particelle elementari
 
 #### 1.4.2 Processo Generativo: Da Onda Libera a Struttura Confinata
 
-![Stato atomico fondamentale n=1: tubo cilindrico liscio blu traslucido rappresentante spazio-tempo, con cerchio rosso perfetto in sezione centrale mostrante onda confinata senza modulazioni](img/IT_1_n1_fundamental.svg)
+!$$Stato atomico fondamentale n=1: tubo cilindrico liscio blu traslucido rappresentante spazio-tempo, con cerchio rosso perfetto in sezione centrale mostrante onda confinata senza modulazioni$$$img/IT_1_n1_fundamental.svg$
 *Figura 2: Stato fondamentale n=1 - Geometria cilindrica semplice mostrante la struttura basica dello spazio-tempo confinato*
 
-![Stato atomico eccitato n=3: superficie tubulare con modulazione sinusoidale tripla in toni viola, mostrante 3 lobi sporgenti con onda rossa spessa seguente il contorno nodale](img/IT_2_n3_excitado.svg)
+!$$Stato atomico eccitato n=3: superficie tubulare con modulazione sinusoidale tripla in toni viola, mostrante 3 lobi sporgenti con onda rossa spessa seguente il contorno nodale$$$img/IT_2_n3_excitado.svg$
 *Figura 3: Stato eccitato n=3 - Struttura modulata complessa con tre pattern di risonanza*
 
-![Confronto fianco a fianco tra stato n=1 cilindrico liscio e stato n=3 con modulazione tripla, mostrante contrasto tra geometria semplice e complessa](img/IT_3_comparacion_n1_n3.svg)
+!$$Confronto fianco a fianco tra stato n=1 cilindrico liscio e stato n=3 con modulazione tripla, mostrante contrasto tra geometria semplice e complessa$$$img/IT_3_comparacion_n1_n3.svg$
 *Figura 4: Confronto stati - Differenze geometriche tra stato fondamentale ed eccitato*
 
 **Il processo generativo è chiaramente visualizzato:**
-![Processo generativo n=1: multipli cerchi rossi concentrici distribuiti verticalmente generano superficie cilindrica blu, con freccia verde indicante evoluzione temporale](img/IT_4_generacion_dt_n1.svg)
+!$$Processo generativo n=1: multipli cerchi rossi concentrici distribuiti verticalmente generano superficie cilindrica blu, con freccia verde indicante evoluzione temporale$$$img/IT_4_generacion_dt_n1.svg$
 *Figura 5: Processo generativo n=1 - Evoluzione temporale costruente la geometria cilindrica*
 
-![Processo generativo n=3: curve rosse con forma trilobata impilate verticalmente generano superficie modulata viola, mostrante eredità di struttura nodale](img/IT_5_generacion_dt_n3.svg)  
+!$$Processo generativo n=3: curve rosse con forma trilobata impilate verticalmente generano superficie modulata viola, mostrante eredità di struttura nodale$$$img/IT_5_generacion_dt_n3.svg$  
 *Figura 6: Processo generativo n=3 - Costruzione temporale della struttura modulata tripla*
 
 #### 1.4.3 Evoluzione Temporale Completa e Condizione di Quantizzazione
 
-![Evoluzione temporale completa: superficie tubulare viola di sfondo con 4 curve rosse trilobate a differenti altezze, mostrante linea blu di evoluzione temporale da base a cima](img/IT_6_evolucion_temporal.svg)
+!$$Evoluzione temporale completa: superficie tubulare viola di sfondo con 4 curve rosse trilobate a differenti altezze, mostrante linea blu di evoluzione temporale da base a cima$$$img/IT_6_evolucion_temporal.svg$
 *Figura 7: Evoluzione completa dt → δt → Stati n - Processo completo di formazione temporale*
 
 **La condizione fondamentale di quantizzazione emerge naturalmente:**
 
-L = nλ (n ∈ ℤ⁺)
+L = nλ $n ∈ ℤ⁺$
 
 **Dove:**
 - **L** è il perimetro di confinamento nello spazio-tempo
@@ -154,8 +154,8 @@ L = nλ (n ∈ ℤ⁺)
    - La correlazione temporale spiega l'entanglement
 
 4. **Dualità Onda-Particella:**
-   - dt attivo: comportamento ondulatorio (generazione)
-   - δt congelato: comportamento corpuscolare (struttura stabile)
+   - dt attivo: comportamento ondulatorio $generazione$
+   - δt congelato: comportamento corpuscolare $struttura stabile$
 
 **Questa spiegazione completa stabilisce che il tempo non è solo uno scenario dove avviene la fisica, ma un attore fondamentale nella strutturazione stessa della materia.**
 
@@ -171,7 +171,7 @@ Data la relazione fondamentale E = m = λh, come si confina risonantemente un'on
 
 **TRE CONFIGURAZIONI GEOMETRICHE POSSIBILI:**
 
-**Configurazione A: Confinamento in Piano Temporale (t = t₀)**
+**Configurazione A: Confinamento in Piano Temporale $t = t₀$**
 - Onda circolare 2D in spazio 3D con t fisso
 - Rispetterebbe causalità classica  
 - Problema: Perché seleziona un t₀ specifico?
@@ -194,7 +194,7 @@ Sviluppare dalla topologia differenziale le condizioni al contorno per il confin
 
 ## 2. Validazione Sperimentale: Oltre l'Atomo
 
-![Previsioni esatte vs sperimentali: 4 pannelli. Superiore sinistro: barre VED rosse e LHC verdi per protone e neutrone con percentuali di precisione. Superiore destro: barre orizzontali confrontanti scale da protone a limite puntiforme. Inferiore sinistro: grafico logaritmico relazione massa-dimensione. Inferiore destro: testo esplicativo previsioni VED](img/IT_validacion_experimental.svg)
+!$$Previsioni esatte vs sperimentali: 4 pannelli. Superiore sinistro: barre VED rosse e LHC verdi per protone e neutrone con percentuali di precisione. Superiore destro: barre orizzontali confrontanti scale da protone a limite puntiforme. Inferiore sinistro: grafico logaritmico relazione massa-dimensione. Inferiore destro: testo esplicativo previsioni VED$$$img/IT_validacion_experimental.svg$
 *Figura 8: Previsioni Einstein-VED coincidono con dati sperimentali LHC con **precisione >99%** per raggi nucleari*
 
 ### 2.1 Verifica Sperimentale: Geometria di 4 Cicli nel Protone
@@ -206,22 +206,22 @@ L_confinamento = n · λ_Compton
 
 **Per il protone:**
 - Massa del protone: m_p = 1,67262192369 × 10⁻²⁷ kg
-- Lunghezza d'onda di Compton: λ_p = h/(m_p·c) = 1,32141 × 10⁻¹⁵ m = 1,32141 fm
+- Lunghezza d'onda di Compton: λ_p = h/$m_p·c$ = 1,32141 × 10⁻¹⁵ m = 1,32141 fm
 
 **Raggio predetto con n = 4:**
-r_predetto = (n · λ_p) / (2π) = (4 × 1,32141 fm) / (2π) = 0,84118 fm
+r_predetto = $n · λ_p$ / $2π$ = $4 × 1,32141 fm$ / $2π$ = 0,84118 fm
 
 **CONFRONTO CON DATI SPERIMENTALI:**
 
-| Teoria | Raggio (fm) | Incertezza | Precisione |
+| Teoria | Raggio $fm$ | Incertezza | Precisione |
 |--------|------------|---------------|-----------|
-| **Einstein-VED (n=4)** | **0,84118** | **Deterministica** | **99,96%** |
+| **Einstein-VED $n=4$** | **0,84118** | **Deterministica** | **99,96%** |
 | **LHC Sperimentale** | **0,84087** | **± 0,014 fm** | **Riferimento** |  
 | **Modello Convenzionale** | **1,00** | **± 0,90 fm** | **Bassa precisione** |
 
 **VERIFICA:**
 Differenza = |0,84118 - 0,84087| = 0,00031 fm
-Precisione = 100% - (0,00031/0,84087)×100 = 99,96%
+Precisione = 100% - $0,00031/0,84087$×100 = 99,96%
 
 **SIGNIFICATO GEOMETRICO DEL NUMERO 4:**
 - **4 dimensioni** dello spazio-tempo manifestate nel confinamento
@@ -245,7 +245,7 @@ Il raggio del protone è determinato esattamente dalla condizione di confinament
 
 **Chiave concettuale:**
 
-Convenzionale: Distribuzione probabilistica → Misurazione → Collasso → Valore definito (perché? come?)  
+Convenzionale: Distribuzione probabilistica → Misurazione → Collasso → Valore definito $perché? come?$  
 VED: Struttura geometrica → Misurazione → Accesso a realtà definita
 
 ### 3.2 Conoscenza vs Realtà Geometrica
@@ -264,7 +264,7 @@ VED: Struttura geometrica → Misurazione → Accesso a realtà definita
 
 **Einstein-VED rivela** che la fisica convenzionale ha commesso un errore categoriale:
 
-| REALTÀ GEOMETRICA (VED) | INTERPRETAZIONE CONVENZIONALE |
+| REALTÀ GEOMETRICA $VED$ | INTERPRETAZIONE CONVENZIONALE |
 |-----------------------------|----------------------------------|
 | Geometria esatta | Distribuzioni probabilistiche |
 | Strutture definite | Stati sovrapposti |
@@ -278,36 +278,36 @@ Le distribuzioni probabilistiche non descrivono la realtà — descrivono **la n
 
 ## 4. Strutture Atomiche e Protone
 
-![Strutture atomiche complete: due pannelli. Sinistra: grafico a barre confrontanti raggi VED rossi e MQ blu per stati 1s, 2p, 3d, 4f. Destra: grafico lineare di densità di probabilità MQ con linee verticali marcanti raggi esatti VED](img/IT_estructuras_atomicas_ved.svg)
+!$$Strutture atomiche complete: due pannelli. Sinistra: grafico a barre confrontanti raggi VED rossi e MQ blu per stati 1s, 2p, 3d, 4f. Destra: grafico lineare di densità di probabilità MQ con linee verticali marcanti raggi esatti VED$$$img/IT_estructuras_atomicas_ved.svg$
 *Figura 9: Strutture atomiche dalla prospettiva Einstein-VED - Geometria esatta vs interpretazione probabilistica*
 
-![Confronto VED vs MQ: diagramma che contrasta l'approccio geometrico deterministico di Einstein-VED con l'approccio probabilistico della meccanica quantistica convenzionale](img/IT_comparacion_ved_mc.svg)
+!$$Confronto VED vs MQ: diagramma che contrasta l'approccio geometrico deterministico di Einstein-VED con l'approccio probabilistico della meccanica quantistica convenzionale$$$img/IT_comparacion_ved_mc.svg$
 *Figura 10: Confronto concettuale - Approccio geometrico deterministico vs probabilistico*
 
-![Evoluzione teorica del protone: linea del tempo con tre punti di errore mostrante transizione da MQ probabilistica con alta incertezza, passando per dati LHC sperimentali, fino a VED deterministica con precisione geometrica](img/IT_evolucion_teorica_proton.svg)
+!$$Evoluzione teorica del protone: linea del tempo con tre punti di errore mostrante transizione da MQ probabilistica con alta incertezza, passando per dati LHC sperimentali, fino a VED deterministica con precisione geometrica$$$img/IT_evolucion_teorica_proton.svg$
 *Figura 11: Evoluzione teorica - Da interpretazione probabilistica a geometria deterministica*
 
-![Confronto completo raggi protonici: tre barre orizzontali di incertezza in blu MQ, verde LHC e rosso VED, mostranti range da 0,5 a 1,9 fm con valori medi marcati](img/IT_protón_doble_escala_corregida.svg)
+!$$Confronto completo raggi protonici: tre barre orizzontali di incertezza in blu MQ, verde LHC e rosso VED, mostranti range da 0,5 a 1,9 fm con valori medi marcati$$$img/IT_protón_doble_escala_corregida.svg$
 *Figura 12: Confronto completo raggi protonici - Scala ampia mostrante differenze*
 
-![Confronto protone VED n=4: grafico che mostra la coincidenza esatta tra la previsione VED con n=4 e i dati sperimentali LHC](img/IT_proton_comparativa_ved_n4.svg)
+!$$Confronto protone VED n=4: grafico che mostra la coincidenza esatta tra la previsione VED con n=4 e i dati sperimentali LHC$$$img/IT_proton_comparativa_ved_n4.svg$
 *Figura 13: Confronto protone VED n=4 - Coincidenza esatta con geometria di 4 cicli*
 
-![Tabella comparativa protone VED n=4: tabella dettagliata mostrante valori numerici, precisioni e fondamenti teorici della previsione Einstein-VED](img/IT_tabla_comparativa_proton_ved_n4.svg)
+!$$Tabella comparativa protone VED n=4: tabella dettagliata mostrante valori numerici, precisioni e fondamenti teorici della previsione Einstein-VED$$$img/IT_tabla_comparativa_proton_ved_n4.svg$
 *Figura 14: Tabella comparativa protone VED n=4 - Dati numerici completi*
 
 ---
 
 ## 5. Entanglement Quantistico: Spiegazione Geometrica
 
-![Spiegazione geometrica entanglement: due diagrammi circolari. Sinistra: vista interna con particelle rossa e verde connesse da linea punteggiata dentro fronte d'onda blu. Destra: vista esterna con particelle separate e linee di visione da osservatore esterno](img/IT_entrelazamiento_geometrico_final.svg)
+!$$Spiegazione geometrica entanglement: due diagrammi circolari. Sinistra: vista interna con particelle rossa e verde connesse da linea punteggiata dentro fronte d'onda blu. Destra: vista esterna con particelle separate e linee di visione da osservatore esterno$$$img/IT_entrelazamiento_geometrico_final.svg$
 *Figura 15: Spiegazione geometrica dell'entanglement - Connessione spazio-tempo intrinseca e quadro completo Einstein-VED*
 
 ---
 
 ## 6. Concetti Fondamentali: Spazio-Tempo Confinato
 
-![Concetto spazio-tempo confinato: tre diagrammi. Sinistra: campo vettoriale blu uniforme rappresentante spazio-tempo piano. Centro: campo vettoriale rosso curvato formando vortice con cerchio di particella. Destra: grafico lineare mostrante transizione progressiva energia-materia](img/IT_espacio_tiempo_confinado.svg)  
+!$$Concetto spazio-tempo confinato: tre diagrammi. Sinistra: campo vettoriale blu uniforme rappresentante spazio-tempo piano. Centro: campo vettoriale rosso curvato formando vortice con cerchio di particella. Destra: grafico lineare mostrante transizione progressiva energia-materia$$$img/IT_espacio_tiempo_confinado.svg$  
 *Figura 16: Concetto di spazio-tempo confinato - Transizione energia → materia mediante curvatura geometrica*
 
 ---
@@ -323,23 +323,23 @@ Massa gravitazionale = Massa inerziale
 Materia = Energia = Spazio-tempo curvato e confinato
 
 **Dimostrazione geometrica:**
-![Concetto spazio-tempo confinato: tre diagrammi. Sinistra: campo vettoriale blu uniforme rappresentante spazio-tempo piano. Centro: campo vettoriale rosso curvato formando vortice con cerchio di particella. Destra: grafico lineare mostrante transizione progressiva energia-materia](img/IT_espacio_tiempo_confinado.svg)  
+!$$Concetto spazio-tempo confinato: tre diagrammi. Sinistra: campo vettoriale blu uniforme rappresentante spazio-tempo piano. Centro: campo vettoriale rosso curvato formando vortice con cerchio di particella. Destra: grafico lineare mostrante transizione progressiva energia-materia$$$img/IT_espacio_tiempo_confinado.svg$  
 *Figura 17: Transizione energia → materia - Sinistra: spazio-tempo piano. Centro: spazio-tempo curvato. Destra: struttura stabile confinata*
 
 ### 7.2 Dimostrazione per Casi Specifici
 
 **Caso 1: Elettrone come Onda Confinata**
-λ_e = h/(m_e c) = 2,426 × 10⁻¹² m
-r_e = α λ_e = 5,291 × 10⁻¹¹ m (raggio di Bohr)
+λ_e = h/$m_e c$ = 2,426 × 10⁻¹² m
+r_e = α λ_e = 5,291 × 10⁻¹¹ m $raggio di Bohr$
 
 **Interpretazione VED:** L'elettrone non "ha" un'onda associata **è** l'onda confinata.
 
 **Caso 2: Protone come Struttura Composita**
-![Previsioni esatte vs sperimentali: 4 pannelli. Superiore sinistro: barre VED rosse e LHC verdi per protone e neutrone con percentuali di precisione. Superiore destro: barre orizzontali confrontanti scale da protone a limite puntiforme. Inferiore sinistro: grafico logaritmico relazione massa-dimensione. Inferiore destro: testo esplicativo previsioni VED](img/IT_validacion_experimental.svg)
+!$$Previsioni esatte vs sperimentali: 4 pannelli. Superiore sinistro: barre VED rosse e LHC verdi per protone e neutrone con percentuali di precisione. Superiore destro: barre orizzontali confrontanti scale da protone a limite puntiforme. Inferiore sinistro: grafico logaritmico relazione massa-dimensione. Inferiore destro: testo esplicativo previsioni VED$$$img/IT_validacion_experimental.svg$
 *Figura 18: Raggio protonico esatto dalla geometria - Non è un "oggetto" ma una **configurazione geometrica stabile** dello spazio-tempo.*
 
 **Caso 3: Atomi come Geometrie Annidate**
-![Strutture atomiche complete: due pannelli. Sinistra: grafico a barre confrontanti raggi VED rossi e MQ blu per stati 1s, 2p, 3d, 4f. Destra: grafico lineare di densità di probabilità MQ con linee verticali marcanti raggi esatti VED](img/IT_estructuras_atomicas_ved.svg)
+!$$Strutture atomiche complete: due pannelli. Sinistra: grafico a barre confrontanti raggi VED rossi e MQ blu per stati 1s, 2p, 3d, 4f. Destra: grafico lineare di densità di probabilità MQ con linee verticali marcanti raggi esatti VED$$$img/IT_estructuras_atomicas_ved.svg$
 *Figura 19: Gli atomi sono **pattern geometrici gerarchici** dello spazio-tempo, non "nuvole di probabilità".*
 
 ### 7.3 La Scomparsa della "Sostanza Materiale"
@@ -352,7 +352,7 @@ e⁻ + e⁺ → γ + γ
 **Evidenza 2: Creazione di Particelle**
 γ + γ → e⁻ + e⁺
 
-**Interpretazione VED:** Lo spazio-tempo piano (energia) si **ristruttura** in geometrie confinate (materia).
+**Interpretazione VED:** Lo spazio-tempo piano $energia$ si **ristruttura** in geometrie confinate $materia$.
 
 **Evidenza 3: Equivalenza Massa-Energia**
 E = mc²
@@ -363,10 +363,10 @@ E = mc²
 
 **Livelli di Struttura Geometrica:**
 
-1. **Livello Fondamentale:** Spazio-tempo piano (vuoto quantistico)
-2. **Livello Particellare:** Onde confinate (elettroni, quark)
-3. **Livello Atomico:** Strutture composite (atomi, molecole)
-4. **Livello Cosmologico:** Geometria globale (universo in espansione)
+1. **Livello Fondamentale:** Spazio-tempo piano $vuoto quantistico$
+2. **Livello Particellare:** Onde confinate $elettroni, quark$
+3. **Livello Atomico:** Strutture composite $atomi, molecole$
+4. **Livello Cosmologico:** Geometria globale $universo in espansione$
 
 ### 7.5 Conseguenze Rivoluzionarie
 

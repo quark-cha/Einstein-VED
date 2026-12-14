@@ -1,0 +1,94 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Teoría de Gravedad Emergente desde la Geometría del Contenido",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "gravedad_emerge_geometria.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "teor_a_de_gravedad_emergente_desde_la_geometr_a_del_contenido",
+      "kind": "concept",
+      "name": "Teoría de Gravedad Emergente desde la Geometría del Contenido",
+      "description": "Este documento presenta el desarrollo completo y riguroso de la teoría que distingue entre contenedor y contenido, define la relación entre geometría interna del contenido y la constante gravitacional efectiva, incluye cálculos de G(n) para diferentes contenidos y explica la emergencia del G universal, conectándolo con el principio holográfico.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_contenedor_3s_t",
+      "kind": "concept",
+      "name": "1. Contenedor (3S + T)",
+      "description": "- Variedad diferenciable de 4 dimensiones:\n  M_contenedor = R^3 x R\n  donde 3S son dimensiones espaciales y T la dimensión temporal.\n- Corte temporal T(t0) = t0 permite observar la geometría del contenido en un instante.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_contenido_materia_y_energ_a",
+      "kind": "concept",
+      "name": "2. Contenido: materia y energía",
+      "description": "- Contenido: objeto físico dentro del contenedor con geometría interna propia.\n- Tipos de contenido:\n\n| Tipo | Dimensión n | Ejemplo | Geometría |\n|------|------------|---------|-----------|\n| 3D volumétrico | 3 | Protón | Volumen |\n| 2D superficial | 2 | Electrón | Superficie |\n| 2D límite | 2 | Horizonte de agujero negro | Superficie saturada |\n\n- Materia: espacio-tiempo confinado → G(n) finito.\n- Energía: contenido no confinado → G(n) → 0.\n- Cada partícula representa una cuerda a lo largo de T (tubo de mundo).\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_gravedad_efectiva_g_n",
+      "kind": "concept",
+      "name": "3. Gravedad efectiva G(n)",
+      "description": "- La gravedad surge de la geometría interna del contenido.\n- Cada contenido tiene G(n) según su dimensión efectiva y masa:\n  G(n) = h c / (n m^2)",
+      "deps": []
+    },
+    {
+      "id": "3_1_prot_n_3d_volum_trico",
+      "kind": "concept",
+      "name": "3.1 Protón (3D volumétrico)",
+      "description": "- Masa m_p, n=3\n- G_3 = h c / (3 m_p^2)",
+      "deps": []
+    },
+    {
+      "id": "3_2_electr_n_2d_superficial",
+      "kind": "concept",
+      "name": "3.2 Electrón (2D superficial)",
+      "description": "- Masa m_e, n=2\n- G_2 = h c / (2 m_e^2)",
+      "deps": []
+    },
+    {
+      "id": "3_3_onda_libre_contenido_no_confinado",
+      "kind": "concept",
+      "name": "3.3 Onda libre / contenido no confinado",
+      "description": "- Longitud de onda infinita λ → ∞\n- G(∞) → 0\n- Interpretación: partículas libres no generan gravedad efectiva.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_desarrollo_conceptual_de_g_n_y_cuantizaci_n",
+      "kind": "concept",
+      "name": "4. Desarrollo conceptual de G(n) y cuantización",
+      "description": "- Considerando un contenido confinado y su relación con el horizonte de un agujero negro:\n  - Contenido 2D límite → G(2) = G universal\n  - Solo depende de la geometría, no de h, ħ o c.\n- Interpretación: G(n) es cuantizable y geométrico.\n- Conecta con el principio holográfico: toda la gravedad queda codificada en la superficie 2D del horizonte.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "5_materia_y_energ_a",
+      "kind": "concept",
+      "name": "5. Materia y energía",
+      "description": "- Materia: confinamiento geométrico → espacio-tiempo estructurado → G(n) finito.\n- Energía: ausencia de confinamiento → geometría libre → G(n) → 0.\n- Cada partícula: cuerda temporal a lo largo de T.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "6_agujero_negro_y_g_universal",
+      "kind": "concept",
+      "name": "6. Agujero negro y G universal",
+      "description": "- Contenido 2D límite (horizonte) fija G(2) = G\n- Tiempo del contenedor T(t0) fijado\n- Masa codificada en área → conexión con principio holográfico\n- Emergen propiedades universales de gravedad sin depender de constantes físicas externas.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "7_resumen_conceptual_riguroso",
+      "kind": "concept",
+      "name": "7. Resumen conceptual riguroso",
+      "description": "1. La gravedad surge de la geometría del contenido.\n2. Dimensión efectiva n determina G(n).\n3. Solo contenido 2D límite → G universal.\n4. Contenido no confinado → onda libre → G(n) → 0.\n5. Materia = confinamiento; energía = ausencia de confinamiento.\n6. Partículas = cuerdas temporales.\n7. Principio holográfico: G universal depende únicamente de la superficie 2D del horizonte.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "8_anexo_resumen_accesible",
+      "kind": "concept",
+      "name": "8. Anexo: resumen accesible",
+      "description": "1. Contenedor (3S + T): corte temporal T(t0) permite ver geometría en un instante.\n2. Contenido: geometría interna (3D, 2D, 2D límite) determina gravedad.\n3. Gravedad efectiva G(n): depende de n y masa; G universal solo para contenido 2D límite.\n4. Onda libre / no confinado: longitud de onda infinita → G(n) -> 0.\n5. Materia = confinamiento; energía = geometría libre; partículas = cuerdas temporales.\n6. Este marco unifica partículas, ondas libres y agujeros negros en un único concepto geométrico.",
+      "deps": []
+    }
+  ]
+}

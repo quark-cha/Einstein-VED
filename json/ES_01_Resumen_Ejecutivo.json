@@ -1,0 +1,239 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Teoría Einstein-VED: Unificación Geométrica Determinista",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "ES_01_Resumen_Ejecutivo.md",
+  "authors": [
+    {
+      "name": "Victor Estrada Díaz",
+      "conflict_of_interest": "none"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "teor_a_einstein_ved_unificaci_n_geom_trica_determinista",
+      "kind": "concept",
+      "name": "Teoría Einstein-VED: Unificación Geométrica Determinista",
+      "description": "**Autor:** Victor Estrada Díaz  \n**Repositorio:** https://github.com/quark-cha/Einstein-VED  \n**Fecha:** Noviembre 2025\n\n---",
+      "deps": []
+    },
+    {
+      "id": "postulados_fundamentales",
+      "kind": "concept",
+      "name": "Postulados Fundamentales",
+      "description": "Postulados Fundamentales",
+      "deps": []
+    },
+    {
+      "id": "1_principio_de_equivalencia_extendido",
+      "kind": "concept",
+      "name": "1. Principio de Equivalencia Extendido",
+      "description": "Materia = Energía = Espacio-tiempo estructurado",
+      "deps": []
+    },
+    {
+      "id": "2_determinismo_geom_trico",
+      "kind": "concept",
+      "name": "2. Determinismo Geométrico",
+      "description": "La probabilidad cuántica es epistemológica, no ontológica",
+      "deps": []
+    },
+    {
+      "id": "3_confinamiento_por_ondas_estacionarias",
+      "kind": "concept",
+      "name": "3. Confinamiento por Ondas Estacionarias",
+      "description": "L = nλ (condición de cuantización geométrica)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "geometr_a_de_confinamiento",
+      "kind": "concept",
+      "name": "Geometría de Confinamiento",
+      "description": "Geometría de Confinamiento",
+      "deps": []
+    },
+    {
+      "id": "dimensionalidad_y_estad_stica",
+      "kind": "concept",
+      "name": "Dimensionalidad y Estadística",
+      "description": "| Partícula | Confinamiento | Dimensión | n característico |\n|-----------|---------------|-----------|------------------|\n| Protón | Volumétrico | 3D | n = 4 |\n| Electrón | Superficial | 2D | n = 137 |\n| Fotón | No confinado | 0D | n = 0 |",
+      "deps": []
+    },
+    {
+      "id": "ecuaci_n_fundamental",
+      "kind": "concept",
+      "name": "Ecuación Fundamental",
+      "description": "Radio_partícula = (n × λ) / (2π)  \ndonde λ = h/(m·c)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "reinterpretaci_n_de_part_culas",
+      "kind": "concept",
+      "name": "Reinterpretación de Partículas",
+      "description": "Reinterpretación de Partículas",
+      "deps": []
+    },
+    {
+      "id": "prot_n_como_onda_3d",
+      "kind": "concept",
+      "name": "Protón como Onda 3D",
+      "description": "n = 4 → 4 dimensiones espacio-temporales  \nRadio predicho: 0.84118 fm  \nExperimental: 0.84087 ± 0.014 fm  \nPrecisión: 99.96%",
+      "deps": []
+    },
+    {
+      "id": "electr_n_como_superficie_2d",
+      "kind": "concept",
+      "name": "Electrón como Superficie 2D",
+      "description": "n = 137 = α⁻¹ (constante estructura fina)  \nNO es partícula puntual - ES superficie completa",
+      "deps": []
+    },
+    {
+      "id": "quarks_como_dipolos_geom_tricos",
+      "kind": "concept",
+      "name": "Quarks como Dipolos Geométricos",
+      "description": "3 colores = anclaje a 3 dimensiones espaciales  \nNo se pueden aislar → ruptura dipolar crea jets",
+      "deps": []
+    },
+    {
+      "id": "neutr_n_como_sistema_compuesto",
+      "kind": "concept",
+      "name": "Neutrón como Sistema Compuesto",
+      "description": "Neutrón = Protón(n=4) + Electrón + Antineutrino  \nRadio predicho: 0.84367 fm vs Experimental: ≈ 0.842 fm\n\n---",
+      "deps": []
+    },
+    {
+      "id": "resoluci_n_de_paradojas_cu_nticas",
+      "kind": "concept",
+      "name": "Resolución de Paradojas Cuánticas",
+      "description": "Resolución de Paradojas Cuánticas",
+      "deps": []
+    },
+    {
+      "id": "fin_del_colapso",
+      "kind": "concept",
+      "name": "Fin del Colapso",
+      "description": "NO existe colapso - geometría siempre definida",
+      "deps": []
+    },
+    {
+      "id": "entrelazamiento",
+      "kind": "concept",
+      "name": "Entrelazamiento",
+      "description": "Geometría espacio-temporal COMPARTIDA",
+      "deps": []
+    },
+    {
+      "id": "superposici_n",
+      "kind": "concept",
+      "name": "Superposición",
+      "description": "Desconocimiento de geometría específica",
+      "deps": []
+    },
+    {
+      "id": "doble_rendija",
+      "kind": "concept",
+      "name": "Doble Rendija",
+      "description": "Superficie completa interactúa con ambas rendijas",
+      "deps": []
+    },
+    {
+      "id": "estad_stica_cu_ntica",
+      "kind": "concept",
+      "name": "Estadística Cuántica",
+      "description": "Bose-Einstein (3D) vs Fermi-Dirac (2D)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "evidencia_experimental",
+      "kind": "concept",
+      "name": "Evidencia Experimental",
+      "description": "| Predicción | VED | Experimental | Precisión |\n|------------|-----|--------------|-----------|\n| Radio protón | 0.84118 fm | 0.84087 fm | 99.96% |\n| Radio neutrón | 0.84367 fm | ≈ 0.842 fm | 99.8% |\n| Radio Bohr | 5.291e-11 m | 5.291e-11 m | 100% |\n\n---",
+      "deps": []
+    },
+    {
+      "id": "predicciones_comprobables",
+      "kind": "concept",
+      "name": "Predicciones Comprobables",
+      "description": "Predicciones Comprobables",
+      "deps": []
+    },
+    {
+      "id": "predicciones_cuantitativas",
+      "kind": "concept",
+      "name": "Predicciones Cuantitativas",
+      "description": "- Masa del pión desde geometría mesónica\n- Momento magnético protón: precisión 0.01%\n- Transiciones dimensionales 2D↔3D",
+      "deps": []
+    },
+    {
+      "id": "experimentos_cruciales",
+      "kind": "concept",
+      "name": "Experimentos Cruciales",
+      "description": "- Dispersión deep-inelastic a 10⁻¹³ m\n- Interferometría electrón individual\n- Precisión en constantes fundamentales\n\n---",
+      "deps": []
+    },
+    {
+      "id": "aplicaciones_tecnol_gicas",
+      "kind": "concept",
+      "name": "Aplicaciones Tecnológicas",
+      "description": "Aplicaciones Tecnológicas",
+      "deps": []
+    },
+    {
+      "id": "electr_nica_determinista",
+      "kind": "concept",
+      "name": "Electrónica Determinista",
+      "description": "- Semiconductores con precisión atómica\n- Eliminación variabilidad en chips\n- Band gaps calculados geométricamente",
+      "deps": []
+    },
+    {
+      "id": "materiales_cu_nticos",
+      "kind": "concept",
+      "name": "Materiales Cuánticos",
+      "description": "- Superconductores con Tc predecible  \n- Aislantes topológicos diseñados\n- Materiales 2D propiedades exactas",
+      "deps": []
+    },
+    {
+      "id": "nuevas_tecnolog_as",
+      "kind": "concept",
+      "name": "Nuevas Tecnologías",
+      "description": "- Electrónica molecular precisa\n- Fotónica cuántica determinista\n- Sensores precisión atómica\n\n---",
+      "deps": []
+    },
+    {
+      "id": "implicaciones_filos_ficas",
+      "kind": "concept",
+      "name": "Implicaciones Filosóficas",
+      "description": "Implicaciones Filosóficas",
+      "deps": []
+    },
+    {
+      "id": "fin_de_copenhague",
+      "kind": "concept",
+      "name": "Fin de Copenhague",
+      "description": "MC estándar es descripción efectiva, no fundamental",
+      "deps": []
+    },
+    {
+      "id": "realismo_cient_fico",
+      "kind": "concept",
+      "name": "Realismo Científico",
+      "description": "Partículas tienen propiedades definidas",
+      "deps": []
+    },
+    {
+      "id": "unificaci_n",
+      "kind": "concept",
+      "name": "Unificación",
+      "description": "Relatividad General + Mecánica Cuántica = Geometría Determinista\n\n---",
+      "deps": []
+    },
+    {
+      "id": "conclusi_n",
+      "kind": "concept",
+      "name": "Conclusión",
+      "description": "- ✅ Reemplaza probabilidad por determinismo geométrico\n- ✅ Explica paradojas desde geometría espacio-temporal  \n- ✅ Predice con precisión experimental verificada\n- ✅ Unifica física cuántica y relatividad\n- ✅ Habilita nuevas tecnologías\n\n**Einstein tenía razón:** El universo es geométricamente determinista.\n\n---\n\n*Teoría Einstein-VED - Victor Estrada Díaz - Diciembre 2024*",
+      "deps": []
+    }
+  ]
+}

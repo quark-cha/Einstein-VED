@@ -1,0 +1,164 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "DÉMONSTRATION MATHÉMATIQUE RIGOUREUSE pour les particules comme espace-temps : THÉORIE EINSTEIN-VED",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "FR_10_Apendice_Prueba_Matematica.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "d_monstration_math_matique_rigoureuse_pour_les_particules_comme_espace_temps_th_orie_einstein_ved",
+      "kind": "concept",
+      "name": "DÉMONSTRATION MATHÉMATIQUE RIGOUREUSE pour les particules comme espace-temps : THÉORIE EINSTEIN-VED",
+      "description": "DÉMONSTRATION MATHÉMATIQUE RIGOUREUSE pour les particules comme espace-temps : THÉORIE EINSTEIN-VED",
+      "deps": []
+    },
+    {
+      "id": "fondements_g_om_triques_des_particules_comme_ondes_auto_confin_es",
+      "kind": "concept",
+      "name": "Fondements Géométriques des Particules comme Ondes Auto-confinées",
+      "description": "[La théorie qui réconciliera la Mécanique Quantique avec la Relativité d'Einstein (PDF en espagnol)](https://estradad.es/teorias/pdf/FR_Teoria_Einstein-VED.pdf)  \n\n- [Enregistrement Zenodo](https://zenodo.org/records/17203234)  \n- [ORCID](https://orcid.org/0000-0001-9942-1021)  \n- [Licence](https://estradad.es/licencia.php)\n- [Web](https://estradad.es)",
+      "deps": []
+    },
+    {
+      "id": "1_postulats_fondamentaux",
+      "kind": "concept",
+      "name": "1. POSTULATS FONDAMENTAUX",
+      "description": "1. POSTULATS FONDAMENTAUX",
+      "deps": []
+    },
+    {
+      "id": "1_1_g_om_trie_espace_temps",
+      "kind": "concept",
+      "name": "1.1. Géométrie Espace-Temps",
+      "description": "L'univers est une variété différentiable $\\mathcal{M} = \\mathbb{R}^4$ avec métrique :\n$$ds^2 = dt^2 - dx^2 - dy^2 - dz^2$$\nUnités naturelles : $c = \\hbar = 1$.",
+      "deps": []
+    },
+    {
+      "id": "1_2_nature_des_particules",
+      "kind": "concept",
+      "name": "1.2. Nature des Particules",
+      "description": "Toute particule massive est un **champ scalaire complexe** $\\psi: \\mathcal{M} \\to \\mathbb{C}$ qui satisfait :\n$$\\Box \\psi + \\lambda |\\psi|^2 \\psi = 0$$\navec conditions d'**auto-confinement**.",
+      "deps": []
+    },
+    {
+      "id": "2_d_duction_de_l_auto_confinement",
+      "kind": "concept",
+      "name": "2. DÉDUCTION DE L'AUTO-CONFINEMENT",
+      "description": "2. DÉDUCTION DE L'AUTO-CONFINEMENT",
+      "deps": []
+    },
+    {
+      "id": "2_1_nergie_du_champ",
+      "kind": "concept",
+      "name": "2.1. Énergie du Champ",
+      "description": "Pour $\\psi(\\vec{r}, t) = \\phi(\\vec{r}) e^{-i\\omega t}$ :\n$$E[\\phi] = \\int_{\\mathbb{R}^3} \\left[ |\\nabla \\phi|^2 + \\frac{\\lambda}{2} |\\phi|^4 \\right] d^3x$$\nsous la contrainte :\n$$\\int_{\\mathbb{R}^3} |\\phi|^2 d^3x = 1$$",
+      "deps": []
+    },
+    {
+      "id": "2_2_principe_variationnel",
+      "kind": "concept",
+      "name": "2.2. Principe Variationnel",
+      "description": "$$\\mathcal{L}[\\phi] = E[\\phi] - \\mu \\left( \\int |\\phi|^2 d^3x - 1 \\right)$$\n$$\\delta \\mathcal{L} = 0 \\Rightarrow -\\nabla^2 \\phi + \\lambda |\\phi|^2 \\phi = \\mu \\phi$$",
+      "deps": []
+    },
+    {
+      "id": "3_solution_pour_particule_libre",
+      "kind": "concept",
+      "name": "3. SOLUTION POUR PARTICULE LIBRE",
+      "description": "3. SOLUTION POUR PARTICULE LIBRE",
+      "deps": []
+    },
+    {
+      "id": "3_1_ansatz_sph_rique",
+      "kind": "concept",
+      "name": "3.1. Ansatz Sphérique",
+      "description": "$$\\phi(r) = A \\cdot \\text{sech}\\left( \\frac{r}{R} \\right)$$",
+      "deps": []
+    },
+    {
+      "id": "3_2_condition_de_quantification",
+      "kind": "concept",
+      "name": "3.2. Condition de Quantification",
+      "description": "$$E = \\mu = m c^2$$\nQuand $r \\to \\infty$ :\n$$-\\nabla^2 \\phi \\approx m^2 \\phi \\Rightarrow \\phi \\sim \\frac{e^{-mr}}{r}$$\n$$R_C = \\frac{1}{m} = \\frac{\\hbar}{mc}$$",
+      "deps": []
+    },
+    {
+      "id": "4_v_rification_exp_rimentale",
+      "kind": "concept",
+      "name": "4. VÉRIFICATION EXPÉRIMENTALE",
+      "description": "| Particule | Masse (MeV) | $R_C$ Théorique (m) | $R$ Expérimental (m) |\n|-----------|-------------|---------------------|----------------------|\n| Électron  | 0.511       | $3.86 \\times 10^{-13}$ | $< 10^{-18}$ |\n| Proton    | 938.3       | $2.10 \\times 10^{-16}$ | $8.4 \\times 10^{-16}$ |",
+      "deps": []
+    },
+    {
+      "id": "5_extension_aux_syst_mes_li_s",
+      "kind": "concept",
+      "name": "5. EXTENSION AUX SYSTÈMES LIÉS",
+      "description": "5. EXTENSION AUX SYSTÈMES LIÉS",
+      "deps": []
+    },
+    {
+      "id": "5_1_atome_d_hydrog_ne",
+      "kind": "concept",
+      "name": "5.1. Atome d'Hydrogène",
+      "description": "$$-\\nabla^2 \\phi - \\frac{\\alpha}{r} \\phi + \\lambda |\\phi|^2 \\phi = E \\phi$$",
+      "deps": []
+    },
+    {
+      "id": "5_2_condition_de_r_sonance",
+      "kind": "concept",
+      "name": "5.2. Condition de Résonance",
+      "description": "$$\\oint \\vec{p} \\cdot d\\vec{r} = 2\\pi n \\hbar$$\n$$E_n = -\\frac{\\alpha^2 m}{2n^2}$$",
+      "deps": []
+    },
+    {
+      "id": "6_implications_th_oriques",
+      "kind": "concept",
+      "name": "6. IMPLICATIONS THÉORIQUES",
+      "description": "6. IMPLICATIONS THÉORIQUES",
+      "deps": []
+    },
+    {
+      "id": "6_1_r_solution_des_paradoxes",
+      "kind": "concept",
+      "name": "6.1. Résolution des Paradoxes",
+      "description": "- **Intrication** : Particules partageant un mode résonant\n- **Superposition** : Chevauchlement de motifs ondulatoires  \n- **Effondrement** : Transition entre modes résonants",
+      "deps": []
+    },
+    {
+      "id": "6_2_unification_avec_la_relativit",
+      "kind": "concept",
+      "name": "6.2. Unification avec la Relativité",
+      "description": "$$(i\\gamma^\\mu \\partial_\\mu - m)\\psi = 0$$",
+      "deps": []
+    },
+    {
+      "id": "7_pr_dictions_testables",
+      "kind": "concept",
+      "name": "7. PRÉDICTIONS TESTABLES",
+      "description": "7. PRÉDICTIONS TESTABLES",
+      "deps": []
+    },
+    {
+      "id": "7_1_modifications_basse_nergie",
+      "kind": "concept",
+      "name": "7.1. Modifications à Basse Énergie",
+      "description": "$$V(r) = -\\frac{\\alpha}{r} \\left( 1 + e^{-r/R_C} \\right)$$",
+      "deps": []
+    },
+    {
+      "id": "7_2_nouveaux_tats_r_sonants",
+      "kind": "concept",
+      "name": "7.2. Nouveaux États Résonants",
+      "description": "$$m_n = n \\cdot m_1, \\quad n \\in \\mathbb{N}$$",
+      "deps": []
+    },
+    {
+      "id": "8_conclusion",
+      "kind": "concept",
+      "name": "8. CONCLUSION",
+      "description": "1. ✅ Les équations de champ + auto-confinement reproduisent **masses et tailles**\n2. ✅ Le **rayon de Compton** émerge comme échelle naturelle\n3. ✅ La **quantification** découle des conditions de résonance  \n4. ✅ Cohérent avec les données expérimentales\n\n**La théorie Einstein-VED fournit une description géométrique unifiée résolvant les paradoxes quantiques.**",
+      "deps": []
+    }
+  ]
+}

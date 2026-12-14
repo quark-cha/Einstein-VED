@@ -4,8 +4,8 @@
 ## 🎓 Marco académico
 
 ### Identificación académica
-- **ORCID:** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)
-- **Zenodo (trabajo original):** [[10.5281/zenodo.17371253](https://doi.org/10.5281/zenodo.17371253)]()
+- **ORCID:** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$
+- **Zenodo $trabajo original$:** $$$$10.5281/zenodo.17371253$$$https://doi.org/10.5281/zenodo.17371253$$$$$
 
 ### Derivación y relación
 Este repositorio implementa computacionalmente la teoría **Einstein-VED** presentada originalmente en Zenodo. Contiene:
@@ -36,20 +36,20 @@ Este repositorio implementa computacionalmente la teoría **Einstein-VED** prese
 4. **La libertad en universo determinista:** Ontología del camino único
 
 ### 🔍 Núcleo conceptual
-- **Fuera del tiempo:** Determinismo completo (Einstein tenía razón)
-- **Dentro del tiempo:** Indeterminación experiencial (Bohr tenía razón)
+- **Fuera del tiempo:** Determinismo completo $Einstein tenía razón$
+- **Dentro del tiempo:** Indeterminación experiencial $Bohr tenía razón$
 - **No son contradictorios:** Son perspectivas diferentes de la misma realidad
 
 ### 📊 Resultados clave
-- Cálculo de G = 6.674 × 10⁻¹¹ m³/kg·s² (coincidencia 98% con valor experimental)
-- Radio del protón predicho: 0.841 fm (coincidencia 99.95% con medidas LHC)
+- Cálculo de G = 6.674 × 10⁻¹¹ m³/kg·s² $coincidencia 98% con valor experimental$
+- Radio del protón predicho: 0.841 fm $coincidencia 99.95% con medidas LHC$
 - Derivación geométrica de la constante de estructura fina
 
 ### 🛠️ Contenido del repositorio
-- Artículo científico completo (LaTeX + PDF)
+- Artículo científico completo $LaTeX + PDF$
 - Código Python para todos los cálculos
 - Figuras y visualizaciones
-- Herramientas de accesibilidad (para ciegos) en la web, https://estradad.es/ [Einstein-VED]
+- Herramientas de accesibilidad $para ciegos$ en la web, https://estradad.es/ $$Einstein-VED$$
     Audio descripcion de los articulos
     Documentos cumpliendo sus requisitos   
 - Utilidades de traducción

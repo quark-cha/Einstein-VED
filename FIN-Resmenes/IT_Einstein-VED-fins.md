@@ -10,7 +10,7 @@
 
 ---
 
-## 2. Numero di onde di confinamento \(n\)
+## 2. Numero di onde di confinamento \$n\$
 - La stabilità di un'onda esige **chiusura di fase completa**:
 $$L = n \lambda, \quad n \in \mathbb{Z}^+$$
 - **n è esatto, non arbitrario**: corrisponde al numero di onde complete nel confinamento.
@@ -21,16 +21,16 @@ $$L = n \lambda, \quad n \in \mathbb{Z}^+$$
 
 ## 3. Particelle elementari
 
-**Protone (3D volumetrico)**
+**Protone $3D volumetrico$**
 $$R_p = \frac{n\hbar}{m_p c}, \quad n = 4$$
 - Raggio esatto entro i limiti sperimentali.
 - n = 4 sorge dalla geometria minima di chiusura in 4D.
 
-**Elettrone (2D superficiale)**
+**Elettrone $2D superficiale$**
 $$R_e = \frac{n\hbar}{m_e c}, \quad n_\text{min} = 137$$
 - n = 137 è **il minimo compatibile con confinamento fuori dal nucleo**.
 - Orbitali superiori: n > 137 → stati consecutivi.
-- La "costante di struttura fine" \(\alpha^{-1} \approx 137\) **sorge dalla geometria**, non è fondamentale.
+- La "costante di struttura fine" \$\alpha^{-1} \approx 137\$ **sorge dalla geometria**, non è fondamentale.
 
 ---
 
@@ -46,8 +46,8 @@ $$R = \frac{n \hbar}{m c} \quad \Rightarrow \quad m = \frac{n \hbar}{R c}$$
 $$\frac{n \hbar}{R_\text{VED} c} = \frac{R_s c^2}{2G} \quad \Rightarrow \quad G = \frac{R_\text{VED} R_s c^3}{2 n \hbar}$$
 
 ### 5.1 Distinzione dei raggi
-- **Raggio VED \(R_\text{VED}\)**: contiene n, determina la massa dal confinamento interno della particella.
-- **Raggio di Schwarzschild \(R_s\)**: contiene G, rappresenta la geometria gravitazionale esterna.
+- **Raggio VED \$R_\text{VED}\$**: contiene n, determina la massa dal confinamento interno della particella.
+- **Raggio di Schwarzschild \$R_s\$**: contiene G, rappresenta la geometria gravitazionale esterna.
 - **Non sono uguali**, ognuno riflette un aspetto fisico diverso.
 
 ### 5.2 Prodotto costante
@@ -61,7 +61,7 @@ $$R_\text{VED} \cdot R_s = \frac{2 n \hbar G}{c^3} = \text{costante}$$
 ## 6. Interpretazione olografica
 - L'universo può considerarsi **una proiezione 2D**.
 - La gravità **emerge dalla geometria della superficie** e dal numero di onde di particelle confinate.
-- Onde libere non confinate (energia) → n → ∞ → non producono gravità.
+- Onde libere non confinate $energia$ → n → ∞ → non producono gravità.
 
 ---
 
@@ -69,8 +69,8 @@ $$R_\text{VED} \cdot R_s = \frac{2 n \hbar G}{c^3} = \text{costante}$$
 1. Protone: n = 4 → raggio esatto.
 2. Elettrone: n = 137 → primo orbitale; n > 137 → orbitali successivi.
 3. G = G_oss emerge per n = 2.
-4. Energia libera (n → ∞) → senza gravità.
-5. \(\alpha^{-1} = 137\) → conseguenza geometrica, non fondamentale.
+4. Energia libera $n → ∞$ → senza gravità.
+5. \$\alpha^{-1} = 137\$ → conseguenza geometrica, non fondamentale.
 6. Tutto derivato da **geometria e onde deterministiche**, senza meccanica quantistica probabilistica.
 
 ---
@@ -81,7 +81,7 @@ $$R_\text{VED} \cdot R_s = \frac{2 n \hbar G}{c^3} = \text{costante}$$
 - **n = numero intero di onde di confinamento**
 - **Massa e gravità = proprietà emergenti di n e raggi**
 - **Raggi VED e Schwarzschild = funzioni distinte, il loro prodotto costante definisce G**
-- **Costanti fisiche (α, G) = conseguenza di geometria e olografia**, non parametri fondamentali.
+- **Costanti fisiche $α, G$ = conseguenza di geometria e olografia**, non parametri fondamentali.
 
 ---
 
@@ -92,26 +92,26 @@ $$R_\text{VED} \cdot R_s = \frac{2 n \hbar G}{c^3} = \text{costante}$$
 # TEORIA EINSTEIN-VED: SVILUPPO COMPLETO E RIGOROSO
 
 ## INDICE
-1. [PRINCIPI FONDAMENTALI](#1-principi-fondamentali)
-2. [SVILUPPO MATEMATICO](#2-sviluppo-matematico)
-3. [RAGGIO VED E MASSA](#3-raggio-ved-e-massa)
-4. [RELAZIONE CON LA GRAVITÀ](#4-relazione-con-la-gravità)
-5. [PROVA EMPIRICA: LA QUANTIZZAZIONE DI G](#5-prova-empirica-la-quantizzazione-di-g)
-6. [SPETTRO DI n E PARTICELLE](#6-spettro-di-n-e-particelle)
-7. [CONFINAMENTO VS ENERGIA LIBERA](#7-confinamento-vs-energia-libera)
-8. [CONTENITORE E CONTENUTO](#8-contenitore-e-contenuto)
-9. [DETERMINISMO E REALISMO](#9-determinismo-e-realismo)
-10. [CONCLUSIONI E PREVISIONI](#10-conclusioni-e-previsioni)
+1. $$PRINCIPI FONDAMENTALI$$$#1-principi-fondamentali$
+2. $$SVILUPPO MATEMATICO$$$#2-sviluppo-matematico$
+3. $$RAGGIO VED E MASSA$$$#3-raggio-ved-e-massa$
+4. $$RELAZIONE CON LA GRAVITÀ$$$#4-relazione-con-la-gravità$
+5. $$PROVA EMPIRICA: LA QUANTIZZAZIONE DI G$$$#5-prova-empirica-la-quantizzazione-di-g$
+6. $$SPETTRO DI n E PARTICELLE$$$#6-spettro-di-n-e-particelle$
+7. $$CONFINAMENTO VS ENERGIA LIBERA$$$#7-confinamento-vs-energia-libera$
+8. $$CONTENITORE E CONTENUTO$$$#8-contenitore-e-contenuto$
+9. $$DETERMINISMO E REALISMO$$$#9-determinismo-e-realismo$
+10. $$CONCLUSIONI E PREVISIONI$$$#10-conclusioni-e-previsioni$
 
 ---
 
 ## 1. PRINCIPI FONDAMENTALI
 
 ### 1.1 Ontologia dello spazio-tempo
-Lo spazio-tempo è l'unica realtà fisica esistente. Coordinate: $(T, X, Y, Z)$ o $3S + T$. È continuo: $\mathbb{R}^4$.
+Lo spazio-tempo è l'unica realtà fisica esistente. Coordinate: $$T, X, Y, Z$$ o $3S + T$. È continuo: $\mathbb{R}^4$.
 
 ### 1.2 Materia ed energia come modi dello spazio-tempo
-Non esiste separazione tra "contenitore" (spazio-tempo) e "contenuto" (materia). La **materia** è un'onda dello spazio-tempo confinata, mentre l'**energia** è un'onda non confinata.
+Non esiste separazione tra "contenitore" $spazio-tempo$ e "contenuto" $materia$. La **materia** è un'onda dello spazio-tempo confinata, mentre l'**energia** è un'onda non confinata.
 
 ### 1.3 Principio di confinamento geometrico
 Un'onda può essere stabile solo se soddisfa la condizione di risonanza:
@@ -128,22 +128,22 @@ La realtà è 100% deterministica. La probabilità quantistica è ignoranza epis
 
 ## 2. SVILUPPO MATEMATICO
 
-### 2.1 Base relativistica (unità naturali $c=1$)
+### 2.1 Base relativistica $unità naturali $c=1$$
 Trasformazioni di Lorentz:
-$$t' = \gamma(t - vS), \quad S' = \gamma(S - vt), \quad \gamma = \frac{1}{\sqrt{1-v^2}}$$
+$$t' = \gamma$t - vS$, \quad S' = \gamma$S - vt$, \quad \gamma = \frac{1}{\sqrt{1-v^2}}$$
 
 Forma differenziale:
-$$dt' = \gamma(dt - v\,dS), \quad dS' = \gamma(dS - v\,dt)$$
+$$dt' = \gamma$dt - v\,dS$, \quad dS' = \gamma$dS - v\,dt$$$
 
-Relazione pitagorica differenziale (fondamentale) che si deduce direttamente:
+Relazione pitagorica differenziale $fondamentale$ che si deduce direttamente:
 $$dt^2 = dS^2 + d\tau^2$$
 dove $d\tau$ è il tempo proprio dell'osservato e $dt$ è il tempo dell'osservatore.
 
-### 2.2 Contenitore (3S + T)
+### 2.2 Contenitore $3S + T$
 - Varietà differenziabile di 4 dimensioni:
   M_contenitore = R^3 × R
   dove 3S sono dimensioni spaziali e T è temporale.
-- Taglio temporale T(t0) permette di osservare la geometria del contenuto in un istante.
+- Taglio temporale T$t0$ permette di osservare la geometria del contenuto in un istante.
 
 ### 2.3 Contenuto: materia ed energia
 L'idea si basa su **pura geometria**.
@@ -165,7 +165,7 @@ Se conosciamo $\lambda$, è equivalente a conoscere la **lunghezza del perimetro
 Infatti, questa idea **geometrica e deterministica** ci permette di calcolare con precisione il **raggio del protone**. In uno spazio di 4 dimensioni, osserviamo che è richiesto almeno **n=4** affinché l'onda si confini correttamente, indicando che **n ha una relazione diretta con la dimensionalità e il volume dello spazio di confinamento**.
 
 Ciò ci permette di ottenere il raggio del protone in modo **non probabilistico, esatto e deterministico**, con una **precisione molto maggiore di qualsiasi misurazione sperimentale attuale**, ponendo una **sfida di verifica futura**.
-$$R_p = \frac{n \hbar}{m_p c} = \frac{4 \cdot 1.0545718 \times 10^{-34}\, \text{J·s}}{(1.6726 \times 10^{-27}\, \text{kg}) (2.9979 \times 10^8\, \text{m/s})} \approx 8.42 \times 10^{-16}\, \text{m}$$
+$$R_p = \frac{n \hbar}{m_p c} = \frac{4 \cdot 1.0545718 \times 10^{-34}\, \text{J·s}}{$1.6726 \times 10^{-27}\, \text{kg}$ $2.9979 \times 10^8\, \text{m/s}$} \approx 8.42 \times 10^{-16}\, \text{m}$$
 
 Confrontando con i **limiti sperimentali attuali**, che collocano il raggio del protone approssimativamente a:
 $$R_p^{\text{exp}} \sim 0.841 \times 10^{-15}\, \text{m} \pm 0.001\, \text{fm}$$
@@ -177,7 +177,7 @@ Quindi, possiamo affermare rigorosamente:
 
 Così definiamo:
 - **Particelle ed energia**: come modi dello spazio-tempo, dove l'energia è libera e la materia è confinata.
-- **Contenuto e contenitore**: la qualità del contenuto (onde) e la geometria che le limita (confinamento).
+- **Contenuto e contenitore**: la qualità del contenuto $onde$ e la geometria che le limita $confinamento$.
 
 | Tipo               | Dimensione n | Esempio               | Geometria         |
 |-------------------|-------------|----------------------|------------------|
@@ -197,7 +197,7 @@ Questa è la **lunghezza d'onda di Compton** reinterpretata come la lunghezza d'
 Per confinamento circolare:
 $$2\pi R = n\lambda = n\cdot\frac{h}{mc}$$
 
-Semplificando con $\hbar = h/(2\pi)$ otteniamo l'**equazione fondamentale del raggio VED**:
+Semplificando con $\hbar = h/$2\pi$$ otteniamo l'**equazione fondamentale del raggio VED**:
 $$\boxed{R = \frac{n\hbar}{mc}}$$
 o equivalentemente:
 $$\boxed{m = \frac{n\hbar}{Rc}}$$
@@ -211,10 +211,10 @@ $$R_{\text{VED}} = \frac{n\hbar}{mc}$$
 
 ### 3.2 La massa come fenomeno emergente
 La massa non è una proprietà primitiva, ma **emerge** da:
-- $n$: numero di modi di confinamento (intero)
-- $R$: raggio di confinamento (lunghezza)
+- $n$: numero di modi di confinamento $intero$
+- $R$: raggio di confinamento $lunghezza$
 
-La relazione $m \propto n/R$ mostra che per un raggio fisso, più modi (n maggiore) implicano più massa, e per un n fisso, un raggio maggiore implica meno massa.
+La relazione $m \propto n/R$ mostra che per un raggio fisso, più modi $n maggiore$ implicano più massa, e per un n fisso, un raggio maggiore implica meno massa.
 
 ---
 
@@ -235,7 +235,7 @@ $$\boxed{R_{\text{VED}} \cdot R_s = \frac{2n\hbar G}{c^3}}$$
 Risolvendo per $G$ dalla relazione precedente:
 $$G = \frac{R_{\text{VED}} \cdot R_s \cdot c^3}{2n\hbar}$$
 
-In unità naturali ($c = \hbar = 1$), questo si semplifica a:
+In unità naturali $$c = \hbar = 1$$, questo si semplifica a:
 $$G = \frac{R_{\text{VED}} \cdot R_s}{2n}$$
 Ciò mostra che $G$ è essenzialmente un'**"area per modo" divisa per 2**.
 
@@ -243,9 +243,9 @@ Ciò mostra che $G$ è essenzialmente un'**"area per modo" divisa per 2**.
 
 ## 5. PROVA EMPIRICA: LA QUANTIZZAZIONE DI G
 
-### 5.1 La formula predittiva $G(n)$
+### 5.1 La formula predittiva $G$n$$
 Sostituendo le espressioni esplicite di $R_{\text{VED}}$ e $R_s$ nella formula per $G$, otteniamo la **previsione quantizzata**:
-$$G(n) = G_{\text{exp}} \cdot \frac{2}{n}$$
+$$G$n$ = G_{\text{exp}} \cdot \frac{2}{n}$$
 dove $G_{\text{exp}} = 6.67430 \times 10^{-11} \, \text{m}^3/\text{kg·s}^2$ è il valore misurato sperimentalmente.
 
 ### 5.2 Verifica sperimentale: il "bersaglio" di G
@@ -281,7 +281,7 @@ dove $\alpha \approx 1/137$ è la costante di struttura fine.
 ### 7.1 Il limite n → ∞
 Quando $n \to \infty$, il raggio di confinamento diventa:
 $$\lim_{n \to \infty} R_{\text{VED}} = \lim_{n \to \infty} \frac{n\hbar}{mc} \to \infty$$
-Questo corrisponde a **onde libere** (fotoni) che non sono confinate e quindi non generano effetti gravitazionali.
+Questo corrisponde a **onde libere** $fotoni$ che non sono confinate e quindi non generano effetti gravitazionali.
 
 ### 7.2 Energia come limite non confinato
 L'energia in VED è semplicemente il caso limite in cui le onde non sono confinate entro una regione finita. Questo spiega perché:
@@ -296,10 +296,10 @@ L'energia in VED è semplicemente il caso limite in cui le onde non sono confina
 ### 8.1 Il principio olografico in VED
 L'universo può essere compreso come:
 - **Contenitore**: continuo spazio-tempo 3S+T
-- **Contenuto**: onde confinate (materia) e onde libere (energia)
+- **Contenuto**: onde confinate $materia$ e onde libere $energia$
 
 ### 8.2 Emergenza della realtà 3D da informazioni 2D
-VED suggerisce che tutte le informazioni fisiche sono codificate su una superficie 2D (il principio olografico), e la realtà 3D che percepiamo emerge dall'interazione di questi modi superficiali.
+VED suggerisce che tutte le informazioni fisiche sono codificate su una superficie 2D $il principio olografico$, e la realtà 3D che percepiamo emerge dall'interazione di questi modi superficiali.
 
 ---
 
@@ -312,7 +312,7 @@ VED fornisce un'alternativa all'interpretazione probabilistica della meccanica q
 - Non c'è "collasso" della funzione d'onda
 
 ### 9.2 Variabili nascoste reinterpretate
-In VED, le "variabili nascoste" sono semplicemente i parametri geometrici ($n$, $R$, forma di confinamento) che determinano completamente il comportamento del sistema.
+In VED, le "variabili nascoste" sono semplicemente i parametri geometrici $$n$, $R$, forma di confinamento$ che determinano completamente il comportamento del sistema.
 
 ---
 
@@ -326,8 +326,8 @@ In VED, le "variabili nascoste" sono semplicemente i parametri geometrici ($n$, 
 5. Fornita un'alternativa deterministica alla probabilità quantistica
 
 ### 10.2 Previsioni verificabili
-1. **Raggio del protone**: $R_p = 0.841 \times 10^{-15}$ m (verificabile con misurazioni migliorate)
-2. **Quantizzazione di G**: $G(n) = G_{\text{exp}} \cdot 2/n$ (verificabile con misurazioni di precisione di G)
+1. **Raggio del protone**: $R_p = 0.841 \times 10^{-15}$ m $verificabile con misurazioni migliorate$
+2. **Quantizzazione di G**: $G$n$ = G_{\text{exp}} \cdot 2/n$ $verificabile con misurazioni di precisione di G$
 3. **Orbitali dell'elettrone**: Orbitali successivi corrispondono a n = 137, 138, 139...
 4. **Nuove particelle**: Dovrebbero corrispondere a valori interi di n
 
@@ -340,6 +340,6 @@ In VED, le "variabili nascoste" sono semplicemente i parametri geometrici ($n$, 
 ---
 
 **Riferimenti e letture ulteriori**:
-- Sviluppo originale della teoria: [estradad.es/teorias](https://estradad.es/teorias)
+- Sviluppo originale della teoria: $$estradad.es/teorias$$$https://estradad.es/teorias$
 - Derivazioni matematiche: Vedere la documentazione PDF completa
 - Verifica sperimentale: Misurazioni di precisione di G e raggio del protone

@@ -9,3 +9,101 @@ img/
 img/ 
 *.png 
 *.svg 
+# Recopilaciones generadas (subir o no según quieras)
+recopilaciones/
+
+# Basura temporal
+*.zip
+*.log
+backup_*/
+tmp/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+
+# Archivos grandes (opcional, si no quieres subir imágenes)
+# *.png
+# *.jpg
+# BEGIN PROTECCION GIT VED 2026-12-14
+# Autor: Víctor Estrada Díaz — https://estradad.es/licencia.php
+# Configuración de acceso y claves: no son material para GitHub.
+.env
+.env.*
+*.env
+.conf
+*.conf
+.netrc
+_netrc
+.pypirc
+id_rsa*
+id_ed25519*
+*.pem
+*.key
+*.pfx
+*.p12
+*.keystore
+*.jks
+*credentials*
+*credenciales*
+PRIVADO/
+privado/
+private/
+correos/
+conversaciones/
+secrets/
+# Entornos y compilación local.
+.venv/
+venv/
+env/
+mi_entorno_virtual/
+.vs/
+.vscode/
+.idea/
+.lake/
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+*.olean
+*.ilean
+# Respaldos, temporales, registros y paquetes.
+respaldos/
+backups/
+bck/
+tmp*/
+temp/
+logs/
+output/
+outputs/
+ejecuciones/
+*.zip
+*.7z
+*.rar
+*.log
+*.tmp
+*.bak
+*.bak_*
+*~
+~$*
+.~lock.*
+*.db
+*.sqlite*
+.git_ARCHIVO_LOCAL*/
+# Documentos generados: se regeneran desde las fuentes.
+docxs/
+odts/
+htmls/
+pdfs/
+*linkedin.md
+*linkedin.pdf
+google_academico.json
+academico.json
+zenodo_local.json
+zenodo_remoto.json
+zenodo_state.json
+publicar.txt
+transicion.ps1
+test_zenodo.ps1
+TEMPORAL_*
+NUMERICO_*
+# END PROTECCION GIT VED 2026-12-14

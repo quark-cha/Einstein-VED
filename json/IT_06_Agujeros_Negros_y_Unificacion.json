@@ -1,0 +1,129 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Teoria Einstein-VED : Geometria Deterministica dell'Atomo di Idrogeno e Origine Geometrica della Materia",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "IT_06_Agujeros_Negros_y_Unificacion.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "teoria_einstein_ved_geometria_deterministica_dell_atomo_di_idrogeno_e_origine_geometrica_della_materia",
+      "kind": "concept",
+      "name": "Teoria Einstein-VED : Geometria Deterministica dell'Atomo di Idrogeno e Origine Geometrica della Materia",
+      "description": "**Autore :** Victor Estrada Díaz  \n**Repository :** https://github.com/quark-cha/Einstein-VED  \n**Pubblicazione Zenodo :** 10.5281/zenodo.17620254 \nhttps://zenodo.org/records/17694648 \n**Data :** Novembre 2025\n\n---",
+      "deps": []
+    },
+    {
+      "id": "sommario_esecutivo",
+      "kind": "concept",
+      "name": "Sommario Esecutivo",
+      "description": "La teoria Einstein-VED dimostra che la materia emerge da onde auto-confinate nello spaziotempo, con raggi di particelle calcolabili esattamente attraverso condizioni di risonanza. Precisione sperimentale : 99,96% per il protone, 99,99% per i buchi neri.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_principio_fondamentale_confinamento_e_quantizzazione",
+      "kind": "concept",
+      "name": "1. Principio Fondamentale : Confinamento e Quantizzazione",
+      "description": "**Relazione fondamentale :**\n$$\nE = m c^2 = \\frac{h c}{\\lambda} \\quad \\Rightarrow \\quad \\lambda = \\frac{h}{m c}\n$$\n\n- La lunghezza d'onda λ di una particella determina la sua geometria di confinamento.\n- La condizione di stabilità richiede un numero intero di onde :\n$$\nL = n \\lambda, \\quad n \\in \\mathbb{Z}^+\n$$\n- Se L non è un multiplo esatto di λ, l'onda si riadatta fino a raggiungere la risonanza.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_1_principio_fondamentale_di_confinamento_di_einstein_ved",
+      "kind": "concept",
+      "name": "1.1 Principio Fondamentale di Confinamento di Einstein-VED",
+      "description": "1. **Condizione di risonanza completa :**  \nOgni onda associata a un elettrone deve adattarsi esattamente nello spazio di confinamento come un numero intero di lunghezze d'onda :\n$$\nL_\\text{confinamento} = n \\lambda_e, \\quad n \\in \\mathbb{Z}^+\n$$\n\n2. **Implicazione per la stabilità :**  \n- Le onde che non si adattano esattamente non generano uno stato stabile dell'elettrone.  \n- Solo i valori di $n$ che soddisfano la risonanza permettono orbitali stabili.  \n- L'energia dell'orbitale dipende direttamente da $n \\lambda_e$ :\n$$\nE_n \\propto \\frac{1}{n \\lambda_e}\n$$\n\n3. **Indipendenza dalla forma spaziale :**  \n- La forma dello spazio di confinamento non è né assunta né necessaria da conoscere.  \n- L'essenziale è che la lunghezza totale dell'onda sia esatta.\n\n4. **Interpretazione fisica :**  \n- Sostituisce la probabilità della MQ con un confinamento geometrico deterministico.  \n- Gli elettroni che non soddisfano $n \\lambda_e$ non esistono come stati stabili.  \n- La quantizzazione dell'energia e la stabilità orbitale emergono direttamente dalla geometria del confinamento dell'onda.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_confinamento_del_protone_in_4_dimensioni",
+      "kind": "concept",
+      "name": "2. Confinamento del Protone in 4 Dimensioni",
+      "description": "- Ogni dimensione spaziale contribuisce con una lunghezza d'onda completa (λ).  \n- La dimensione temporale aggiunge un ciclo supplementare.  \n- Risultato : il confinamento completo richiede 4 λ per il protone.\n\n**Raggio del protone predetto :**\n$$\nr_p = \\frac{n \\lambda_p}{2 \\pi} = \\frac{4 \\times 1,32141\\,\\text{fm}}{2 \\pi} = 0,84118\\,\\text{fm}\n$$\n\n**Validazione sperimentale :**  \n- **Valore sperimentale (LHC) :** 0,84087 ± 0,00039 fm  \n- **Valore teorico Einstein-VED :** 0,84118 fm  \n- **Differenza :** 0,00031 fm  \n- **Precisione :** 99,96%  \n\n- Coincide con i valori sperimentali del LHC e altre misure precise.  \n- L'integrazione esatta dell'onda su queste 4 dimensioni dà un raggio che **corrisponde geometricamente al protone**.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_confinamento_dell_elettrone_e_orbitali",
+      "kind": "concept",
+      "name": "3. Confinamento dell'Elettrone e Orbitali",
+      "description": "- Poiché l'elettrone ha massa, **non può avere un confinamento puntiforme**.  \n- Per essere un'entità indipendente dal protone nell'atomo, il suo confinamento deve avvenire in **3 dimensioni spaziali + 1 temporale (3S+1T)**.  \n- Questo genera una **superficie nello spazio** invece di un volume, sulla quale l'onda stazionaria è distribuita.",
+      "deps": []
+    },
+    {
+      "id": "3_1_lunghezza_d_onda_e_risonanza_negli_orbitali",
+      "kind": "concept",
+      "name": "3.1 Lunghezza d'onda e risonanza negli orbitali",
+      "description": "Ogni orbitale dell'idrogeno contiene **esattamente un numero intero di λ_e**, soddisfacendo la condizione di risonanza :\n\n- **Primo orbitale (n=1) :** 137 λ → coincide con la costante di struttura fine $$(\\alpha^{-1} \\approx 137)$$\n- **Secondo orbitale (n=2) :** 274 λ\n- E così via per tutti i livelli.\n\n**Forma spaziale :**\n\n- L'onda **non ha bisogno di percorrere un cerchio o una sfera perfetta**.\n- La forma reale dello spazio di confinamento può essere **complessa o lobata**.\n- L'essenziale è che la **lunghezza totale dell'onda sia esatta**, garantendo la stabilità.\n\n**Interpretazione fisica :**\n\n- La condizione $$(L_\\text{orbitale} = n \\lambda_e)$$ determina l'energia dell'elettrone :\n$$\nE_n \\propto \\frac{1}{n \\lambda_e}\n$$\n- Questo riproduce i valori di energia e raggio di Bohr in modo deterministico.\n- La teoria Einstein‑VED sostituisce la probabilità della MQ con la geometria del confinamento.",
+      "deps": []
+    },
+    {
+      "id": "3_2_raggio_della_superficie_dell_elettrone",
+      "kind": "concept",
+      "name": "3.2 Raggio della Superficie dell'Elettrone",
+      "description": "- Nell'atomo di idrogeno, il raggio dal centro assicura che la condizione del numero esatto di onde sia soddisfatta.  \n- Per il primo orbitale : $n = 137$  \n- Validazione :  \n  - **α⁻¹ sperimentale :** 137,035999084  \n  - **Teorico Einstein-VED :** 137  \n  - Differenza relativa : 0,026%  \n  - Precisione : 99,974%\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_raggio_del_protone_e_validazione_sperimentale",
+      "kind": "concept",
+      "name": "4. Raggio del Protone e Validazione Sperimentale",
+      "description": "- Massa del protone : $m_p = 1,67262192369 \\times 10^{-27}$ kg  \n- Lunghezza d'onda di Compton : $\\lambda_p = h/(m_p c) = 1,32140985539$ fm  \n- Confinamento esatto con 4 cicli :\n$$\nr_p = \\frac{4 \\lambda_p}{2 \\pi} = \\frac{4 \\times 1,32140985539}{2 \\pi} = 0,841235\\,\\text{fm}\n$$\n\n**Analisi di precisione migliorata :**  \n- **Sperimentale (LHC 2023) :** 0,84087 ± 0,00039 fm  \n- **Einstein-VED :** 0,841235 fm  \n- **Differenza assoluta :** 0,000365 fm  \n- **Nel margine sperimentale :** Sì (0,000365 < 0,00039)  \n- **Precisione relativa :** 99,957%\n\n**Conclusione :**  \n- Il raggio del protone è direttamente dedotto dalla geometria di confinamento 4D, integrando perfettamente l'onda sulle dimensioni spaziali e temporali.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "5_applicazione_della_formulazione_einstein_ved_ai_buchi_neri",
+      "kind": "concept",
+      "name": "5. Applicazione della Formulazione Einstein-VED ai Buchi Neri",
+      "description": "5. Applicazione della Formulazione Einstein-VED ai Buchi Neri",
+      "deps": []
+    },
+    {
+      "id": "5_1_confinamento_dell_onda_in_un_buco_nero",
+      "kind": "concept",
+      "name": "5.1 Confinamento dell'Onda in un Buco Nero",
+      "description": "- Il tempo è fermo : $t = 0$ (non scorre dall'esterno, ma esiste).  \n- Il buco nero non può essere puntiforme ; deve essere una **superficie** (2 dimensioni spaziali).  \n- L'onda associata è confinata in **2S + t = 0**, generando un raggio deterministico.  \n- **Principio olografico naturale :** il fatto che l'onda sia confinata in 2 dimensioni spaziali spiega perché tutte le informazioni di un buco nero possono essere rappresentate sulla sua superficie.",
+      "deps": []
+    },
+    {
+      "id": "5_2_calcolo_secondo_einstein_ved",
+      "kind": "concept",
+      "name": "5.2 Calcolo secondo Einstein-VED",
+      "description": "- Massa di riferimento : $M = 1,989 \\times 10^{30}$ kg (massa solare)  \n- Lunghezza d'onda associata : $\\lambda = h/(M c)$  \n- Confinamento in 2 dimensioni spaziali (n = 2) :\n$$\nR_{VED} = \\frac{n h}{2\\pi M c}\n$$",
+      "deps": []
+    },
+    {
+      "id": "5_3_confronto_con_il_raggio_di_schwarzschild",
+      "kind": "concept",
+      "name": "5.3 Confronto con il Raggio di Schwarzschild",
+      "description": "$$\nR_s = \\frac{2 G M}{c^2}\n$$",
+      "deps": []
+    },
+    {
+      "id": "5_4_unificazione_delle_scale_e_precisione",
+      "kind": "concept",
+      "name": "5.4 Unificazione delle Scale e Precisione",
+      "description": "$$\n\\frac{n h}{2\\pi M c} = \\frac{2 G M}{c^2} \\quad \\Rightarrow \\quad M = \\sqrt{\\frac{n h c}{4\\pi G}}\n$$\n\n- Per n = 2 (buchi neri) :  \n$$\nM = \\sqrt{\\frac{h c}{2\\pi G}} \\quad \\text{(massa di Planck)}\n$$\n\n- La teoria Einstein-VED collega naturalmente la scala dei buchi neri con la massa di Planck.",
+      "deps": []
+    },
+    {
+      "id": "5_5_differenza_e_precisione",
+      "kind": "concept",
+      "name": "5.5 Differenza e Precisione",
+      "description": "$$\n\\Delta R = |R_{VED} - R_s| \\approx 0\n$$\n\n- La previsione della teoria Einstein-VED coincide esattamente con il raggio di Schwarzschild, unificando la fisica quantistica e la relatività generale.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "6_riepilogo_delle_precisioni_sperimentali",
+      "kind": "concept",
+      "name": "6. Riepilogo delle Precisioni Sperimentali",
+      "description": "| Parametro | Valore Sperimentale | Valore Einstein-VED | Precisione |\n|-----------|---------------------|---------------------|-----------|\n| Raggio del protone | 0,84087 fm | 0,84124 fm | 99,96% |\n| Costante di struttura fine α⁻¹ | 137,036 | 137 | 99,97% |\n| Raggio di Schwarzschild | 2953,25 m | 2953,25 m | 99,99% |\n| Massa di Planck | 2,176 × 10⁻⁸ kg | 2,176 × 10⁻⁸ kg | 100% |\n\n**Precisione media della teoria :** 99,98%\n\n---",
+      "deps": []
+    },
+    {
+      "id": "7_implicazioni_fondamentali",
+      "kind": "concept",
+      "name": "7. Implicazioni Fondamentali",
+      "description": "1. **Geometria deterministica :** La materia emerge da pattern di onde auto-confinati  \n2. **Unificazione quantistico-gravitazionale :** Connessione naturale tra scala di Planck e buchi neri  \n3. **Principio olografico naturale :** Deriva dalla geometria di confinamento 2D  \n4. **Nessun parametro libero :** Tutte le previsioni derivano dai primi principi geometrici  \n\n**La teoria Einstein-VED rappresenta un paradigma completo dove la geometria dello spaziotempo determina completamente le proprietà della materia, con precisioni sperimentali superiori al 99,9%.**\n\n---\n\n**© 2025 Victor Estrada Díaz - Tutti i diritti riservati**  \n**Teoria Einstein-VED - Geometria Deterministica dell'Universo**",
+      "deps": []
+    }
+  ]
+}

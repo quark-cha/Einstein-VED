@@ -1,12 +1,12 @@
 # DEMOSTRACIÓN MATEMÁTICA RIGUROSA para partículas como espacio-tiempo: TEORÍA EINSTEIN-VED
 # Fundamentos Geométricos de Partículas como Ondas Autoconfinadas
 
-[La teoría que reconciliará la Mecánica Cuántica con la Relatividad de Einstein (PDF en español)](https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf)  
+$$La teoría que reconciliará la Mecánica Cuántica con la Relatividad de Einstein $PDF en español$$$$https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf$  
 
-- [Registro en Zenodo](https://zenodo.org/records/17203234)  
-- [ORCID](https://orcid.org/0000-0001-9942-1021)  
-- [Licencia](https://estradad.es/licencia.php)
-- [Web](https://estradad.es)
+- $$Registro en Zenodo$$$https://zenodo.org/records/17203234$  
+- $$ORCID$$$https://orcid.org/0000-0001-9942-1021$  
+- $$Licencia$$$https://estradad.es/licencia.php$
+- $$Web$$$https://estradad.es$
 
 
 ## 1. POSTULADOS FUNDAMENTALES
@@ -24,19 +24,19 @@ con condiciones de **autoconfinamiento**.
 ## 2. DEDUCCIÓN DEL AUTOCONFINAMIENTO
 
 ### 2.1. Energía del Campo
-Para $\psi(\vec{r}, t) = \phi(\vec{r}) e^{-i\omega t}$:
-$$E[\phi] = \int_{\mathbb{R}^3} \left[ |\nabla \phi|^2 + \frac{\lambda}{2} |\phi|^4 \right] d^3x$$
+Para $\psi$\vec{r}, t$ = \phi$\vec{r}$ e^{-i\omega t}$:
+$$E$$\phi$$ = \int_{\mathbb{R}^3} \left$$ |\nabla \phi|^2 + \frac{\lambda}{2} |\phi|^4 \right$$ d^3x$$
 sujeto a:
 $$\int_{\mathbb{R}^3} |\phi|^2 d^3x = 1$$
 
 ### 2.2. Principio Variacional
-$$\mathcal{L}[\phi] = E[\phi] - \mu \left( \int |\phi|^2 d^3x - 1 \right)$$
+$$\mathcal{L}$$\phi$$ = E$$\phi$$ - \mu \left$ \int |\phi|^2 d^3x - 1 \right$$$
 $$\delta \mathcal{L} = 0 \Rightarrow -\nabla^2 \phi + \lambda |\phi|^2 \phi = \mu \phi$$
 
 ## 3. SOLUCIÓN PARA PARTÍCULA LIBRE
 
 ### 3.1. Ansatz Esférico
-$$\phi(r) = A \cdot \text{sech}\left( \frac{r}{R} \right)$$
+$$\phi$r$ = A \cdot \text{sech}\left$ \frac{r}{R} \right$$$
 
 ### 3.2. Condición de Cuantización
 $$E = \mu = m c^2$$
@@ -46,7 +46,7 @@ $$R_C = \frac{1}{m} = \frac{\hbar}{mc}$$
 
 ## 4. VERIFICACIÓN EXPERIMENTAL
 
-| Partícula | Masa (MeV) | $R_C$ Teórico (m) | $R$ Experimental (m) |
+| Partícula | Masa $MeV$ | $R_C$ Teórico $m$ | $R$ Experimental $m$ |
 |-----------|-------------|-------------------|------------------------|
 | Electrón  | 0.511       | $3.86 \times 10^{-13}$ | $< 10^{-18}$ |
 | Protón    | 938.3       | $2.10 \times 10^{-16}$ | $8.4 \times 10^{-16}$ |
@@ -68,12 +68,12 @@ $$E_n = -\frac{\alpha^2 m}{2n^2}$$
 - **Colapso**: Transición entre modos resonantes
 
 ### 6.2. Unificación con Relatividad
-$$(i\gamma^\mu \partial_\mu - m)\psi = 0$$
+$$$i\gamma^\mu \partial_\mu - m$\psi = 0$$
 
 ## 7. PREDICCIONES COMPROBABLES
 
 ### 7.1. Modificaciones a Bajas Energías
-$$V(r) = -\frac{\alpha}{r} \left( 1 + e^{-r/R_C} \right)$$
+$$V$r$ = -\frac{\alpha}{r} \left$ 1 + e^{-r/R_C} \right$$$
 
 ### 7.2. Nuevos Estados Resonantes
 $$m_n = n \cdot m_1, \quad n \in \mathbb{N}$$

@@ -1,0 +1,45 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Geometric Quantization of Fundamental Scales",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "aval.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "geometric_quantization_of_fundamental_scales",
+      "kind": "concept",
+      "name": "Geometric Quantization of Fundamental Scales",
+      "description": "*$Request for arXiv endorsement | Code: W8NAH3$*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_core_geometric_relation",
+      "kind": "concept",
+      "name": "1. Core Geometric Relation",
+      "description": "A stable confined wave satisfies $L = n\\lambda.  \nUsing the Compton wavelength \\lambda_C = h/m c from E = mc^2 = h c/\\lambda, we obtain:\n\n[\n\\boxed{R_{\\text{VED}} = \\dfrac{n \\hbar}{m c}}\n\\qquad \\text{](1)}\n$[\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_exact_prediction_for_the_proton_charge_radius",
+      "kind": "concept",
+      "name": "2. Exact Prediction for the Proton Charge Radius",
+      "description": "Applying ](1) to the proton with the integer **$n = 4$** and using CODATA values $$m_p, \\hbar, c:\n\n\nR_p^{\\text{calc}} = \\frac{4 \\hbar}{m_p c} = 0.8412 \\times 10^{-15} \\text{ m}\n$\n\nThis coincides exactly with the measured proton charge radius:\n\n[\nR_p^{\\text{exp}} = 0.8414](19) \\times 10^{-15} \\text{ m}\n\n\n\n\\boxed{\\text{For the proton: } n = 4}\n$$\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_unification_with_gravity_and_prediction_for_g",
+      "kind": "concept",
+      "name": "3. Unification with Gravity and Prediction for G",
+      "description": "The Schwarzschild radius from General Relativity is:\n\n$[\nR_s = \\dfrac{2 G m}{c^2}\n\\qquad \\text{](2)}\n$\n\nFor the same physical mass m, we equate the masses derived from 1 and 2:\n\n$\nm = \\frac{n \\hbar}{R_{\\text{VED}} c} = \\frac{R_s c^2}{2G}\n$\n\nSolving for the gravitational constant G yields the quantized expression:\n\n[\n\\boxed{Gn = \\dfrac{R_{\\text{VED}} \\cdot R_s \\cdot c^3}{2 n \\hbar}}\n\\qquad \\text{](3)}\n$\n\nSubstituting R_{\\text{VED}} from 1 and R_s from 2 into 3 gives the testable prediction:\n\n\nGn$ = G_{\\text{exp}} \\cdot \\dfrac{2}{n}\n$\n\nThe experimentally measured value  \n\n[\nG_{\\text{exp}} = 6.67430](15) \\times 10^{-11} \\text{ m}^3 \\text{ kg}^{-1} \\text{ s}^{-2}\n$$\n\nis recovered **only** for:\n\n$$\n\\boxed{n = 2}\n$[\n\n*As shown in the plot, only the point for n=2 falls within the \\pm 3\\sigma experimental band of G.*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_endorsement_request",
+      "kind": "concept",
+      "name": "4. Endorsement Request",
+      "description": "I request endorsement to submit a short communication detailing these exact numerical findings and their geometric interpretation to arXiv ](`physics.gen-ph`).  \n\n**Endorsement Code: W8NAH3**\n\n---\nVictor Estrada Díaz  \n**ORCID:** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$\n**Mail:**$$quark-cha@estradad.es$$$mailto:quark-cha@estradad.es$\n**Web:**$$Https://estradad.es$$$https://estradad.es$\n<p style=\"text-align: center;\">\n  <img src=\"img/EN_figura_5_G_asintotica_log.png\" style=\"width: 300px; height: auto; display: block; margin: 10px auto;\">\n  <img src=\"img/EN_figura_3_G_diana_3sigma.png\" style=\"width: 300px; height: auto; display: block; margin: 10px auto;\">\n</p>",
+      "deps": []
+    }
+  ]
+}

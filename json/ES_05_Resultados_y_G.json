@@ -1,0 +1,395 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "TEORÍA EINSTEIN-VED: DESARROLLO COMPLETO Y RIGUROSO",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "ES_05_Resultados_y_G.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "teor_a_einstein_ved_desarrollo_completo_y_riguroso",
+      "kind": "concept",
+      "name": "TEORÍA EINSTEIN-VED: DESARROLLO COMPLETO Y RIGUROSO",
+      "description": "TEORÍA EINSTEIN-VED: DESARROLLO COMPLETO Y RIGUROSO",
+      "deps": []
+    },
+    {
+      "id": "ndice",
+      "kind": "concept",
+      "name": "ÍNDICE",
+      "description": "1. [PRINCIPIOS FUNDAMENTALES](#1-principios-fundamentales)\n2. [DESARROLLO MATEMÁTICO](#2-desarrollo-matemático)\n3. [RADIO VED Y MASA](#3-radio-ved-y-masa)\n4. [RELACIÓN CON GRAVEDAD](#4-relación-con-gravedad)\n5. [PRUEBA EMPÍRICA: LA CUANTIZACIÓN DE G](#5-prueba-empírica-la-cuantización-de-g)\n6. [ESPECTRO DE n Y PARTÍCULAS](#6-espectro-de-n-y-partículas)\n7. [CONFINAMIENTO VS ENERGÍA LIBRE](#7-confinamiento-vs-energía-libre)\n8. [CONTENEDOR Y CONTENIDO](#8-contenedor-y-contenido)\n9. [DETERMINISMO Y REALISMO](#9-determinismo-y-realismo)\n10. [CONCLUSIONES Y PREDICCIONES](#10-conclusiones-y-predicciones)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_principios_fundamentales",
+      "kind": "concept",
+      "name": "1. PRINCIPIOS FUNDAMENTALES",
+      "description": "1. PRINCIPIOS FUNDAMENTALES",
+      "deps": []
+    },
+    {
+      "id": "1_1_ontolog_a_del_espacio_tiempo",
+      "kind": "concept",
+      "name": "1.1 Ontología del espacio-tiempo",
+      "description": "El espacio-tiempo es la única realidad física existente. Coordenadas: $(T, X, Y, Z)$ o $3S + T$. Es continuo: $\\mathbb{R}^4$.",
+      "deps": []
+    },
+    {
+      "id": "1_2_materia_y_energ_a_como_modos_del_espacio_tiempo",
+      "kind": "concept",
+      "name": "1.2 Materia y energía como modos del espacio-tiempo",
+      "description": "No existe separación entre \"contenedor\" (espacio-tiempo) y \"contenido\" (materia). La **materia** es una onda del espacio-tiempo confinada, mientras que la **energía** es una onda no confinada.\n\n![Representación conceptual de la materia como una onda confinada que resuena sobre una superficie holográfica bidimensional de color amarillo. Flechas verdes indican el proceso de emergencia de la constante gravitacional G a partir de esta geometría.](img/ES_figura_8_materia_holograma.png \"Materia como onda confinada sobre holograma 2D\")\n*Figura 1: Representación conceptual de la materia como onda confinada resonando sobre una superficie holográfica bidimensional (amarilla). Las flechas verdes indican la emergencia de la constante gravitacional G desde esta geometría.*",
+      "deps": []
+    },
+    {
+      "id": "1_3_principio_de_confinamiento_geom_trico",
+      "kind": "concept",
+      "name": "1.3 Principio de confinamiento geométrico",
+      "description": "Una onda solo puede ser estable si satisface la condición de resonancia:\n$$\nL = n\\lambda, \\quad n \\in \\mathbb{Z}^+\n$$\ndonde:\n- $L$ = longitud del camino de confinamiento\n- $\\lambda$ = longitud de onda\n- $n$ = número entero de ondas completas",
+      "deps": []
+    },
+    {
+      "id": "1_4_determinismo_absoluto",
+      "kind": "concept",
+      "name": "1.4 Determinismo absoluto",
+      "description": "La realidad es 100% determinista. La probabilidad cuántica es ignorancia epistémica, no ontológica. No existe un colapso fundamental de la función de onda.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_desarrollo_matem_tico",
+      "kind": "concept",
+      "name": "2. DESARROLLO MATEMÁTICO",
+      "description": "2. DESARROLLO MATEMÁTICO",
+      "deps": []
+    },
+    {
+      "id": "2_1_base_relativista_unidades_naturales_c_1",
+      "kind": "concept",
+      "name": "2.1 Base relativista (unidades naturales $c=1$)",
+      "description": "Transformaciones de Lorentz:\n$$\nt' = \\gamma(t - vS), \\quad S' = \\gamma(S - vt), \\quad \\gamma = \\frac{1}{\\sqrt{1-v^2}}\n$$\n\nForma diferencial:\n$$\ndt' = \\gamma(dt - v\\,dS), \\quad dS' = \\gamma(dS - v\\,dt)\n$$\n\nRelación pitagórica diferencial (fundamental) que se deduce directamente:\n$$\ndt^2 = dS^2 + d\\tau^2\n$$\ndonde $d\\tau$ es el tiempo propio del observado y $dt$ es el tiempo del observador.",
+      "deps": []
+    },
+    {
+      "id": "2_2_contenedor_3s_t",
+      "kind": "concept",
+      "name": "2.2 Contenedor (3S + T)",
+      "description": "- Variedad diferenciable de 4 dimensiones:  \n  M_contenedor = R^3 × R  \n  donde 3S son dimensiones espaciales y T la temporal.  \n- Corte temporal T(t0) permite observar la geometría del contenido en un instante.\n\n![Diagrama que representa el contenedor espacio-temporal continuo 3S+T y su métrica relativista. Muestra la relación entre el tiempo propio del observado (dm o dt'), el tiempo del observador (dt) y el espacio recorrido (dS), formando la base geométrica de la teoría.](https://estradad.es/teorias/img/espacio/dt_ds_dm.png \"Contenedor 3S+T continuo y métrica relativista\")\n\n**Descripción para ciegos:** Diagrama mostrando la métrica relativista continua $3S+T$. $dm$ ($dt'$) representa el tiempo propio del observado; $dt$ es el tiempo del observador. Esta figura refleja la base de la teoría Einstein-VED y su derivación desde Lorentz.\n\n![Ilustración del desarrollo fundamental de la teoría partiendo de las transformaciones de Lorentz. Muestra la geometría base del espacio-tiempo que conduce a la relación pitagórica diferencial.](img/ES_1_n1_fundamental.svg \"Desarrollo fundamental desde Lorentz\")\n*Figura 2: Base fundamental desde Lorentz. Más en [estradad.es](https://estradad.es/teorias/pdf/Einstein-VED/img/)*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_3_contenido_materia_y_energ_a",
+      "kind": "concept",
+      "name": "2.3 Contenido: materia y energía",
+      "description": "| Tipo               | Dimensión n | Ejemplo               | Geometría         |\n|-------------------|-------------|------------------------|-------------------|\n| 3D volumétrico    | 3           | Protón                | Volumen           |\n| 2D superficial    | 2           | Electrón              | Superficie        |\n| 2D límite         | 2           | Horizonte de agujero negro | Superficie saturada |\n\n![Diagrama que compara el modo fundamental n=1 con el modo excitado n=3. Muestra cómo cambia la configuración de las ondas estacionarias dentro del confinamiento geométrico al aumentar el número cuántico n.](https://estradad.es/teorias/pdf/Einstein-VED/img/ES_2_n3_excitado.svg \"Excitación n=3 frente a n=1\")\n*Figura 3: Comparación de modos excitados y fundamentales.*\n\n![Gráfico comparativo directo entre la geometría y distribución de ondas para el estado n=1 y el estado n=3. Ilustra la evolución de la estructura interna según el número de modos n.](img/ES_3_comparacion_n1_n3.svg \"Comparación n1 vs n3\")\n*Figura 4: Evolución de la geometría interna según el número de modos n.*",
+      "deps": []
+    },
+    {
+      "id": "2_4_unificaci_n_einstein_planck",
+      "kind": "concept",
+      "name": "2.4 Unificación Einstein-Planck",
+      "description": "De Einstein: $E = mc^2$  \nDe Planck: $E = h\\nu = \\frac{hc}{\\lambda}$\n\nIgualando ambas expresiones para la energía:\n$$\nmc^2 = \\frac{hc}{\\lambda} \\quad \\Rightarrow \\quad \\lambda = \\frac{h}{mc}\n$$\nEsta es la **longitud de onda de Compton** reinterpretada como la longitud de onda natural de la vibración del espacio-tiempo asociada a la masa $m$.",
+      "deps": []
+    },
+    {
+      "id": "2_5_condici_n_geom_trica_de_confinamiento",
+      "kind": "concept",
+      "name": "2.5 Condición geométrica de confinamiento",
+      "description": "Para confinamiento circular:\n$$\n2\\pi R = n\\lambda = n\\cdot\\frac{h}{mc}\n$$\n\nSimplificando con $\\hbar = h/(2\\pi)$ obtenemos la **ecuación fundamental del radio VED**:\n$$\n\\boxed{R = \\frac{n\\hbar}{mc}}\n$$\no equivalentemente:\n$$\n\\boxed{m = \\frac{n\\hbar}{Rc}}\n$$\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_radio_ved_y_masa",
+      "kind": "concept",
+      "name": "3. RADIO VED Y MASA",
+      "description": "3. RADIO VED Y MASA",
+      "deps": []
+    },
+    {
+      "id": "3_1_definici_n_del_radio_ved",
+      "kind": "concept",
+      "name": "3.1 Definición del radio VED",
+      "description": "$$\nR_{\\text{VED}} = \\frac{n\\hbar}{mc}\n$$",
+      "deps": []
+    },
+    {
+      "id": "3_2_la_masa_como_fen_meno_emergente",
+      "kind": "concept",
+      "name": "3.2 La masa como fenómeno emergente",
+      "description": "La masa no es una propiedad primitiva, sino que **emerge** de:\n- $n$: número de modos de confinamiento (entero)\n- $R$: radio de confinamiento (longitud)\n\nLa relación $m \\propto n/R$ muestra que para un radio fijo, más modos (n mayor) implican más masa, y para un n fijo, un radio mayor implica menos masa.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_relaci_n_con_gravedad",
+      "kind": "concept",
+      "name": "4. RELACIÓN CON GRAVEDAD",
+      "description": "4. RELACIÓN CON GRAVEDAD",
+      "deps": []
+    },
+    {
+      "id": "4_1_radio_de_schwarzschild",
+      "kind": "concept",
+      "name": "4.1 Radio de Schwarzschild",
+      "description": "De la solución de Schwarzschild en Relatividad General:\n$$\nR_s = \\frac{2Gm}{c^2}\n$$\n\n![Representación de un agujero negro como una esfera negra sólida, junto con su superficie holográfica bidimensional representada por un círculo amarillo perimetral. Ilustra la dualidad conceptual entre la descripción volumétrica del interior (agujero negro) y la descripción superficial de su frontera (holograma), clave para la interpretación holográfica de la gravedad en VED.](img/ES_figura_2_proton.png \"Agujero negro y superficie holográfica 2D\")\n*Figura 5: Representación de un agujero negro (esfera negra) y su superficie holográfica bidimensional (círculo amarillo). Ilustra la dualidad entre la descripción volumétrica (interior) y la descripción superficial (frontera), clave para la interpretación holográfica de la gravedad en VED.*",
+      "deps": []
+    },
+    {
+      "id": "4_2_relaci_n_entre_los_radios_ved_y_schwarzschild",
+      "kind": "concept",
+      "name": "4.2 Relación entre los radios VED y Schwarzschild",
+      "description": "Para la **misma masa física** $m$, igualamos ambas expresiones:\n$$\n\\frac{n\\hbar}{R_{\\text{VED}} c} = \\frac{R_s c^2}{2G}\n$$\n\nReordenando obtenemos la **relación geométrica fundamental**:\n$$\n\\boxed{R_{\\text{VED}} \\cdot R_s = \\frac{2n\\hbar G}{c^3}}\n$$",
+      "deps": []
+    },
+    {
+      "id": "4_3_la_constante_gravitatoria_como_cantidad_emergente",
+      "kind": "concept",
+      "name": "4.3 La constante gravitatoria como cantidad emergente",
+      "description": "Despejando $G$ de la relación anterior:\n$$\nG = \\frac{R_{\\text{VED}} \\cdot R_s \\cdot c^3}{2n\\hbar}\n$$\n\nEn unidades naturales ($c = \\hbar = 1$), esto se simplifica a:\n$$\nG = \\frac{R_{\\text{VED}} \\cdot R_s}{2n}\n$$\nLo que muestra que $G$ es esencialmente un **\"área por modo\" dividida por 2**.\n\n![Tabla de cuatro columnas que compara de forma conceptual los marcos de la teoría VED y la solución de Schwarzschild. Contrasta sus formulaciones de masa, longitud, el tratamiento de la cuantización y su dimensionalidad, mostrando cómo la igualación de sus expresiones para la masa conduce a la fórmula unificada para G.](img/ES_figura_10_tabla_conceptual.png \"Comparación conceptual VED vs Schwarzschild\")\n*Figura 6: Tabla comparativa que contrasta las formulaciones de masa, longitud, cuantización y dimensionalidad en los marcos VED y Schwarzschild. Muestra cómo la igualación de sus expresiones para la masa conduce a la fórmula unificada para G.*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "5_prueba_emp_rica_la_cuantizaci_n_de_g",
+      "kind": "concept",
+      "name": "5. PRUEBA EMPÍRICA: LA CUANTIZACIÓN DE G",
+      "description": "5. PRUEBA EMPÍRICA: LA CUANTIZACIÓN DE G",
+      "deps": []
+    },
+    {
+      "id": "5_1_la_f_rmula_predictiva_g_n",
+      "kind": "concept",
+      "name": "5.1 La fórmula predictiva $G(n)$",
+      "description": "Sustituyendo las expresiones explícitas de $R_{\\text{VED}}$ y $R_s$ en la fórmula de $G$, se obtiene la **predicción cuantizada**:\n$$\nG(n) = G_{\\text{exp}} \\cdot \\frac{2}{n}\n$$\ndonde $G_{\\text{exp}} = 6.67430 \\times 10^{-11} \\, \\text{m}^3/\\text{kg·s}^2$ es el valor experimental medido.",
+      "deps": []
+    },
+    {
+      "id": "5_2_verificaci_n_experimental_la_diana_de_g",
+      "kind": "concept",
+      "name": "5.2 Verificación experimental: la \"diana\" de G",
+      "description": "Esta fórmula realiza una **predicción contrastable**: para cada $n$ entero, $G$ toma un valor discreto diferente.\n\n![Gráfico tipo 'diana' que representa los valores de G calculados por la teoría para n=1 hasta n=5 (puntos azules y un punto verde), comparados con el valor experimental medido G_exp (línea negra discontinua horizontal) y su banda de incertidumbre experimental de ±3σ (área gris semitransparente). Solo el punto verde correspondiente a n=2 se encuentra dentro de la banda de error, validando la predicción central.](img/ES_figura_3_G_diana_3sigma.png \"Diana de G experimental vs G(n) calculado ±3σ\")\n*Figura 7: Valores de G(n) calculados para n=1,...,5 (puntos azules y verde) comparados con la medición experimental G_exp (línea negra discontinua) y su incertidumbre de ±3σ (banda gris). **Solo n=2 (punto verde)** cae exactamente dentro de la banda experimental, validando la predicción central de la teoría.*",
+      "deps": []
+    },
+    {
+      "id": "5_3_precisi_n_num_rica_exacta_para_n_2",
+      "kind": "concept",
+      "name": "5.3 Precisión numérica exacta para n=2",
+      "description": "![Tabla de datos de siete filas que cuantifica la precisión de la coincidencia entre el valor G experimental y el G calculado por VED para n=2. Incluye valores límite, el valor experimental, el valor VED, la diferencia absoluta y el error relativo, demostrando una coincidencia numérica dentro del margen experimental.](img/ES_figura_7_tabla_n2.png \"Tabla de precisión numérica para G con n=2\")\n*Figura 8: Tabla que cuantifica la precisión de la coincidencia. Muestra que G(n=2) calculado por VED coincide con G_exp dentro de un error relativo ínfimo, demostrando que la predicción no es una aproximación visual sino una coincidencia numérica exacta dentro del margen experimental.*\n\n**Resultado crucial**: La teoría predice que **nuestro universo observable corresponde al modo n=2**, ya que este es el único valor que reproduce exactamente la constante gravitacional medida.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "6_espectro_de_n_y_part_culas",
+      "kind": "concept",
+      "name": "6. ESPECTRO DE n Y PARTÍCULAS",
+      "description": "6. ESPECTRO DE n Y PARTÍCULAS",
+      "deps": []
+    },
+    {
+      "id": "6_1_n_como_n_mero_cu_ntico_geom_trico_fundamental",
+      "kind": "concept",
+      "name": "6.1 n como número cuántico geométrico fundamental",
+      "description": "En VED, $n$ no es un número cuántico postulado, sino que **determina completamente** las propiedades de cada sistema:\n- $n$ pequeño → confinamiento fuerte, radio pequeño para masa dada\n- $n$ grande → confinamiento débil, radio grande para masa dada",
+      "deps": []
+    },
+    {
+      "id": "6_2_valores_espec_ficos_para_part_culas_conocidas",
+      "kind": "concept",
+      "name": "6.2 Valores específicos para partículas conocidas",
+      "description": "**Para el protón**:  \nCon $m_p = 1.6726 \\times 10^{-27} \\, \\text{kg}$ y $R_p = 0.841 \\times 10^{-15} \\, \\text{m}$:\n$$\nn_p = \\frac{R_p m_p c}{\\hbar} \\approx 4.00\n$$\n\n**Para el electrón en el átomo de hidrógeno**:  \nCon $m_e = 9.109 \\times 10^{-31} \\, \\text{kg}$ y $R_{\\text{Bohr}} = 5.292 \\times 10^{-11} \\, \\text{m}$:\n$$\nn_e = \\frac{R_{\\text{Bohr}} m_e c}{\\hbar} \\approx 137.036 \\approx \\frac{1}{\\alpha}\n$$\ndonde $\\alpha \\approx 1/137.036$ es la **constante de estructura fina**.\n\n![Comparación lado a lado en dos paneles de las estructuras del protón y el electrón atómico. El panel izquierdo muestra el protón a escala femtométrica (10⁻¹⁵ m) con n=4. El panel derecho muestra el electrón a escala de Bohr (10⁻¹¹ m) con n≈137. Ambos ilustran ondas radiales y ondulaciones 2D, demostrando que obedecen la misma ley geométrica fundamental.](img/ES_figura_9_proton_electron.png \"Protón y electrón: misma ley geométrica, escalas diferentes\")\n*Figura 9: Comparación lado a lado de las estructuras del protón (izquierda, escala femtométrica ~10⁻¹⁵ m, n=4) y del electrón atómico (derecha, escala de Bohr ~10⁻¹¹ m, n≈137). Ambas obedecen la misma ley R = nħ/(mc), demostrando la universalidad de la teoría a través de escalas.*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "7_confinamiento_vs_energ_a_libre",
+      "kind": "concept",
+      "name": "7. CONFINAMIENTO VS ENERGÍA LIBRE",
+      "description": "7. CONFINAMIENTO VS ENERGÍA LIBRE",
+      "deps": []
+    },
+    {
+      "id": "7_1_el_espectro_continuo_de_n",
+      "kind": "concept",
+      "name": "7.1 El espectro continuo de n",
+      "description": "- **$n$ finito** → **MATERIA** (onda confinada, masa definida, gravedad medible)\n- **$n \\to \\infty$** → **ENERGÍA** (onda libre, masa nula, gravedad despreciable)",
+      "deps": []
+    },
+    {
+      "id": "7_2_comportamiento_asint_tico_de_g_n",
+      "kind": "concept",
+      "name": "7.2 Comportamiento asintótico de G(n)",
+      "description": "![Gráfico en escala logarítmica doble (log-log) que muestra cómo el valor de G(n) tiende asintóticamente a cero a medida que n tiende a infinito. Una curva púrpura continua representa la función G(n) = G_exp·(2/n). Puntos coloreados (rojo, verde, azul) marcan valores discretos específicos de n. Ilustra la transición continua entre materia (n finito, G medible) y energía pura (n→∞, G→0).](img/ES_figura_5_G_asintotica_log.png \"Comportamiento asintótico de G(n) en escala log-log\")\n*Figura 10: Gráfico log-log que muestra cómo G(n) tiende a cero cuando n tiende a infinito. La curva púrpura representa la función continua G(n) = G_exp·(2/n), mientras que los puntos coloreados muestran valores discretos específicos. Ilustra la transición continua entre materia (n finito) y energía pura (n→∞).*",
+      "deps": []
+    },
+    {
+      "id": "7_3_transiciones_f_sicas",
+      "kind": "concept",
+      "name": "7.3 Transiciones físicas",
+      "description": "- **Aniquilación partícula-antipartícula**: $n$ finito → $n \\to \\infty$ (materia → energía)\n- **Emisión de fotones**: cambio de $n$ + liberación de energía no confinada\n- **Absorción**: $n \\to \\infty$ → $n$ finito (energía → materia)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "8_contenedor_y_contenido",
+      "kind": "concept",
+      "name": "8. CONTENEDOR Y CONTENIDO",
+      "description": "8. CONTENEDOR Y CONTENIDO",
+      "deps": []
+    },
+    {
+      "id": "8_1_el_contenedor_espacio_tiempo",
+      "kind": "concept",
+      "name": "8.1 El contenedor (espacio-tiempo)",
+      "description": "- Continuo: $\\mathbb{R}^4$\n- Cardinalidad: $\\mathfrak{c}$ (infinito no numerable)\n- Puede contener infinitos puntos",
+      "deps": []
+    },
+    {
+      "id": "8_2_el_contenido_modos_estables",
+      "kind": "concept",
+      "name": "8.2 El contenido (modos estables)",
+      "description": "- Discretos: $n \\in \\mathbb{N}$\n- Cardinalidad: $< \\aleph_0$ (finito o infinito numerable)\n- Cada modo ocupa una región finita del contenedor",
+      "deps": []
+    },
+    {
+      "id": "8_3_n_mero_de_part_culas_en_el_universo",
+      "kind": "concept",
+      "name": "8.3 Número de \"partículas\" en el universo",
+      "description": "- En cualquier tiempo finito $t$: $N_{\\text{partículas}}(t) < \\infty$\n- Solo en el límite matemático $t \\to \\infty$: posible tendencia a infinito\n- Siempre: $|\\{n_{\\text{estables}}\\}| < \\aleph_0$ (conjunto de modos estables es numerable)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "9_determinismo_y_realismo",
+      "kind": "concept",
+      "name": "9. DETERMINISMO Y REALISMO",
+      "description": "9. DETERMINISMO Y REALISMO",
+      "deps": []
+    },
+    {
+      "id": "9_1_cr_tica_a_la_interpretaci_n_est_ndar_de_la_mec_nica_cu_ntica",
+      "kind": "concept",
+      "name": "9.1 Crítica a la interpretación estándar de la Mecánica Cuántica",
+      "description": "En VED, la MC describe **nuestro conocimiento** de los sistemas, no su realidad fundamental. El \"colapso\" de la función de onda es una **actualización bayesiana** de información, no un proceso físico.",
+      "deps": []
+    },
+    {
+      "id": "9_2_resoluci_n_geom_trica_de_paradojas_cu_nticas",
+      "kind": "concept",
+      "name": "9.2 Resolución geométrica de paradojas cuánticas",
+      "description": "**Entrelazamiento cuántico**:\n![Diagrama que representa el entrelazamiento cuántico no como una 'acción fantasmal a distancia', sino como dos sistemas que comparten un único modo geométrico global, denotado por un número cuántico n común. Muestra la conexión no-local como una estructura geométrica unificada.](img/ES_entrelazamiento_geometrico_final.svg \"Entrelazamiento como modo geométrico compartido\")\n*Figura 11: Representación del entrelazamiento cuántico como un modo geométrico compartido entre dos sistemas. En lugar de \"acción fantasmal a distancia\", los sistemas entrelazados comparten un único número cuántico n global, lo que explica sus correlaciones sin violar localidad.*\n\n**Otras paradojas resueltas**:\n- **Gato de Schrödinger**: Solo existe un estado real (determinado por $n$ exacto)\n- **Doble rendija**: Patrón de interferencia de una única onda con $n$ definido\n- **Principio de incertidumbre**: Límite práctico de medición, no fundamental",
+      "deps": []
+    },
+    {
+      "id": "9_3_recuperaci_n_del_realismo_einsteniano",
+      "kind": "concept",
+      "name": "9.3 Recuperación del realismo einsteniano",
+      "description": "VED realiza el sueño de Einstein: una teoría donde:\n1. Existe una realidad objetiva independiente del observador\n2. La realidad es determinista\n3. La geometría del espacio-tiempo es fundamental\n\n---",
+      "deps": []
+    },
+    {
+      "id": "10_conclusiones_y_predicciones",
+      "kind": "concept",
+      "name": "10. CONCLUSIONES Y PREDICCIONES",
+      "description": "10. CONCLUSIONES Y PREDICCIONES",
+      "deps": []
+    },
+    {
+      "id": "10_1_logros_de_la_teor_a_einstein_ved",
+      "kind": "concept",
+      "name": "10.1 Logros de la teoría Einstein-VED",
+      "description": "1. **Derivación de G desde primeros principios**: $G$ emerge como $G = \\frac{R_{\\text{VED}} \\cdot R_s \\cdot c^3}{2n\\hbar}$\n2. **Cuantización de G**: $G(n) = G_{\\text{exp}} \\cdot (2/n)$ con verificación experimental para $n=2$\n3. **Unificación de escalas**: Misma ley $R = n\\hbar/(mc)$ aplica desde protón ($n=4$, $R\\sim 10^{-15}$ m) hasta electrón atómico ($n\\approx 137$, $R\\sim 10^{-11}$ m)\n4. **Determinismo y realismo**: Eliminación de probabilidad fundamental, recuperación de realidad objetiva\n5. **Resolución de paradojas cuánticas**: Entrelazamiento, dualidad onda-partícula, colapso explicados geométricamente",
+      "deps": []
+    },
+    {
+      "id": "10_2_predicciones_espec_ficas_y_verificables",
+      "kind": "concept",
+      "name": "10.2 Predicciones específicas y verificables",
+      "description": "1. **Espectro completo de $n$ estables**: La teoría predice que existe un conjunto discreto (finito o numerable) de valores $n$ que corresponden a partículas estables.\n2. **Relación $n_{\\text{electrón}} = 1/\\alpha$**: La coincidencia $n_e \\approx 137.036 \\approx 1/\\alpha$ sugiere que la constante de estructura fina emerge de la geometría del confinamiento electrónico.\n3. **Gravedad nula para $n \\to \\infty$**: Fotones y radiación pura deben exhibir acoplamiento gravitacional despreciable.\n4. **Geometrías atómicas exactas**: La teoría permite calcular posiciones electrónicas deterministas en átomos y moléculas.",
+      "deps": []
+    },
+    {
+      "id": "10_3_implicaciones_filos_ficas_y_direcci_n_futura",
+      "kind": "concept",
+      "name": "10.3 Implicaciones filosóficas y dirección futura",
+      "description": "La teoría Einstein-VED propone un **cambio de paradigma**: la gravedad no es una \"fuerza fundamental\" sino una manifestación emergente de la geometría discreta del espacio-tiempo. El universo es comprensible porque tiene **estructura numerable en un fondo continuo**.\n\n**Líneas de investigación futura**:\n1. Determinación completa del espectro de $n$ estables\n2. Derivación de ecuaciones dinámicas para transiciones entre modos $n$\n3. Extensión de la geometría a las interacciones no gravitatorias\n4. Conexión formal con la Relatividad General completa\n5. Predicciones para experimentos de fundamentos cuánticos\n\n---",
+      "deps": []
+    },
+    {
+      "id": "resumen_final",
+      "kind": "concept",
+      "name": "RESUMEN FINAL",
+      "description": "La teoría **Einstein-VED** demuestra que:\n\n1. **Toda masa** obedece $R = \\frac{n\\hbar}{mc}$ con $n$ entero\n2. **La gravedad** emerge como $G = \\frac{R_{\\text{VED}} \\cdot R_s \\cdot c^3}{2n\\hbar}$\n3. **Materia y energía** son extremos de un espectro continuo de confinamiento o libertad de propagación\n4. **El determinismo** es recuperado mediante geometría pura\n5. **El universo** El universo se concibe como un contenedor continuo de espacio-tiempo que aloja un contenido discreto y numerable de ondas, representando la materia y los modos estables de energía\n\n**El sueño de Einstein: una teoría determinista, realista y geométrica que unifica lo muy pequeño con lo muy grande.**",
+      "deps": []
+    },
+    {
+      "id": "figuras_principales_del_trabajo",
+      "kind": "concept",
+      "name": "Figuras principales del trabajo",
+      "description": "Figuras principales del trabajo",
+      "deps": []
+    },
+    {
+      "id": "figura_1_onda_confinada_ved_del_prot_n_n_2",
+      "kind": "concept",
+      "name": "Figura 1: Onda confinada VED del protón, n=2",
+      "description": "![Onda confinada del protón mostrando líneas radiales y línea media del radio](img/ES_figura_1_proton.png)\n**Descripción:** La figura muestra un gráfico polar donde se representa el protón como una onda confinada. La línea azul discontinua indica el radio medio del protón, y las líneas rojas muestran las ondas radiales para n=2, ilustrando la cuantización de la energía en la VED. Esta visualización resalta cómo la geometría de la onda determina la estructura del protón.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figura_2_agujero_negro_y_superficie_2d_hologr_fica",
+      "kind": "concept",
+      "name": "Figura 2: Agujero negro y superficie 2D holográfica",
+      "description": "![Representación de un agujero negro con círculo negro y superficie 2D amarilla](img/ES_figura_2_proton.png)\n**Descripción:** Se muestra un círculo negro que representa un agujero negro y un contorno amarillo que indica la superficie 2D holográfica asociada. Esta figura conceptualiza la holografía de la gravedad, mostrando la equivalencia entre el volumen y la superficie como se propone en la teoría emergente.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figura_3_diana_de_g_3",
+      "kind": "concept",
+      "name": "Figura 3: Diana de G ±3σ",
+      "description": "![Gráfico de dispersión de la constante G con bandas de ±3σ](img/ES_figura_3_G_diana_3sigma.png)\n**Descripción:** Gráfico que muestra los valores calculados de la constante gravitatoria G para n=1 a 5 sobre una banda de ±3σ de la medida experimental. La diana visualiza cómo n=2 coincide con el valor experimental, resaltando la precisión de la VED para la predicción de G.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figura_4_diana_de_g_4_con_flechas",
+      "kind": "concept",
+      "name": "Figura 4: Diana de G ±4σ con flechas",
+      "description": "![Gráfico de la constante G mostrando flechas hacia arriba y abajo para n≠2](img/ES_figura_4_G_diana_4sigma.png)\n**Descripción:** Variante de la figura anterior con flechas indicativas: n=1 apunta hacia arriba y n>2 hacia abajo, mostrando desviaciones de G respecto al valor experimental. n=2 está resaltado en verde, reforzando su coincidencia con la medida oficial.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figura_5_escala_hiperlogar_tmica_n",
+      "kind": "concept",
+      "name": "Figura 5: Escala hiperlogarítmica n → ∞",
+      "description": "![Gráfico log-log de G(n) mostrando su comportamiento asintótico y puntos específicos](img/ES_figura_5_G_asintotica_log.png)\n**Descripción:** Representación log-log del comportamiento de G(n) para n hasta 10^6. Muestra que a medida que n crece, G se aproxima a cero. Los puntos específicos resaltan valores discretos de n, incluyendo n=2, indicando que la gravedad emerge sin afectar la energía del sistema. Esta figura enfatiza el papel holográfico de la gravedad en la VED.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figura_6_tabla_independiente_para_n_2_con_3",
+      "kind": "concept",
+      "name": "Figura 6: Tabla independiente para n=2 con ±3σ",
+      "description": "![Tabla con valores máximo, mínimo, experimental y exacto de G para n=2, incluyendo diferencias y errores relativos](img/ES_Figura_6_tabla_n2.png)\n**Descripción:** Tabla que resume los valores de la constante gravitatoria para n=2, mostrando G máximo y mínimo ±3σ, valor experimental, valor exacto VED, diferencia absoluta y error relativo. Destaca la precisión de la predicción de la VED para el radio del protón.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figura_7_materia_como_onda_confinada_sobre_holograma_2d",
+      "kind": "concept",
+      "name": "Figura 7: Materia como onda confinada sobre holograma 2D",
+      "description": "![Gráfico conceptual polar con ondas del protón sobre un círculo naranja que representa un holograma 2D, con flechas verdes indicando emergencia de G](img/ES_figura_7_materia_holograma.png)\n**Descripción:** Representación conceptual de la materia como ondas confinadas sobre un holograma 2D. Flechas verdes indican la emergencia de la gravedad desde la superficie holográfica. La figura ilustra la relación entre la geometría de las ondas y la aparición de G sin afectar la energía interna.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figura_8_prot_n_y_electr_n_con_dos_escalas_separadas",
+      "kind": "concept",
+      "name": "Figura 8: Protón y electrón con dos escalas separadas",
+      "description": "![Panel doble polar mostrando ondas radiales y ondulación 2D del protón a escala femtométrica y del electrón a escala atómica](img/ES_figura_8_proton_electron.png)\n**Descripción:** Panel izquierdo: protón con ondas radiales y ondulación 2D a escala femtométrica. Panel derecho: electrón con ondas radiales y ondulación 2D a escala atómica. La figura visualiza la comparación entre partículas de diferentes escalas y cómo la holografía y las ondas 2D se aplican a cada caso.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figura_9_tabla_conceptual_ved_vs_schwarzschild",
+      "kind": "concept",
+      "name": "Figura 9: Tabla conceptual VED vs Schwarzschild",
+      "description": "![Tabla conceptual comparando VED y Schwarzschild en masa, longitud, cuantización y dimensionalidad](img/ES_figura_9_tabla_conceptual.png)\n**Descripción:** Tabla que compara las características de la VED y la solución de Schwarzschild: masa, longitud, cuantización y dimensionalidad. Resalta cómo n=2 en la VED coincide con la constante gravitatoria experimental y cómo la gravedad emerge de la superficie 2D, mostrando la concordancia y las diferencias conceptuales entre los modelos.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "figura_10_tabla_conceptual_ved_vs_schwarzschild_alternativa",
+      "kind": "concept",
+      "name": "Figura 10: Tabla conceptual VED vs Schwarzschild (alternativa)",
+      "description": "![Tabla conceptual comparando VED y Schwarzschild](img/ES_figura_10_tabla_conceptual.png)\n**Descripción:** Tabla que compara las características de la VED y la solución de Schwarzschild: masa, longitud, cuantización y dimensionalidad. Resalta cómo n=2 en la VED coincide con la constante gravitatoria experimental.",
+      "deps": []
+    }
+  ]
+}

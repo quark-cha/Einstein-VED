@@ -1,0 +1,303 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {{ box-sizing: border-box; }}
+body {{
+    font-family: "DejaVu Sans", "Noto Sans", "Arial", sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}}
+.container {{
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 15mm;
+}}
+img {{
+    max-width: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    display: block;
+    margin: 1em auto;
+}}
+pre {{
+    background: #f6f8fa;
+    padding: 10px;
+    border-radius: 6px;
+    overflow: auto;
+    max-width: 100%;
+}}
+code {{ font-family: monospace; }}
+table {{
+    width: 100% !important;
+    max-width: 100% !important;
+    border-collapse: collapse;
+}}
+</style>
+<script>
+window.MathJax = {{
+  tex: {{
+    inlineMath: [['$', '$'], ['\(', '\)']],
+    displayMath: [['$$', '$$'], ['\[', '\]']]
+  }},
+  svg: {{ fontCache: 'global' }},
+  options: {{
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }}
+}};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+<div class="container">
+<h1>Folded space-time geometry: particles as space-time cylinders and geometric origin of charges</h1>
+<h2>Complementary clarifications to the Einstein-VED theory</h2>
+<p>This document provides additional explanations and extensions to the original Einstein-VED theory, emphasizing geometric interpretations, proper time, and mass-related effects.<br />
+It serves as a complement to the original work documented in Zenodo:  </p>
+<p><a href="https://estradad.es/teorias/pdf/EN_Teoria_Einstein-VED.pdf">The theory that will reconcile Quantum Mechanics with Einstein's Relativity (PDF in Spanish)</a>  </p>
+<ul>
+<li><a href="https://zenodo.org/records/17203234">Zenodo Record</a>  </li>
+<li><a href="https://orcid.org/0000-0001-9942-1021">ORCID</a>  </li>
+<li><a href="https://estradad.es/licencia.php">License</a></li>
+<li><a href="https://estradad.es">Web</a></li>
+</ul>
+<h2>1. Abstract</h2>
+<p>A conceptual framework is proposed where particles are not points, but <strong>space-time cylinders</strong> extended along their complete temporal history.  </p>
+<ul>
+<li>All instants are real, forming a four-dimensional object in \(\mathbb{R}^4\).  </li>
+<li>Physical properties emerge from a countable series of <strong>discrete foldings</strong>, \(T_n\), with \(n \in \mathbb{N}\).  </li>
+</ul>
+<p>Interpretation of foldings:  </p>
+<ul>
+<li>\(n = 2\): matter/antimatter duality and electric charge  </li>
+<li>\(n = 3\): color charge and confinement  </li>
+</ul>
+<p>This approach unifies the <strong>continuous</strong> (the world line) and the <strong>discrete</strong> (the foldings), offering an arithmetic-geometric framework for fundamental symmetries.</p>
+<hr />
+<h2>2. The world line as a cylinder</h2>
+<p>Let a particle whose temporal history is described as a <strong>space-time cylinder</strong>, called \(\Gamma\).  </p>
+<p>\[\Gamma = \{ (x, y, z, t) \mid (x, y, z) \in \Sigma(t), \ t \in \mathbb{R} \}\]</p>
+<p><strong>Verbal description for transcription:</strong></p>
+<ul>
+<li>\(\Gamma\) is the set of all quadruples \((x, y, z, t)\), where \(t\) runs over all real numbers.  </li>
+<li>For each instant \(t\), the particle occupies the spatial section \(\Sigma(t)\) in three-dimensional space.  </li>
+<li>Conceptually, \(\Sigma(t)\) represents the particle's location in R³ at that instant.  </li>
+<li>The particle does not appear or disappear: it exists at all instants of \(\Gamma\).  </li>
+</ul>
+<p><strong>Key properties:</strong></p>
+<ol>
+<li>All points of \(\Gamma\) are real, independent of the observation instant \(t_0\).  </li>
+<li>Each instant \(t_0\) defines an <strong>observable slice</strong>, \(\Sigma(t_0)\).  </li>
+<li>Complete existence extends throughout the entire temporal history.</li>
+</ol>
+<hr />
+<h2>3. Discrete foldings of space-time</h2>
+<p>Discrete transformations are defined:</p>
+<p>\[T_n : \mathbb{R}^4 \rightarrow M_n, \quad n \in \mathbb{N}, n \ge 1\]</p>
+<p><strong>Verbalization:</strong></p>
+<ul>
+<li>Each \(T_n\) takes the complete space-time and generates a new "fold" or symmetry, denoted \(M_n\).  </li>
+<li>Each \(T_n\) acts on the entire world line \(\Gamma\), not just at one instant.  </li>
+<li>Physical properties emerge from these folds.</li>
+</ul>
+<h3>3.1 Level n = 1</h3>
+<ul>
+<li>Flat space-time, without foldings.  </li>
+<li>The world line exists, but there is no polarity or color.</li>
+</ul>
+<h3>3.2 Level n = 2: temporal folding</h3>
+<ul>
+<li>A splitting is introduced on the temporal dimension: \(t \mapsto t^+\) and \(t \mapsto t^-\).  </li>
+<li>This generates:</li>
+<li>Matter / antimatter duality  </li>
+<li>Electrical polarity \(+/-\)  </li>
+<li>
+<p>U(1) symmetry  </p>
+</li>
+<li>
+<p><strong>Verbalization of the equation:</strong><br />
+  "Each time t divides into two branches, positive t and negative t, representing matter and antimatter."</p>
+</li>
+</ul>
+<h3>3.3 Level n = 3: spatial folding</h3>
+<ul>
+<li>Involves the three spatial directions \(x, y, z\).  </li>
+<li>Each direction generates a <strong>discrete coupling mode</strong> with the particle's temporal existence.  </li>
+<li>These three modes correspond to the <strong>three colors</strong> of QCD: red, green, and blue.  </li>
+</ul>
+<p><strong>Confinement:</strong> only the combination of the three modes reproduces the complete symmetry and is observable.  </p>
+<ul>
+<li><strong>Verbalization of the topological restriction:</strong><br />
+  Sigma_complete(t) = Sigma_red(t) ∪ Sigma_green(t) ∪ Sigma_blue(t)<br />
+  "The union of the three color sections at each instant t is the observable form of the particle."</li>
+</ul>
+<hr />
+<h2>4. Correspondence with symmetry groups</h2>
+<table>
+<thead>
+<tr>
+<th>Level n</th>
+<th>Folded over</th>
+<th>Symmetry group</th>
+<th>Physical manifestation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>None</td>
+<td>—</td>
+<td>Flat space-time</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Temporal dimension</td>
+<td>U(1)</td>
+<td>Electric charge, matter/antimatter</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Three spatial dimensions</td>
+<td>SU(3)</td>
+<td>Color charge, confinement</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Complete space-time</td>
+<td>?</td>
+<td>Possible unification or quantum gravity</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Each \(T_n\) is interpreted as a <strong>principal fiber bundle</strong> with structural group \(G_n\).  </li>
+<li>The generators of SU(3) correspond to the three spatial dimensions x, y, z.</li>
+</ul>
+<p><strong>Verbalization:</strong></p>
+<ul>
+<li>A principal fiber bundle is an object that assigns to each point of \(\mathbb{R}^4\) a set of fibers with symmetry \(G_n\).  </li>
+<li>The action of \(G_n\) on the fiber determines how physical properties (such as color) manifest.</li>
+</ul>
+<hr />
+<h2>5. Formalization of confinement</h2>
+<p>Let Sigma(t) be the spatial section of a quark with color \(c_i\).  </p>
+<ul>
+<li>Only the combination of the three colors is observable:</li>
+</ul>
+<p>\[\Sigma_{\text{complete}}(t) = \Sigma_{\text{red}}(t) \cup \Sigma_{\text{green}}(t) \cup \Sigma_{\text{blue}}(t)\]</p>
+<ul>
+<li><strong>Verbalization:</strong><br />
+  "Sigma complete at time t is the union of the red, green, and blue color sections. Only this combination can be physically observed; an isolated color cannot exist."</li>
+</ul>
+<hr />
+<h2>6. Consequences and predictions</h2>
+<ol>
+<li>Geometric interpretation of color confinement.  </li>
+<li>Direct relationship between the three-dimensionality of space and color charge.  </li>
+<li>Coupling constants as topological invariants of foldings.  </li>
+<li>Conceptual framework for extensions n &gt; 3 and possible unification with quantum gravity.</li>
+</ol>
+<hr />
+<h2>7. Continuity and discreteness</h2>
+<ul>
+<li>The world line Gamma is continuous in R4.  </li>
+<li>The T_n foldings introduce <strong>discrete levels</strong> that generate symmetries and observable properties.  </li>
+<li>The continuous (Gamma) and the discrete (foldings) combine in an <strong>arithmetic-geometric framework</strong>.</li>
+</ul>
+<hr />
+<h2>8. Conclusion</h2>
+<ul>
+<li>The particle is a <strong>space-time cylinder</strong>, real at all instants.  </li>
+<li>Matter/antimatter, electrical polarity, and color emerge from the geometry of space-time and its discrete foldings.  </li>
+<li>The proposal unifies continuity and discreteness and offers a geometric interpretation of fundamental symmetries.</li>
+</ul>
+<blockquote>
+<p>"Space does not contain matter; matter is geometry itself, folded along its entire temporal history."</p>
+</blockquote>
+<hr />
+<h1>Complete narrative scheme: particles, antiparticles, and energy reduction</h1>
+<h2>1. Introduction</h2>
+<ul>
+<li>A geometric framework of particles is proposed in which each particle is represented as a space-time cylinder in four real dimensions, not as a point.  </li>
+<li>This framework describes the temporal persistence and spatial interaction of particles and antiparticles in a continuous manner.  </li>
+<li>The postulates are consistent with relativity and particle physics, and offer a novel approach to modeling annihilation and energy transformation.</li>
+</ul>
+<hr />
+<h2>2. Fundamental postulates</h2>
+<h3>2.1 World line and spatial section</h3>
+<ul>
+<li>Each particle has a world line.  </li>
+<li>The first particle has the world line called Gamma one. Gamma one consists of all quadruples of the form: position X, position Y, position Z, and time t, for all real values of t.  </li>
+<li>The second particle has the world line Gamma two, defined analogously.  </li>
+<li>The spatial section of the first particle at an instant t is called Sigma one of t.  </li>
+<li>The spatial section of the second particle at the same instant is called Sigma two of t.  </li>
+<li>For almost all time t, Sigma one of t and Sigma two of t do not overlap, that is, there is no complete coincidence in three-dimensional space.</li>
+</ul>
+<h3>2.2 Energy reduction of the spatial structure</h3>
+<ul>
+<li>If there exists a critical instant t_critical such that Sigma one of t_critical equals Sigma two of t_critical, the <strong>energy reduction of the spatial structure</strong> or <strong>resolutive expansion of particular space</strong> occurs.  </li>
+<li>The spatial section transforms, releasing energy, while the temporal dimension persists.</li>
+</ul>
+<h3>2.3 Temporal persistence function f</h3>
+<ul>
+<li>The function f takes the union of the world lines of the two particles and produces the remaining world line, called Gamma remnant.  </li>
+<li>This ensures that temporal existence continues even when the spatial structure transforms.  </li>
+<li>The function f also determines how the released energy is distributed along the remaining world line.</li>
+</ul>
+<h3>2.4 Application to particles and antiparticles</h3>
+<ul>
+<li>Particles and antiparticles are complementary structures.  </li>
+<li>If Sigma of the particle coincides with Sigma of the antiparticle at t_critical, the energy reduction of the spatial structure occurs.  </li>
+<li>This geometrically formalizes matter-antimatter annihilation and energy release.</li>
+</ul>
+<hr />
+<h2>3. Released energy</h2>
+<ul>
+<li>Let rho be the energy density associated with the spatial section at the critical instant t_critical.  </li>
+<li>The local energy at the critical instant is obtained by summing all the energy density in the coincident spatial section.  </li>
+<li>For particles with masses m_one and m_two, the energy density approximates the sum of the masses multiplied by the speed of light squared, concentrated at the coincidence position.  </li>
+<li>The total released energy approximates the sum of the masses times c squared: released energy approximately equal to (m_one plus m_two) times c squared.  </li>
+</ul>
+<p><strong>Narrative interpretation:</strong><br />
+- All the mass of the particles converts into energy at the instant of spatial coincidence.</p>
+<hr />
+<h2>4. Temporal distribution of energy</h2>
+<ul>
+<li>The function f allows distributing the released energy along the remaining world line.  </li>
+<li>Before the critical instant t_critical, the released energy is zero.  </li>
+<li>After t_critical, the function f indicates what fraction of energy is released at each instant.  </li>
+<li>This allows modeling a progressive or gradual release of energy over time.</li>
+</ul>
+<hr />
+<h2>5. Consequences and contributions</h2>
+<ol>
+<li>Geometric formalization of particles and antiparticles as space-time cylinders, including their complete temporal history.  </li>
+<li>Spatial exclusion with temporal persistence, avoiding complete superposition while maintaining temporal continuity.  </li>
+<li>Energy reduction of the spatial structure, offering a geometric framework for matter-antimatter annihilation.  </li>
+<li>Temporal persistence function f, novel for modeling energy redistribution over time.  </li>
+<li>Geometric estimation of released energy, consistent with E equals m times c squared.  </li>
+<li>Conceptual application to high-energy physics and cosmology, useful for extreme collisions and high densities.</li>
+</ol>
+<hr />
+<h2>6. Potential impact</h2>
+<ul>
+<li>This framework provides a <strong>new conceptual and geometric approach</strong> to theoretical physics.  </li>
+<li>It can inspire advanced simulations of particle-antiparticle interaction considering complete space-time cylinders.  </li>
+<li>It offers tools to explore limits of extreme density, fusion, energy redistribution, and temporal continuity in particle systems.</li>
+</ul>
+<hr />
+<h2>7. Conclusion</h2>
+<ul>
+<li>Relativity, energy conservation, and particle theory are combined in a <strong>rigorous and novel geometric model</strong>.  </li>
+<li>Clear postulates are introduced: spatial exclusion, energy reduction of the spatial structure, and temporal persistence.  </li>
+<li>It directly connects with known physical phenomena but provides a <strong>more complete geometric interpretation</strong>, accessible for future theoretical research.</li>
+</ul>
+</div>
+</body>
+</html>

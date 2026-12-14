@@ -1,5 +1,5 @@
 # Einstein-VED: Deterministic Theory of the Hydrogen Atom  
-## README (English / Español)
+## README $English / Español$
 
 ---
 
@@ -25,7 +25,7 @@
 
 ### Citation
 
-Zenodo DOI: [10.5281/zenodo.17620254](https://doi.org/10.5281/zenodo.17620254)
+Zenodo DOI: $$10.5281/zenodo.17620254$$$https://doi.org/10.5281/zenodo.17620254$
 
 ---
 
@@ -51,4 +51,4 @@ Zenodo DOI: [10.5281/zenodo.17620254](https://doi.org/10.5281/zenodo.17620254)
 
 ### Cita
 
-Zenodo DOI: [10.5281/zenodo.17620254](https://doi.org/10.5281/zenodo.17620254)
+Zenodo DOI: $$10.5281/zenodo.17620254$$$https://doi.org/10.5281/zenodo.17620254$

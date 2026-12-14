@@ -42,7 +42,7 @@ La mecánica cuántica está INCOMPLETA porque no describe la realidad subyacent
 
 **Análisis Matemático:**
 Distancia máxima que puede recorrer un neutrón no ligado:
-$$d_{max} = c \times \tau_n = (2.99792458 \times 10^8  \text{m/s}) \times (879.6  \text{s}) = 2.636 \times 10^{11}  \text{m}$$
+$$d_{max} = c \times \tau_n = $2.99792458 \times 10^8  \text{m/s}$ \times $879.6  \text{s}$ = 2.636 \times 10^{11}  \text{m}$$
 
 Esto es aproximadamente 1.76 UA - menos que la distancia de la Tierra a Marte.
 
@@ -67,12 +67,12 @@ donde:
 **Principio 2: Frentes de Onda como Estructuras Reales**
 Un frente de onda es una hipersuperficie en el espacio-tiempo donde:
 
-$$\phi(\vec{x}_1, t) = \phi(\vec{x}_2, t) \quad \forall \vec{x}_1, \vec{x}_2 \in \text{frente}$$
+$$\phi$\vec{x}_1, t$ = \phi$\vec{x}_2, t$ \quad \forall \vec{x}_1, \vec{x}_2 \in \text{frente}$$
 
 **Principio 3: Tiempo Complejo**
 El tiempo tiene componentes positiva y negativa:
-- $+t$ → genera materia (protones)
-- $-t$ → genera antimateria (antiprotones)
+- $+t$ → genera materia $protones$
+- $-t$ → genera antimateria $antiprotones$
 
 ### 2.2 Motivación Geométrica
 
@@ -99,27 +99,27 @@ Si cada partícula tiene su espacio-tiempo propio, entonces:
 ### 3.2 Desarrollo Matemático de la Métrica
 
 **Coordenadas Complejas:**
-$$(t, x, y, z, ia, jb, kc)$$
+$$$t, x, y, z, ia, jb, kc$$$
 
 donde:
-- $t, x, y, z$: coordenadas del sector real (observable)
-- $a, b, c$: coordenadas del sector imaginario (estructural)
+- $t, x, y, z$: coordenadas del sector real $observable$
+- $a, b, c$: coordenadas del sector imaginario $estructural$
 - $i, j, k$: unidades complejas con $i^2 = j^2 = k^2 = -1$
 
 **Métrica Completa:**
-$$ds^2 = -dt^2 + dx^2 + dy^2 + dz^2 + i(da^2 + db^2 + dc^2)$$
+$$ds^2 = -dt^2 + dx^2 + dy^2 + dz^2 + i$da^2 + db^2 + dc^2$$$
 
 **Interpretación Física:**
-- Sector real $(t, x, y, z)$: describe posición y movimiento
-- Sector imaginario $(ia, jb, kc)$: determina estructura interna
+- Sector real $$t, x, y, z$$: describe posición y movimiento
+- Sector imaginario $$ia, jb, kc$$: determina estructura interna
 
 ### 3.3 Ecuaciones de Campo en Espacio-Tiempo Complejo
 
 **Tensor de Ricci Complejo:**
-$$R_{\mu\nu} = R^{(real)}_{\mu\nu} + iR^{(imag)}_{\alpha\beta}$$
+$$R_{\mu\nu} = R^{$real$}_{\mu\nu} + iR^{$imag$}_{\alpha\beta}$$
 
 **Ecuaciones de Campo Generalizadas:**
-$$R_{\mu\nu} - \frac{1}{2}g_{\mu\nu}R + i(S_{\alpha\beta} - \frac{1}{2}h_{\alpha\beta}S) = 8\pi T_{\mu\nu}$$
+$$R_{\mu\nu} - \frac{1}{2}g_{\mu\nu}R + i$S_{\alpha\beta} - \frac{1}{2}h_{\alpha\beta}S$ = 8\pi T_{\mu\nu}$$
 
 donde:
 - $R_{\mu\nu}, g_{\mu\nu}$: componentes del sector real
@@ -131,19 +131,19 @@ donde:
 ### 4.1 Derivación Completa de Protones desde +t
 
 **Ecuación de Onda en Sector Temporal:**
-$$\partial_\mu\partial^\mu \psi(t) = -m^2 \psi(t)$$
+$$\partial_\mu\partial^\mu \psi$t$ = -m^2 \psi$t$$$
 
 **Solución General:**
-$$\psi(t) = A e^{i\omega t} + B e^{-i\omega t}$$
+$$\psi$t$ = A e^{i\omega t} + B e^{-i\omega t}$$
 donde $\omega^2 = m^2$
 
 **Interpretación Física:**
-- $\psi(t) = A e^{+i\omega t}$ → solución para $+t$ (protones)
-- $\psi(t) = B e^{-i\omega t}$ → solución para $-t$ (antiprotones)
+- $\psi$t$ = A e^{+i\omega t}$ → solución para $+t$ $protones$
+- $\psi$t$ = B e^{-i\omega t}$ → solución para $-t$ $antiprotones$
 
 **Condición de Cuantización:**
 Para que la solución sea físicamente aceptable:
-$$\psi(t + T) = \psi(t)$$
+$$\psi$t + T$ = \psi$t$$$
 lo que implica:
 $$\omega T = 2\pi n \quad \Rightarrow \quad m = \frac{2\pi n}{T}$$
 
@@ -154,18 +154,18 @@ donde $T_p$ es el período fundamental del sector $+t$
 ### 4.2 Derivación de Electrones desde Armónicos Espaciales
 
 **Ecuación de Onda en Sector Imaginario:**
-$$\nabla^2 \psi(a,b,c) = -k^2 \psi(a,b,c)$$
+$$\nabla^2 \psi$a,b,c$ = -k^2 \psi$a,b,c$$$
 
 **Solución en Coordenadas Esféricas:**
-$$\psi(r) = A j_0(kr) + B n_0(kr)$$
+$$\psi$r$ = A j_0$kr$ + B n_0$kr$$$
 donde $j_0$ y $n_0$ son funciones de Bessel esféricas.
 
 **Condición de Contorno:**
 Para una cavidad esférica de radio $R_e$:
-$$\psi(R_e) = 0 \quad \Rightarrow \quad j_0(kR_e) = 0$$
+$$\psi$R_e$ = 0 \quad \Rightarrow \quad j_0$kR_e$ = 0$$
 
-**Primer Cero de $j_0(x)$:**
-$$j_0(x) = \frac{\sin x}{x} = 0 \quad \Rightarrow \quad x = \pi$$
+**Primer Cero de $j_0$x$$:**
+$$j_0$x$ = \frac{\sin x}{x} = 0 \quad \Rightarrow \quad x = \pi$$
 
 Por tanto:
 $$k R_e = \pi \quad \Rightarrow \quad R_e = \frac{\pi}{k}$$
@@ -182,7 +182,7 @@ $$r_e = \frac{\pi \hbar}{m_e c} \approx 1.213 \times 10^{-12}  \text{m}$$
 
 ### 4.3 Secuencia de Generación de Familias
 
-**Familia 3 (Más Energética):**
+**Familia 3 $Más Energética$:**
 Modos vibracionales fundamentales de alta energía:
 $$m_\tau = \frac{3\pi \hbar}{c^2 T_\tau}$$
 
@@ -190,7 +190,7 @@ $$m_\tau = \frac{3\pi \hbar}{c^2 T_\tau}$$
 Modos de energía intermedia por desintegración:
 $$m_\mu = m_\tau \cdot K_{decay}$$
 
-**Familia 1 (Estable):**
+**Familia 1 $Estable$:**
 Modos fundamentales de baja energía:
 $$m_e = \frac{\pi \hbar}{c^2 T_e}$$
 
@@ -216,14 +216,14 @@ $$\frac{\rho_{captura}}{\rho_{primordial}} \sim 10^{28} \Rightarrow \text{IMPOSI
 $$p + e^- \rightarrow n + \nu_e$$
 
 **Energía de Umbral:**
-$$Q = (m_n - m_p - m_e)c^2 = 0.782  \text{MeV}$$
+$$Q = $m_n - m_p - m_e$c^2 = 0.782  \text{MeV}$$
 
 **Condición de Densidad:**
 Para electrones degenerados, energía de Fermi:
-$$E_F = \frac{\hbar^2}{2m_e} (3\pi^2 n_e)^{2/3} > Q$$
+$$E_F = \frac{\hbar^2}{2m_e} $3\pi^2 n_e$^{2/3} > Q$$
 
 **Densidad Mínima:**
-$$n_e > \frac{1}{3\pi^2} \left(\frac{2m_e Q}{\hbar^2}\right)^{3/2} \approx 3 \times 10^{36}  \text{m}^{-3}$$
+$$n_e > \frac{1}{3\pi^2} \left$\frac{2m_e Q}{\hbar^2}\right$^{3/2} \approx 3 \times 10^{36}  \text{m}^{-3}$$
 
 **Masa Estelar Mínima:**
 $$M_{min} \sim 0.3 M_\odot$$
@@ -257,8 +257,8 @@ $$r_e = \frac{6.62607015 \times 10^{-34}}{2 \times 9.10938356 \times 10^{-31} \t
 $$r_{total} = \sqrt{r_{real}^2 + r_{imag}^2}$$
 
 **Componentes:**
-- $r_{real} = \frac{h}{2mc}$ (sector real)
-- $r_{imag} = \frac{h}{2mc} \cdot \alpha$ (sector imaginario)
+- $r_{real} = \frac{h}{2mc}$ $sector real$
+- $r_{imag} = \frac{h}{2mc} \cdot \alpha$ $sector imaginario$
 
 **Factor de Corrección:**
 $$K = \sqrt{1 + \alpha^2}$$
@@ -278,7 +278,7 @@ $$p = \frac{h}{\lambda}$$
 
 **Condición de Resonancia:**
 Para órbita circular estable:
-$$\lambda = 2\pi r \quad \text{(modo fundamental)}$$
+$$\lambda = 2\pi r \quad \text{$modo fundamental$}$$
 
 **Sustituyendo:**
 $$E = \frac{h^2}{8\pi^2 m_e r^2} - \frac{e^2}{4\pi\epsilon_0 r}$$
@@ -291,7 +291,7 @@ $$\frac{h^2}{4\pi^2 m_e r^3} = \frac{e^2}{4\pi\epsilon_0 r^2}$$
 $$r = \frac{h^2 \epsilon_0}{\pi m_e e^2}$$
 
 **Radio de Bohr Exacto:**
-$$r_B = \frac{(6.62607015 \times 10^{-34})^2 \times 8.854187817 \times 10^{-12}}{\pi \times 9.10938356 \times 10^{-31} \times (1.60217662 \times 10^{-19})^2}$$
+$$r_B = \frac{$6.62607015 \times 10^{-34}$^2 \times 8.854187817 \times 10^{-12}}{\pi \times 9.10938356 \times 10^{-31} \times $1.60217662 \times 10^{-19}$^2}$$
 $$r_B = 5.291772109 \times 10^{-11}  \text{m}$$
 
 ## 7. Estructura Nuclear y Confinamiento de Quarks
@@ -299,12 +299,12 @@ $$r_B = 5.291772109 \times 10^{-11}  \text{m}$$
 ### 7.1 Geometría del Confinamiento
 
 **Tres Dimensiones Complejas → Tres Quarks:**
-La estructura $(ia, jb, kc)$ explica naturalmente el confinamiento en tripletes.
+La estructura $$ia, jb, kc$$ explica naturalmente el confinamiento en tripletes.
 
 **Ecuación de Confinamiento:**
-$$\nabla^2 \psi_{quark} + V(r) \psi_{quark} = E \psi_{quark}$$
+$$\nabla^2 \psi_{quark} + V$r$ \psi_{quark} = E \psi_{quark}$$
 
-donde $V(r)$ es el potencial de confinamiento.
+donde $V$r$$ es el potencial de confinamiento.
 
 ### 7.2 Masa Hadrónica
 
@@ -333,14 +333,14 @@ Los agujeros negros supermasivos se forman directamente de fluctuaciones geomét
 $$M_{SMBH} = \frac{c^3 t_{formación}}{2G}$$
 
 Para $t_{formación} \sim 10^6$ años:
-$$M_{SMBH} = \frac{(3 \times 10^8)^3 \times 3.15 \times 10^{13}}{2 \times 6.67 \times 10^{-11}} \approx 10^6 M_\odot$$
+$$M_{SMBH} = \frac{$3 \times 10^8$^3 \times 3.15 \times 10^{13}}{2 \times 6.67 \times 10^{-11}} \approx 10^6 M_\odot$$
 
 ### 8.2 Rotación Extrema y Generación de Materia
 
 **Métrica de Kerr Extrema:**
-Para un agujero negro con spin máximo ($a = M$):
+Para un agujero negro con spin máximo $$a = M$$:
 
-$$ds^2 = -\left(1 - \frac{2Mr}{\Sigma}\right)dt^2 + \frac{\Sigma}{\Delta}dr^2 + \Sigma d\theta^2 + \left(r^2 + a^2 + \frac{2Mra^2}{\Sigma}\sin^2\theta\right)\sin^2\theta d\phi^2 - \frac{4Mra\sin^2\theta}{\Sigma}dt d\phi$$
+$$ds^2 = -\left$1 - \frac{2Mr}{\Sigma}\right$dt^2 + \frac{\Sigma}{\Delta}dr^2 + \Sigma d\theta^2 + \left$r^2 + a^2 + \frac{2Mra^2}{\Sigma}\sin^2\theta\right$\sin^2\theta d\phi^2 - \frac{4Mra\sin^2\theta}{\Sigma}dt d\phi$$
 
 donde:
 - $\Sigma = r^2 + a^2\cos^2\theta$
@@ -349,7 +349,7 @@ donde:
 **Producción de Partículas:**
 En la ergosfera, efecto Penrose:
 
-$$\delta E = \gamma mc^2 \left(\sqrt{1 - \frac{4Mra}{\Sigma}} - 1\right)$$
+$$\delta E = \gamma mc^2 \left$\sqrt{1 - \frac{4Mra}{\Sigma}} - 1\right$$$
 
 ### 8.3 Generación de Hidrógeno Primordial
 
@@ -366,22 +366,22 @@ donde $\eta \sim 0.1$ es la eficiencia y $t_{Salpeter} \sim 4 \times 10^7$ años
 La información gravitatoria se propaga a $v = c$.
 
 **Ecuación de Movimiento con Retardo:**
-$$\frac{d^2\vec{r}}{dt^2} = -\nabla \Phi\left(\vec{r}, t - \frac{|\vec{r}|}{c}\right)$$
+$$\frac{d^2\vec{r}}{dt^2} = -\nabla \Phi\left$\vec{r}, t - \frac{|\vec{r}|}{c}\right$$$
 
 **Potencial Retardado:**
-$$\Phi(\vec{r}, t) = -G \int \frac{\rho(\vec{r}', t - |\vec{r} - \vec{r}'|/c)}{|\vec{r} - \vec{r}'|} d^3r'$$
+$$\Phi$\vec{r}, t$ = -G \int \frac{\rho$\vec{r}', t - |\vec{r} - \vec{r}'|/c$}{|\vec{r} - \vec{r}'|} d^3r'$$
 
 ### 9.2 Solución para Disco Galáctico
 
 **Aproximación Axialmente Simétrica:**
-Para una galaxia con densidad $\Sigma(R)$:
+Para una galaxia con densidad $\Sigma$R$$:
 
-$$\Phi(R, t) = -2\pi G \int_0^\infty \int_0^{2\pi} \frac{\Sigma(R') R' dR' d\phi}{\sqrt{R^2 + R'^2 - 2RR'\cos\phi + (c\Delta t)^2}}$$
+$$\Phi$R, t$ = -2\pi G \int_0^\infty \int_0^{2\pi} \frac{\Sigma$R'$ R' dR' d\phi}{\sqrt{R^2 + R'^2 - 2RR'\cos\phi + $c\Delta t$^2}}$$
 
 donde $\Delta t = \frac{\sqrt{R^2 + R'^2}}{c}$.
 
 **Velocidad Circular Efectiva:**
-$$v_c^2(R) = R \frac{\partial \Phi}{\partial R} \approx \frac{GM(<R)}{R} \left(1 + \alpha \frac{R}{R_0}\right)$$
+$$v_c^2$R$ = R \frac{\partial \Phi}{\partial R} \approx \frac{GM$<R$}{R} \left$1 + \alpha \frac{R}{R_0}\right$$$
 
 ## 10. Nucleosíntesis Cosmológica Revisada
 
@@ -415,9 +415,9 @@ donde:
 - $\ell_P = \sqrt{\frac{\hbar G}{c^3}} = 1.616 \times 10^{-35}$ m: longitud de Planck
 
 **Regímenes:**
-- $\epsilon \gg 1$: régimen continuo (macroscópico)
-- $\epsilon \sim 1$: régimen discreto (escala de Planck)
-- $\epsilon \ll 1$: régimen cuántico (sub-Planck)
+- $\epsilon \gg 1$: régimen continuo $macroscópico$
+- $\epsilon \sim 1$: régimen discreto $escala de Planck$
+- $\epsilon \ll 1$: régimen cuántico $sub-Planck$
 
 ## 12. Verificación Experimental Detallada
 
@@ -435,7 +435,7 @@ $$\langle r \rangle = \frac{3}{2} a_{\mu}$$
 con incertidumbre $\Delta r = \frac{\sqrt{3}}{2} a_{\mu}$
 
 **Diferencia Esperada:**
-$$\delta r \sim 10^{-14}  \text{m} \quad (\text{detectable con tecnología actual})$$
+$$\delta r \sim 10^{-14}  \text{m} \quad $\text{detectable con tecnología actual}$$$
 
 ## 13. Resumen de Predicciones Comprobables
 
@@ -446,7 +446,7 @@ $$\delta r \sim 10^{-14}  \text{m} \quad (\text{detectable con tecnología actua
 
 ### 13.2 Astrofísica
 1. **Relación $M_{SMBH}$-$Z$** en galaxias de alto redshift
-2. **Patrones de velocidad** $v(R) = v_0 + kR$ en todas las galaxias
+2. **Patrones de velocidad** $v$R$ = v_0 + kR$ en todas las galaxias
 3. **Oleadas de formación estelar** sincronizadas con actividad de AGN
 
 ### 13.3 Cosmología

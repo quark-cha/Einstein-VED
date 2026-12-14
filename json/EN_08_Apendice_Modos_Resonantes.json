@@ -1,0 +1,80 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Matter and Energy as Resonant Modes of Space-Time: A Topological Perspective",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "EN_08_Apendice_Modos_Resonantes.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "matter_and_energy_as_resonant_modes_of_space_time_a_topological_perspective",
+      "kind": "concept",
+      "name": "Matter and Energy as Resonant Modes of Space-Time: A Topological Perspective",
+      "description": "Matter and Energy as Resonant Modes of Space-Time: A Topological Perspective",
+      "deps": []
+    },
+    {
+      "id": "complementary_clarifications_to_the_einstein_ved_theory",
+      "kind": "concept",
+      "name": "Complementary clarifications to the Einstein-VED theory",
+      "description": "This document provides additional explanations and extensions to the original Einstein-VED theory, emphasizing geometric interpretations, proper time, and mass-related effects.  \nIt serves as a complement to the original work documented in Zenodo:  \n\n[The theory that will reconcile Quantum Mechanics with Einstein's Relativity (PDF in Spanish)](https://estradad.es/teorias/pdf/EN_Teoria_Einstein-VED.pdf)  \n\n- [Zenodo Record](https://zenodo.org/records/17203234)  \n- [ORCID](https://orcid.org/0000-0001-9942-1021)  \n- [License](https://estradad.es/licencia.php)\n- [Web](https://estradad.es)",
+      "deps": []
+    },
+    {
+      "id": "abstract",
+      "kind": "concept",
+      "name": "Abstract",
+      "description": "This document proposes a conceptual reinterpretation of particles and matter: massive particles are not fundamental objects independent of space-time, but rather *confined vibrational modes of space-time itself or of fundamental fields*. Mass manifests as the energy of these confined modes, while energy is interpreted as the capacity to unfold or excite additional modes. This approach naturally explains phenomena such as energy quantization, confinement, particle stability, and the resolution of the ultraviolet catastrophe without resorting to ad hoc postulates.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_particles_as_confined_vibrational_modes",
+      "kind": "concept",
+      "name": "1. Particles as confined vibrational modes",
+      "description": "Einstein's relativistic equivalence:\n$$\nE = m c^2\n$$\ncan be reinterpreted by considering that *a particle is a stationary mode of vibration of space-time* or of a fundamental field. The frequency of this mode $\\nu$ is related to its energy through Planck's relation:\n$$\nE = h \\nu\n$$\n\n- The mass of a particle is not an intrinsic attribute separate from geometry, but rather the *energetic manifestation of a locally confined vibration pattern*.  \n- Each type of particle corresponds to a *specific mode*, determined by the topology and geometry of space-time or the underlying field.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_confinement_and_stability_the_ultraviolet_catastrophe",
+      "kind": "concept",
+      "name": "2. Confinement and stability: the ultraviolet catastrophe",
+      "description": "The ultraviolet catastrophe arises in classical physics when considering a continuous spectrum of radiation modes. From the perspective of resonant modes:\n\n- Space-time acts as a *curved and compact resonator, with a topology that imposes **discrete modes and quantized energies**.  \n- Stationary modes *do not radiate energy freely*, eliminating the classical divergence at high frequencies.  \n- Energy quantization is not an arbitrary postulate, but *a natural consequence of the geometry and topology of space-time*.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_mass_and_energy_as_topological_duals",
+      "kind": "concept",
+      "name": "3. Mass and energy as topological duals",
+      "description": "A geometric interpretation is proposed:\n\n- *Matter: capacity to fold space-time or a field onto itself, generating a **stable stationary mode**.  \n- *Energy*: capacity to unfold or excite modes of space-time, allowing transitions between states.  \n\nThis relationship explains the *interchangeability between mass and energy* ($E = mc^2$) as a manifestation of the *global conservation of vibrational modes and topological energy*. The transfer from one mode to another necessarily requires an energy change:\n$$\n\\Delta E = E_{\\text{final mode}} - E_{\\text{initial mode}}\n$$\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_topological_implications",
+      "kind": "concept",
+      "name": "4. Topological implications",
+      "description": "From the perspective of field theory and differential topology:\n\n- Particles are *stable solutions of the wave equation on compact manifolds or fiber bundles over space-time*.  \n- The topological stability of each mode explains *why particles do not disappear spontaneously* and why some excitations (such as quarks within hadrons) remain confined.  \n- The energy of modes is determined by the *eigenvalues of the Laplacian on the confining geometry*, directly linking mass ↔ frequency ↔ geometry ↔ topology.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "5_unified_vision",
+      "kind": "concept",
+      "name": "5. Unified vision",
+      "description": "Under this framework:\n\n- There are no elementary particles in the classical sense; what we call particles are *vibrational niches of space-time*.  \n- Matter is not fundamentally distinct from space-time; *topology and vibration of space* generate the perception of mass, charge, and other properties.  \n- All interactions and emissions are interpreted as *mode changes, coupling between modes, or energy transfer* between topological niches.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "6_conclusion",
+      "kind": "concept",
+      "name": "6. Conclusion",
+      "description": "The argument presented proposes:\n\n1. *Particles = confined vibrational modes of space-time*.  \n2. *Mass = confinement energy*, measured in electronvolts.  \n3. *Energy = mode unfolding capacity*.  \n4. *Interactions and transitions* = mode changes, topological coupling, and energy transfer.  \n5. *Topology and geometry* determine the natural quantization of energy and particle stability, solving classical problems such as the ultraviolet catastrophe.  \n\nThis approach unifies *matter, energy, and space-time* within a coherent, rigorous conceptual framework compatible with field theory, relativity, and differential topology.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "conceptual_references",
+      "kind": "concept",
+      "name": "Conceptual references",
+      "description": "- Einstein, A. Relativity: The Special and General Theory  \n- Planck, M. Über das Gesetz der Energieverteilung im Normalspektrum  \n- Peskin, M., Schroeder, D. An Introduction to Quantum Field Theory  \n- Nakahara, M. Geometry, Topology and Physics  \n- Witten, E. Topological Quantum Field Theory",
+      "deps": []
+    }
+  ]
+}

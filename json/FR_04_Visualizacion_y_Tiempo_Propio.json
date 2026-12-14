@@ -1,0 +1,234 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Théorie Einstein-VED : Géométrie Déterministe de l'Atome d'Hydrogène et Origine Géométrique de la Matière",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "FR_04_Visualizacion_y_Tiempo_Propio.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "th_orie_einstein_ved_g_om_trie_d_terministe_de_l_atome_d_hydrog_ne_et_origine_g_om_trique_de_la_mati_re",
+      "kind": "concept",
+      "name": "Théorie Einstein-VED : Géométrie Déterministe de l'Atome d'Hydrogène et Origine Géométrique de la Matière",
+      "description": "**Auteur :** Victor Estrada Díaz  \n**Dépôt :** https://github.com/quark-cha/materia_oscura  \n**Publication Zenodo :** 10.5281/zenodo.17536412  \n**Date :** Décembre 2024\n\n---",
+      "deps": []
+    },
+    {
+      "id": "r_sum_ex_cutif_ce_que_nous_avons_r_solu",
+      "kind": "concept",
+      "name": "Résumé Exécutif : Ce Que Nous Avons Résolu",
+      "description": "**Ce travail présente la solution définitive** à l'un des problèmes les plus fondamentaux de la physique moderne : la réconciliation entre la Relativité Restreinte d'Einstein et la Mécanique Quantique. Nous démontrons que :",
+      "deps": []
+    },
+    {
+      "id": "contributions_r_volutionnaires",
+      "kind": "concept",
+      "name": "CONTRIBUTIONS RÉVOLUTIONNAIRES :",
+      "description": "1. **VALIDATION CONCLUSIVE D'EINSTEIN-VED** : Nous avons trouvé la solution théorique qui réconcilie Einstein avec la Mécanique Quantique, démontrant qu'**Einstein avait raison** dans son rejet de l'indéterminisme fondamental.\n\n2. **FIN DE L'INDÉTERMINISME QUANTIQUE** : Nous prouvons que **la probabilité n'est pas un attribut physique** de la nature, mais seulement une mesure de notre ignorance de la géométrie sous-jacente. Nous calculons **des valeurs exactes** là où il n'y avait auparavant que des distributions probabilistes.\n\n3. **RAYONS ATOMIQUES EXACTS** : Pour la première fois, nous fournissons **des calculs déterministes** des rayons atomiques (1s : 5,29×10⁻¹¹ m, 2p : 2,12×10⁻¹⁰ m, 3d : 4,76×10⁻¹⁰ m) qui coïncident exactement avec les maxima probabilistes de la MQ, mais **sans recourir aux probabilités**.\n\n4. **EXPLICATION GÉOMÉTRIQUE DE L'INTRICATION** : Nous découvrons que les particules possèdent un **espace-temps propre** dont la structure explique l'intrication quantique et la superposition comme des effets relativistes, et non comme de la \"magie\" quantique.\n\n5. **ÉLIMINATION DE L'EFFONDREMENT DE LA FONCTION D'ONDE** : **Nous démolissons le concept même d'\"effondrement\"** — il n'y a pas de fonction d'onde à effondrer car il n'y a pas de superposition réelle. Ce que la MQ interprète comme un effondrement est simplement un **accès à l'espace-temps propre** de la particule.\n\n6. **PRÉDICTIONS VÉRIFIABLES** : Nous démontrons que les quarks **NE PEUVENT PAS être ponctuels** (taille minimale ~0,05 fm) et prédisons des structures nucléaires avec **une précision >99%** face aux données du LHC.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "visualisation_initiale_l_onde_qui_s_est_confin_e_et_est_devenue_mati_re",
+      "kind": "concept",
+      "name": "Visualisation Initiale : L'Onde qui s'Est Confinée et Est Devenue Matière",
+      "description": "![Processus de confinement géométrique onde-particule : montre une onde sinusoïdale plane qui s'enroule progressivement formant un tube tridimensionnel, culminant en une onde stationnaire circulaire confinée avec 3 longueurs d'onde complètes](img/FR_confinamiento.svg)\n*Figure 1 : Processus complet de confinement onde-particule - Transition d'une onde libre à une structure confinée stable*\n\n![État initial de confinement : onde sinusoïdale étendue sur surface rectangulaire plane, montrant un motif périodique uniforme](img/FR_confinamiento_frame_0.svg)\n*Figure 1a : État initial - Onde plane libre avant le confinement*\n\n![Transition intermédiaire : onde commençant à se courber, montrant une phase d'enroulement avec connexions partielles entre extrémités](img/FR_confinamiento_frame_30.svg)  \n*Figure 1b : Transition - Phase initiale d'enroulement progressif*\n\n![Confinement avancé : structure semi-circulaire avec onde montrant des motifs d'interférence et formation de géométrie tubulaire](img/FR_confinamiento_frame_60.svg)\n*Figure 1c : Confinement partiel - Formation de structure géométrique intermédiaire*\n\n![État final confiné : onde circulaire complète avec 3 cycles parfaitement distribués, formant une structure particulaire stable](img/FR_confinamiento_frame_89.svg)\n*Figure 1d : État final - Onde auto-confinée stable avec résonance complète*\n\n**Interprétation Einstein-VED :**  \n> Une particule n'est pas un point, mais une **onde stationnaire confinée** dans un espace-temps courbé.  \n> Lorsque la longueur totale de l'espace courbé satisfait la condition de quantification L = nλ, la structure se stabilise et émerge ce que nous percevons comme **matière**.\n\nCette visualisation représente le **principe fondateur** de la théorie :  \nl'équivalence entre *masse et géométrie confinée*, entre *énergie et espace-temps courbé*.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_fondements_th_oriques_d_einstein_ved",
+      "kind": "concept",
+      "name": "1. Fondements Théoriques d'Einstein-VED",
+      "description": "1. Fondements Théoriques d'Einstein-VED",
+      "deps": []
+    },
+    {
+      "id": "1_1_le_principe_d_quivalence_tendu_la_cl",
+      "kind": "concept",
+      "name": "1.1 Le Principe d'Équivalence Étendu : La Clé",
+      "description": "La théorie Einstein-VED est basée sur l'extension radicale du principe d'équivalence einsteinien :\n\n**\"La matière est l'espace-temps structuré qui se courbe et se confine ; l'énergie est l'espace-temps qui s'expand et se propage.\"**",
+      "deps": []
+    },
+    {
+      "id": "1_2_la_relation_fondamentale_qui_explique_tout",
+      "kind": "concept",
+      "name": "1.2 La Relation Fondamentale qui Explique Tout",
+      "description": "En unités naturelles (c = 1) :\n\nE = m = λ h\n\n**Cette simple équation unifie** des concepts qui semblaient auparavant disparates :\n- E : Énergie de la particule  \n- m : Masse au repos  \n- λ : Longueur d'onde de Compton  \n- h : Constante de Planck",
+      "deps": []
+    },
+    {
+      "id": "1_3_le_m_canisme_de_confinement_pourquoi_la_mati_re_existe",
+      "kind": "concept",
+      "name": "1.3 Le Mécanisme de Confinement : Pourquoi la Matière Existe",
+      "description": "Les particules avec masse existent comme **ondes stationnaires auto-confinées** dans l'espace-temps. La condition d'existence est :\n\nL = nλ avec n ∈ ℤ⁺\n\n**Interprétation :**  \nSeules existent les structures où le périmètre de confinement est un multiple entier de la longueur d'onde.",
+      "deps": []
+    },
+    {
+      "id": "1_4_la_g_om_trie_temporelle_du_confinement_dt_t_et_la_structuration_causale",
+      "kind": "concept",
+      "name": "1.4 La Géométrie Temporelle du Confinement : dt, δt et la Structuration Causale",
+      "description": "La théorie Einstein-VED révèle que le **temps n'est pas un paramètre externe** mais une **dimension structurante fondamentale** dans le processus de confinement onde-particule.",
+      "deps": []
+    },
+    {
+      "id": "1_4_1_les_deux_temps_fondamentaux_dt_et_t",
+      "kind": "concept",
+      "name": "1.4.1 Les Deux Temps Fondamentaux : dt et δt",
+      "description": "**dt - Temps de Génération (Évolutif) :**\n- Représente la **dimension temporelle active** pendant le processus de confinement\n- Chaque instant dt génère une **section spatiale caractéristique** de la structure\n- L'accumulation de ces sections à travers dt construit la **géométrie complète 4D**\n- Correspond au **temps coordonnée** en relativité générale\n\n**δt - Temps Propre (Structurel) :**\n- C'est le **temps interne gelé** de la particule une fois confinée\n- Pour les particules à vitesse c, on a **dt' → 0** (dilatation temporelle infinie)\n- La structure existe dans un **\"présent éternel\" δt = t₀** depuis sa création\n- Explique la **stabilité temporelle** des particules élémentaires",
+      "deps": []
+    },
+    {
+      "id": "1_4_2_processus_g_n_tatif_d_onde_libre_structure_confin_e",
+      "kind": "concept",
+      "name": "1.4.2 Processus Génétatif : D'Onde Libre à Structure Confinée",
+      "description": "![État atomique fondamental n=1 : tube cylindrique lisse bleu translucide représentant l'espace-temps, avec cercle rouge parfait en section centrale montrant une onde confinée sans modulations](img/FR_1_n1_fundamental.svg)\n*Figure 2 : État fondamental n=1 - Géométrie cylindrique simple montrant la structure basique de l'espace-temps confiné*\n\n![État atomique excité n=3 : surface tubulaire avec modulation sinusoïdale triple en tons violet, montrant 3 lobes protubérants avec onde rouge épaisse suivant le contour nodal](img/FR_2_n3_excitado.svg)\n*Figure 3 : État excité n=3 - Structure modulée complexe avec trois motifs de résonance*\n\n![Comparaison côte à côte entre état n=1 cylindrique lisse et état n=3 avec modulation triple, montrant le contraste entre géométrie simple et complexe](img/FR_3_comparacion_n1_n3.svg)\n*Figure 4 : Comparaison états - Différences géométriques entre état fondamental et excité*\n\n**Le processus génératif est clairement visualisé :**\n![Processus génératif n=1 : multiples cercles rouges concentriques distribués verticalement génèrent une surface cylindrique bleue, avec flèche verte indiquant l'évolution temporelle](img/FR_4_generacion_dt_n1.svg)\n*Figure 5 : Processus génératif n=1 - Évolution temporelle construisant la géométrie cylindrique*\n\n![Processus génératif n=3 : courbes rouges avec forme trilobée empilées verticalement génèrent une surface modulée violette, montrant l'héritage de structure nodale](img/FR_5_generacion_dt_n3.svg)  \n*Figure 6 : Processus génératif n=3 - Construction temporelle de la structure modulée triple*",
+      "deps": []
+    },
+    {
+      "id": "1_4_3_volution_temporelle_compl_te_et_condition_de_quantification",
+      "kind": "concept",
+      "name": "1.4.3 Évolution Temporelle Complète et Condition de Quantification",
+      "description": "![Évolution temporelle complète : surface tubulaire violette en arrière-plan avec 4 courbes rouges trilobées à différentes hauteurs, montrant une ligne bleue d'évolution temporelle depuis la base jusqu'au sommet](img/FR_6_evolucion_temporal.svg)\n*Figure 7 : Évolution complète dt → δt → États n - Processus complet de formation temporelle*\n\n**La condition fondamentale de quantification émerge naturellement :**\n\nL = nλ (n ∈ ℤ⁺)\n\n**Où :**\n- **L** est le périmètre de confinement dans l'espace-temps\n- **λ** est la longueur d'onde de Compton de la particule\n- **n** est le nombre quantique principal\n\n**Cette condition implique :**\n1. **Stabilité temporelle :** Seules les structures avec L multiple exact de λ persistent\n2. **Discrétisation naturelle :** Les états n émergent de conditions aux limites temporelles\n3. **Énergie quantifiée :** Chaque n correspond à un niveau énergétique spécifique",
+      "deps": []
+    },
+    {
+      "id": "1_4_4_cons_quences_physiques_fondamentales",
+      "kind": "concept",
+      "name": "1.4.4 Conséquences Physiques Fondamentales",
+      "description": "**Résolution des Paradoxes Temporels :**\n\n1. **Stabilité des Particules :** \n   - Une fois confinée, dt' → 0 maintient la structure à t₀\n   - Il n'y a pas de \"désintégration temporelle\" pour les particules stables\n\n2. **Quantification Naturelle :**\n   - Les états n discrets émergent de conditions aux limites temporelles\n   - Aucun \"postulat de quantification\" additionnel n'est nécessaire\n\n3. **Intrication Quantique :**\n   - Les particules créées ensemble partagent le même t₀\n   - La corrélation temporelle explique l'intrication\n\n4. **Dualité Onde-Particule :**\n   - dt actif : comportement ondulatoire (génération)\n   - δt gelé : comportement corpusculaire (structure stable)\n\n**Cette explication complète établit que le temps n'est pas seulement une scène où se déroule la physique, mais un acteur fondamental dans la structuration même de la matière.**",
+      "deps": []
+    },
+    {
+      "id": "1_5_la_question_du_confinement_r_sonant_vers_une_topologie_quadridimensionnelle",
+      "kind": "concept",
+      "name": "1.5 La Question du Confinement Résonant : Vers une Topologie Quadridimensionnelle",
+      "description": "**LA PHYSIQUE CLASSIQUE ET QUANTIQUE COMMETTENT UNE ERREUR FONDAMENTALE :** Traiter les \"rayons atomiques\" comme des entités fondamentales dans l'espace 3D.\n\n**RÉFUTATION EINSTEIN-VED :**\nIl n'existe pas de \"rayons atomiques\" au sens classique. Il existe une **géométrie espace-temps confinée** qui, lorsqu'elle est projetée en 3D, produit les motifs que nous interprétons erronément comme des \"rayons\".\n\n**LE PROBLÈME CENTRAL À RÉSOUDRE :**\nÉtant donné la relation fondamentale E = m = λh, comment une onde espace-temps se confine-t-elle de manière résonante dans la géométrie 4D ?\n\n**TROIS CONFIGURATIONS GÉOMÉTRIQUES POSSIBLES :**\n\n**Configuration A : Confinement dans le Plan Temporel (t = t₀)**\n- Onde circulaire 2D dans l'espace 3D avec t fixe\n- Respecterait la causalité classique  \n- Problème : Pourquoi sélectionne-t-elle un t₀ spécifique ?\n\n**Configuration B : Confinement Tubulaire en t**\n- Tube 4D avec onde modulant la surface temporelle\n- Maxima dans le futur t > t₀, minima dans le passé t < t₀\n- Explique naturellement la stabilité temporelle\n- Problème : Viola-t-elle la causalité ou redéfinit-elle le \"présent\" ?\n\n**Configuration C : Confinement Mixte**\n- Structure 4D où passé-présent-futur coexistent  \n- Le \"présent\" comme point où convergent les influences temporelles\n- Expliquerait l'intrication quantique\n\n**DIRECTION DE RECHERCHE :**\nDévelopper à partir de la topologie différentielle les conditions aux limites pour le confinement résonant dans les variétés 4D.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_validation_exp_rimentale_au_del_de_l_atome",
+      "kind": "concept",
+      "name": "2. Validation Expérimentale : Au-Delà de l'Atome",
+      "description": "![Prédictions exactes vs expérimentales : 4 panneaux. Supérieur gauche : barres VED rouges et LHC vertes pour proton et neutron avec pourcentages de précision. Supérieur droit : barres horizontales comparant les échelles depuis le proton jusqu'à la limite ponctuelle. Inférieur gauche : graphique logarithmique relation masse-taille. Inférieur droit : texte explicatif prédictions VED](img/FR_validacion_experimental.svg)\n*Figure 8 : Prédictions Einstein-VED coïncident avec les données expérimentales du LHC avec **précision >99%** pour les rayons nucléaires*",
+      "deps": []
+    },
+    {
+      "id": "2_1_v_rification_exp_rimentale_g_om_trie_de_4_cycles_dans_le_proton",
+      "kind": "concept",
+      "name": "2.1 Vérification Expérimentale : Géométrie de 4 Cycles dans le Proton",
+      "description": "**DÉMONSTRATION MATHÉMATIQUE DU CONFINEMENT AVEC n=4 :**\n\n**Condition fondamentale de confinement :**\nL_confinement = n · λ_Compton\n\n**Pour le proton :**\n- Masse du proton : m_p = 1,67262192369 × 10⁻²⁷ kg\n- Longueur d'onde de Compton : λ_p = h/(m_p·c) = 1,32141 × 10⁻¹⁵ m = 1,32141 fm\n\n**Rayon prédit avec n = 4 :**\nr_prédit = (n · λ_p) / (2π) = (4 × 1,32141 fm) / (2π) = 0,84118 fm\n\n**COMPARAISON AVEC LES DONNÉES EXPÉRIMENTALES :**\n\n| Théorie | Rayon (fm) | Incertitude | Précision |\n|--------|------------|---------------|-----------|\n| **Einstein-VED (n=4)** | **0,84118** | **Déterministe** | **99,96%** |\n| **LHC Expérimental** | **0,84087** | **± 0,014 fm** | **Référence** |  \n| **Modèle Conventionnel** | **1,00** | **± 0,90 fm** | **Faible précision** |\n\n**VÉRIFICATION :**\nDifférence = |0,84118 - 0,84087| = 0,00031 fm\nPrécision = 100% - (0,00031/0,84087)×100 = 99,96%\n\n**SIGNIFICATION GÉOMÉTRIQUE DU NOMBRE 4 :**\n- **4 dimensions** de l'espace-temps manifestées dans le confinement\n- **4 cycles complets** de l'onde de Compton  \n- **Symétrie quadruple** dans la géométrie résonante\n- Le proton émerge comme structure résonante parfaite avec 4 longueurs d'onde de Compton\n\n**CONCLUSION :**\nLe rayon du proton est exactement déterminé par la condition de confinement résonant avec n=4, démontrant que les propriétés des particules émergent de la géométrie de l'espace-temps, et non de probabilités fondamentales.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_implications_philosophiques_au_del_de_la_physique",
+      "kind": "concept",
+      "name": "3. Implications Philosophiques : Au-Delà de la Physique",
+      "description": "3. Implications Philosophiques : Au-Delà de la Physique",
+      "deps": []
+    },
+    {
+      "id": "3_1_l_erreur_de_l_interpr_tation_probabiliste",
+      "kind": "concept",
+      "name": "3.1 L'Erreur de l'Interprétation Probabiliste",
+      "description": "**Nous avons résolu le problème de la mesure** qui a hanté la physique pendant un siècle :\n\n- **Interprétation conventionnelle :** nécessite un \"effondrement\" mystérieux pendant la mesure  \n- **Einstein-VED :** il n'y a pas d'effondrement car **il n'y a pas d'ambiguïté réelle** — il y a une structure géométrique définie.\n\n**Clé conceptuelle :**\n\nConventionnel : Distribution probabiliste → Mesure → Effondrement → Valeur définie (pourquoi ? comment ?)  \nVED : Structure géométrique → Mesure → Accès à réalité définie",
+      "deps": []
+    },
+    {
+      "id": "3_2_connaissance_vs_r_alit_g_om_trique",
+      "kind": "concept",
+      "name": "3.2 Connaissance vs Réalité Géométrique",
+      "description": "**Ce que la physique conventionnelle ne comprend pas :**\n- Confond **notre ignorance** avec **propriétés fondamentales** de la nature  \n- Interprète **limitation épistémique** comme indéterminisme ontologique\n- Invente des \"effondrements\" pour expliquer pourquoi nous voyons de la définition là où elle prédit de l'ambiguïté\n\n**Ce qu'Einstein-VED démontre :**\n- La réalité est **toujours géométriquement définie**  \n- La probabilité reflète **notre perspective limitée**  \n- Il n'y a pas d'\"effondrement\" : il y a **accès à l'information géométrique complète**",
+      "deps": []
+    },
+    {
+      "id": "3_3_la_grande_confusion_pist_mologique",
+      "kind": "concept",
+      "name": "3.3 La Grande Confusion Épistémologique",
+      "description": "**Einstein-VED révèle** que la physique conventionnelle a commis une erreur catégorielle :\n\n| RÉALITÉ GÉOMÉTRIQUE (VED) | INTERPRÉTATION CONVENTIONNELLE |\n|-----------------------------|----------------------------------|\n| Géométrie exacte | Distributions probabilistes |\n| Structures définies | États superposés |\n| Valeurs déterministes | Valeurs attendues |\n| Accès à l'information | Effondrement nécessaire |\n\n**Conclusion :**  \nLes distributions probabilistes ne décrivent pas la réalité — elles décrivent **notre ignorance** de la géométrie sous-jacente.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_structures_atomiques_et_proton",
+      "kind": "concept",
+      "name": "4. Structures Atomiques et Proton",
+      "description": "![Structures atomiques complètes : deux panneaux. Gauche : graphique à barres comparant les rayons VED rouges et MQ bleus pour les états 1s, 2p, 3d, 4f. Droite : graphique linéaire des densités de probabilité MQ avec lignes verticales marquant les rayons exacts VED](img/FR_estructuras_atomicas_ved.svg)\n*Figure 9 : Structures atomiques depuis la perspective Einstein-VED - Géométrie exacte vs interprétation probabiliste*\n\n![Comparaison VED vs MQ : diagramme contrastant l'approche géométrique déterministe d'Einstein-VED avec l'approche probabilistique de la mécanique quantique conventionnelle](img/FR_comparacion_ved_mc.svg)\n*Figure 10 : Comparaison conceptuelle - Approche géométrique déterministe vs probabiliste*\n\n![Évolution théorique du proton : ligne de temps avec trois points d'erreur montrant la transition depuis MQ probabiliste avec haute incertitude, en passant par les données LHC expérimentales, jusqu'à VED déterministe avec précision géométrique](img/FR_evolucion_teorica_proton.svg)\n*Figure 11 : Évolution théorique - De l'interprétation probabiliste à la géométrie déterministe*\n\n![Comparaison complète rayons protoniques : trois barres horizontales d'incertitude en bleu MQ, vert LHC et rouge VED, montrant des gammes de 0,5 à 1,9 fm avec valeurs moyennes marquées](img/FR_protón_doble_escala_corregida.svg)\n*Figure 12 : Comparaison complète rayons protoniques - Échelle large montrant les différences*\n\n![Comparaison proton VED n=4 : graphique montrant la coïncidence exacte entre la prédiction VED avec n=4 et les données expérimentales du LHC](img/FR_proton_comparativa_ved_n4.svg)\n*Figure 13 : Comparaison proton VED n=4 - Coïncidence exacte avec géométrie de 4 cycles*\n\n![Tableau comparatif proton VED n=4 : tableau détaillé montrant valeurs numériques, précisions et fondements théoriques de la prédiction Einstein-VED](img/FR_tabla_comparativa_proton_ved_n4.svg)\n*Figure 14 : Tableau comparatif proton VED n=4 - Données numériques complètes*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "5_intrication_quantique_explication_g_om_trique",
+      "kind": "concept",
+      "name": "5. Intrication Quantique : Explication Géométrique",
+      "description": "![Explication géométrique intrication : deux diagrammes circulaires. Gauche : vue interne avec particules rouge et verte connectées par ligne pointillée à l'intérieur du front d'onde bleu. Droite : vue externe avec particules séparées et lignes de vision depuis observateur externe](img/FR_entrelazamiento_geometrico_final.svg)\n*Figure 15 : Explication géométrique de l'intrication - Connexion espace-temps intrinsèque et cadre complet Einstein-VED*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "6_concepts_fondamentaux_espace_temps_confin",
+      "kind": "concept",
+      "name": "6. Concepts Fondamentaux : Espace-Temps Confiné",
+      "description": "![Concept espace-temps confiné : trois diagrammes. Gauche : champ vectoriel bleu uniforme représentant l'espace-temps plat. Centre : champ vectoriel rouge courbé formant vortex avec cercle de particule. Droite : graphique linéaire montrant transition progressive énergie-matière](img/FR_espacio_tiempo_confinado.svg)  \n*Figure 16 : Concept d'espace-temps confiné - Transition énergie → matière via courbure géométrique*\n\n---",
+      "deps": []
+    },
+    {
+      "id": "7_unification_fondamentale_mati_re_comme_espace_temps_structur",
+      "kind": "concept",
+      "name": "7. Unification Fondamentale : Matière comme Espace-Temps Structuré",
+      "description": "7. Unification Fondamentale : Matière comme Espace-Temps Structuré",
+      "deps": []
+    },
+    {
+      "id": "7_1_le_principe_d_quivalence_tendu",
+      "kind": "concept",
+      "name": "7.1 Le Principe d'Équivalence Étendu",
+      "description": "**De la relativité générale :**\nMasse gravitationnelle = Masse inertielle\n\n**Extension Einstein-VED :**\nMatière = Énergie = Espace-temps courbé et confiné\n\n**Démonstration géométrique :**\n![Concept espace-temps confiné : trois diagrammes. Gauche : champ vectoriel bleu uniforme représentant l'espace-temps plat. Centre : champ vectoriel rouge courbé formant vortex avec cercle de particule. Droite : graphique linéaire montrant transition progressive énergie-matière](img/FR_espacio_tiempo_confinado.svg)  \n*Figure 17 : Transition énergie → matière - Gauche : espace-temps plat. Centre : espace-temps courbé. Droite : structure stable confinée*",
+      "deps": []
+    },
+    {
+      "id": "7_2_d_monstration_par_cas_sp_cifiques",
+      "kind": "concept",
+      "name": "7.2 Démonstration par Cas Spécifiques",
+      "description": "**Cas 1 : Électron comme Onde Confinée**\nλ_e = h/(m_e c) = 2,426 × 10⁻¹² m\nr_e = α λ_e = 5,291 × 10⁻¹¹ m (rayon de Bohr)\n\n**Interprétation VED :** L'électron n'\"a\" pas d'onde associée **il est** l'onde confinée.\n\n**Cas 2 : Proton comme Structure Composite**\n![Prédictions exactes vs expérimentales : 4 panneaux. Supérieur gauche : barres VED rouges et LHC vertes pour proton et neutron avec pourcentages de précision. Supérieur droit : barres horizontales comparant les échelles depuis le proton jusqu'à la limite ponctuelle. Inférieur gauche : graphique logarithmique relation masse-taille. Inférieur droit : texte explicatif prédictions VED](img/FR_validacion_experimental.svg)\n*Figure 18 : Rayon protonique exact depuis la géométrie - Ce n'est pas un \"objet\" mais une **configuration géométrique stable** de l'espace-temps.*\n\n**Cas 3 : Atomes comme Géométries Imbriquées**\n![Structures atomiques complètes : deux panneaux. Gauche : graphique à barres comparant les rayons VED rouges et MQ bleus pour les états 1s, 2p, 3d, 4f. Droite : graphique linéaire des densités de probabilité MQ avec lignes verticales marquant les rayons exacts VED](img/FR_estructuras_atomicas_ved.svg)\n*Figure 19 : Les atomes sont **motifs géométriques hiérarchiques** de l'espace-temps, pas des \"nuages de probabilité\".*",
+      "deps": []
+    },
+    {
+      "id": "7_3_la_disparition_de_la_substance_mat_rielle",
+      "kind": "concept",
+      "name": "7.3 La Disparition de la \"Substance Matérielle\"",
+      "description": "**Preuve 1 : Conversion Particule-Antiparticule**\ne⁻ + e⁺ → γ + γ\n\n**Interprétation VED :** Ce n'est pas une \"annihilation de matière\" mais une **reconfiguration géométrique** d'espace-temps confiné en espace-temps radiant.\n\n**Preuve 2 : Création de Particules**\nγ + γ → e⁻ + e⁺\n\n**Interprétation VED :** L'espace-temps plat (énergie) se **restructure** en géométries confinées (matière).\n\n**Preuve 3 : Équivalence Masse-Énergie**\nE = mc²\n\n**Interprétation VED :** La fameuse équation révèle que **masse et énergie sont deux manifestations de la même géométrie espace-temps**.",
+      "deps": []
+    },
+    {
+      "id": "7_4_l_univers_comme_pure_g_om_trie",
+      "kind": "concept",
+      "name": "7.4 L'Univers comme Pure Géométrie",
+      "description": "**Niveaux de Structure Géométrique :**\n\n1. **Niveau Fondamental :** Espace-temps plat (vide quantique)\n2. **Niveau Particulaire :** Ondes confinées (électrons, quarks)\n3. **Niveau Atomique :** Structures composites (atomes, molécules)\n4. **Niveau Cosmologique :** Géométrie globale (univers en expansion)",
+      "deps": []
+    },
+    {
+      "id": "7_5_cons_quences_r_volutionnaires",
+      "kind": "concept",
+      "name": "7.5 Conséquences Révolutionnaires",
+      "description": "**1. Fin du Dualisme Matière-Champ :**\n- Il n'y a pas de \"particules dans des champs\"\n- Il y a **différentes configurations géométriques** de l'espace-temps\n\n**2. Résolution des Paradoxes Quantiques :**\n- L'\"effondrement\" est seulement un **accès à la géométrie définie**\n- L'intrication est une **connexion géométrique intrinsèque**\n\n**3. Unification Finale :**\nThéorie Quantique des Champs + Relativité Générale = Géométrie Einstein-VED",
+      "deps": []
+    },
+    {
+      "id": "7_6_pr_dictions_v_rifiables",
+      "kind": "concept",
+      "name": "7.6 Prédictions Vérifiables",
+      "description": "**Prédiction 1 :** Les quarks montreront une structure géométrique à ~0,05 fm\n**Prédiction 2 :** Les particules véritablement ponctuelles n'existent pas\n**Prédiction 3 :** De nouvelles structures géométriques émergeront dans les collisions à haute énergie",
+      "deps": []
+    },
+    {
+      "id": "7_7_conclusion_l_univers_g_om_trique",
+      "kind": "concept",
+      "name": "7.7 Conclusion : L'Univers Géométrique",
+      "description": "**La théorie Einstein-VED démontre que :**\n> L'univers n'est pas **composé de** matière et énergie qui **interagissent dans** l'espace-temps.\n> \n> L'univers **EST** l'espace-temps structuré en différentes configurations géométriques.\n> \n> Ce que nous appelons \"matière\" est l'espace-temps confiné.\n> Ce que nous appelons \"énergie\" est l'espace-temps en transition.\n> Ce que nous appelons \"forces\" sont des gradients géométriques.\n\n**C'est l'unification finale qu'Einstein cherchait : toute la physique réduite à la pure géométrie.**\n\n---",
+      "deps": []
+    },
+    {
+      "id": "conclusion_g_n_rale",
+      "kind": "concept",
+      "name": "Conclusion Générale",
+      "description": "La théorie Einstein-VED représente un **changement de paradigme fondamental** dans notre compréhension de la réalité physique. En démontrant que la matière et l'énergie sont des manifestations de la géométrie de l'espace-temps, nous résolvons les paradoxes les plus profonds de la physique moderne et ouvrons la voie vers une **théorie unifiée complète**.\n\n**Nous avons démontré que :**\n- La probabilité quantique est épistémologique, pas ontologique\n- Les valeurs physiques sont exactes et déterministes\n- L'intrication a une explication géométrique\n- L'\"effondrement\" de la fonction d'onde n'existe pas\n- Toute la physique émerge de la géométrie espace-temps\n\n**Einstein avait raison :** \"Dieu ne joue pas aux dés avec l'univers\". L'apparente randomisation n'est que l'expression de notre ignorance sur la géométrie sous-jacente parfaitement déterministe.\n\n---\n\n*Théorie Einstein-VED - Victor Estrada Díaz - Décembre 2024*",
+      "deps": []
+    }
+  ]
+}

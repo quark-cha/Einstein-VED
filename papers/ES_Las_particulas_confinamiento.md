@@ -15,7 +15,7 @@ Materia = Energía = Espacio-tiempo estructurado
 La probabilidad cuántica es epistemológica, no ontológica
 
 ### 3. Confinamiento por Ondas Estacionarias
-L = nλ (condición de cuantización geométrica)
+L = nλ $condición de cuantización geométrica$
 
 ---
 
@@ -30,8 +30,8 @@ L = nλ (condición de cuantización geométrica)
 | Fotón | No confinado | 0D | n = 0 |
 
 ### Ecuación Fundamental
-Radio_partícula = (n × λ) / (2π)  
-donde λ = h/(m·c)
+Radio_partícula = $n × λ$ / $2π$  
+donde λ = h/$m·c$
 
 ---
 
@@ -44,7 +44,7 @@ Experimental: 0.84087 ± 0.014 fm
 Precisión: 99.96%
 
 ### Electrón como Superficie 2D  
-n = 137 = α⁻¹ (constante estructura fina)  
+n = 137 = α⁻¹ $constante estructura fina$  
 NO es partícula puntual - ES superficie completa
 
 ### Quarks como Dipolos Geométricos
@@ -52,7 +52,7 @@ NO es partícula puntual - ES superficie completa
 No se pueden aislar → ruptura dipolar crea jets
 
 ### Neutrón como Sistema Compuesto
-Neutrón = Protón(n=4) + Electrón + Antineutrino  
+Neutrón = Protón$n=4$ + Electrón + Antineutrino  
 Radio predicho: 0.84367 fm vs Experimental: ≈ 0.842 fm
 
 ---
@@ -72,7 +72,7 @@ Desconocimiento de geometría específica
 Superficie completa interactúa con ambas rendijas
 
 ### Estadística Cuántica
-Bose-Einstein (3D) vs Fermi-Dirac (2D)
+Bose-Einstein $3D$ vs Fermi-Dirac $2D$
 
 ---
 

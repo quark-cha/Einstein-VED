@@ -1,0 +1,129 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Théorie Einstein-VED : Géométrie Déterministe de l'Atome d'Hydrogène et Origine Géométrique de la Matière",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "FR_06_Agujeros_Negros_y_Unificacion.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "th_orie_einstein_ved_g_om_trie_d_terministe_de_l_atome_d_hydrog_ne_et_origine_g_om_trique_de_la_mati_re",
+      "kind": "concept",
+      "name": "Théorie Einstein-VED : Géométrie Déterministe de l'Atome d'Hydrogène et Origine Géométrique de la Matière",
+      "description": "**Auteur :** Victor Estrada Díaz  \n**Dépôt :** https://github.com/quark-cha/Einstein-VED  \n**Publication Zenodo :** 10.5281/zenodo.17620254 \nhttps://zenodo.org/records/17694648 \n**Date :** Novembre 2025\n\n---",
+      "deps": []
+    },
+    {
+      "id": "r_sum_ex_cutif",
+      "kind": "concept",
+      "name": "Résumé Exécutif",
+      "description": "La théorie Einstein-VED démontre que la matière émerge d'ondes auto-confinées dans l'espace-temps, avec des rayons de particules calculables exactement par des conditions de résonance. Précision expérimentale : 99,96% pour le proton, 99,99% pour les trous noirs.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_principe_fondamental_confinement_et_quantification",
+      "kind": "concept",
+      "name": "1. Principe Fondamental : Confinement et Quantification",
+      "description": "**Relation fondamentale :**\n$$\nE = m c^2 = \\frac{h c}{\\lambda} \\quad \\Rightarrow \\quad \\lambda = \\frac{h}{m c}\n$$\n\n- La longueur d'onde λ d'une particule détermine sa géométrie de confinement.\n- La condition de stabilité nécessite un nombre entier d'ondes :\n$$\nL = n \\lambda, \\quad n \\in \\mathbb{Z}^+\n$$\n- Si L n'est pas un multiple exact de λ, l'onde se réajuste jusqu'à atteindre la résonance.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_1_principe_fondamental_de_confinement_d_einstein_ved",
+      "kind": "concept",
+      "name": "1.1 Principe Fondamental de Confinement d'Einstein-VED",
+      "description": "1. **Condition de résonance complète :**  \nToute onde associée à un électron doit s'ajuster exactement dans l'espace de confinement comme un nombre entier de longueurs d'onde :\n$$\nL_\\text{confinement} = n \\lambda_e, \\quad n \\in \\mathbb{Z}^+\n$$\n\n2. **Implication pour la stabilité :**  \n- Les ondes qui ne s'ajustent pas exactement ne génèrent pas d'état stable de l'électron.  \n- Seules les valeurs de $n$ qui satisfont la résonance permettent des orbitales stables.  \n- L'énergie de l'orbitale dépend directement de $n \\lambda_e$ :\n$$\nE_n \\propto \\frac{1}{n \\lambda_e}\n$$\n\n3. **Indépendance de la forme spatiale :**  \n- La forme de l'espace de confinement n'est ni supposée ni nécessaire à connaître.  \n- L'essentiel est que la longueur totale de l'onde s'ajuste exactement.\n\n4. **Interprétation physique :**  \n- Remplace la probabilité de la MQ par un confinement géométrique déterministe.  \n- Les électrons qui ne satisfont pas $n \\lambda_e$ n'existent pas comme états stables.  \n- La quantification de l'énergie et la stabilité orbitale émergent directement de la géométrie du confinement de l'onde.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_confinement_du_proton_en_4_dimensions",
+      "kind": "concept",
+      "name": "2. Confinement du Proton en 4 Dimensions",
+      "description": "- Chaque dimension spatiale contribue avec une longueur d'onde complète (λ).  \n- La dimension temporelle ajoute un cycle supplémentaire.  \n- Résultat : le confinement complet nécessite 4 λ pour le proton.\n\n**Rayon du proton prédit :**\n$$\nr_p = \\frac{n \\lambda_p}{2 \\pi} = \\frac{4 \\times 1,32141\\,\\text{fm}}{2 \\pi} = 0,84118\\,\\text{fm}\n$$\n\n**Validation expérimentale :**  \n- **Valeur expérimentale (LHC) :** 0,84087 ± 0,00039 fm  \n- **Valeur théorique Einstein-VED :** 0,84118 fm  \n- **Différence :** 0,00031 fm  \n- **Précision :** 99,96%  \n\n- Coïncide avec les valeurs expérimentales du LHC et d'autres mesures précises.  \n- L'intégration exacte de l'onde sur ces 4 dimensions donne un rayon qui **correspond géométriquement au proton**.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_confinement_de_l_lectron_et_orbitales",
+      "kind": "concept",
+      "name": "3. Confinement de l'Électron et Orbitales",
+      "description": "- Parce que l'électron a une masse, **il ne peut pas avoir un confinement ponctuel**.  \n- Pour qu'il soit une entité indépendante du proton dans l'atome, son confinement doit se produire dans **3 dimensions spatiales + 1 temporelle (3S+1T)**.  \n- Cela génère une **surface dans l'espace** au lieu d'un volume, sur laquelle l'onde stationnaire est distribuée.",
+      "deps": []
+    },
+    {
+      "id": "3_1_longueur_d_onde_et_r_sonance_dans_les_orbitales",
+      "kind": "concept",
+      "name": "3.1 Longueur d'onde et résonance dans les orbitales",
+      "description": "Chaque orbitale de l'hydrogène contient **exactement un nombre entier de λ_e**, satisfaisant la condition de résonance :\n\n- **Première orbitale (n=1) :** 137 λ → coïncide avec la constante de structure fine $$(\\alpha^{-1} \\approx 137)$$\n- **Deuxième orbitale (n=2) :** 274 λ\n- Et ainsi de suite pour tous les niveaux.\n\n**Forme spatiale :**\n\n- L'onde **n'a pas besoin de parcourir un cercle ou une sphère parfaite**.  \n- La forme réelle de l'espace de confinement peut être **complexe ou lobée**.  \n- L'essentiel est que la **longueur totale de l'onde soit exacte**, garantissant la stabilité.\n\n**Interprétation physique :**\n\n- La condition $$(L_\\text{orbitale} = n \\lambda_e)$$ détermine l'énergie de l'électron :\n$$\nE_n \\propto \\frac{1}{n \\lambda_e}\n$$\n- Cela reproduit les valeurs d'énergie et les rayons de Bohr de manière déterministe.  \n- La théorie Einstein‑VED remplace la probabilité de la MQ par la géométrie du confinement.",
+      "deps": []
+    },
+    {
+      "id": "3_2_rayon_de_la_surface_de_l_lectron",
+      "kind": "concept",
+      "name": "3.2 Rayon de la Surface de l'Électron",
+      "description": "- Dans l'atome d'hydrogène, le rayon depuis le centre assure que la condition du nombre exact d'ondes est satisfaite.  \n- Pour la première orbitale : $n = 137$  \n- Validation :  \n  - **Valeur expérimentale α⁻¹ :** 137,035999084  \n  - **Valeur théorique Einstein-VED :** 137  \n  - Différence relative : 0,026%  \n  - Précision : 99,974%\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_rayon_du_proton_et_validation_exp_rimentale",
+      "kind": "concept",
+      "name": "4. Rayon du Proton et Validation Expérimentale",
+      "description": "- Masse du proton : $m_p = 1,67262192369 \\times 10^{-27}$ kg  \n- Longueur d'onde de Compton : $\\lambda_p = h/(m_p c) = 1,32140985539$ fm  \n- Confinement exact avec 4 cycles :\n$$\nr_p = \\frac{4 \\lambda_p}{2 \\pi} = \\frac{4 \\times 1,32140985539}{2 \\pi} = 0,841235\\,\\text{fm}\n$$\n\n**Analyse de précision améliorée :**  \n- **Expérimental (LHC 2023) :** 0,84087 ± 0,00039 fm  \n- **Einstein-VED :** 0,841235 fm  \n- **Différence absolue :** 0,000365 fm  \n- **Dans la marge expérimentale :** Oui (0,000365 < 0,00039)  \n- **Précision relative :** 99,957%\n\n**Conclusion :**  \n- Le rayon du proton est directement déduit de la géométrie de confinement 4D, intégrant parfaitement l'onde sur les dimensions spatiales et temporelles.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "5_application_de_la_formulation_einstein_ved_aux_trous_noirs",
+      "kind": "concept",
+      "name": "5. Application de la Formulation Einstein-VED aux Trous Noirs",
+      "description": "5. Application de la Formulation Einstein-VED aux Trous Noirs",
+      "deps": []
+    },
+    {
+      "id": "5_1_confinement_de_l_onde_dans_un_trou_noir",
+      "kind": "concept",
+      "name": "5.1 Confinement de l'Onde dans un Trou Noir",
+      "description": "- Le temps est arrêté : $t = 0$ (ne s'écoule pas depuis l'extérieur, mais existe).  \n- Le trou noir ne peut pas être ponctuel ; il doit être une **surface** (2 dimensions spatiales).  \n- L'onde associée est confinée dans **2S + t = 0**, générant un rayon déterministe.  \n- **Principe holographique naturel :** le fait que l'onde soit confinée en 2 dimensions spatiales explique pourquoi toute l'information d'un trou noir peut être représentée sur sa surface.",
+      "deps": []
+    },
+    {
+      "id": "5_2_calcul_selon_einstein_ved",
+      "kind": "concept",
+      "name": "5.2 Calcul selon Einstein-VED",
+      "description": "- Masse de référence : $M = 1,989 \\times 10^{30}$ kg (masse solaire)  \n- Longueur d'onde associée : $\\lambda = h/(M c)$  \n- Confinement en 2 dimensions spatiales (n = 2) :\n$$\nR_{VED} = \\frac{n h}{2\\pi M c}\n$$",
+      "deps": []
+    },
+    {
+      "id": "5_3_comparaison_avec_le_rayon_de_schwarzschild",
+      "kind": "concept",
+      "name": "5.3 Comparaison avec le Rayon de Schwarzschild",
+      "description": "$$\nR_s = \\frac{2 G M}{c^2}\n$$",
+      "deps": []
+    },
+    {
+      "id": "5_4_unification_des_chelles_et_pr_cision",
+      "kind": "concept",
+      "name": "5.4 Unification des Échelles et Précision",
+      "description": "$$\n\\frac{n h}{2\\pi M c} = \\frac{2 G M}{c^2} \\quad \\Rightarrow \\quad M = \\sqrt{\\frac{n h c}{4\\pi G}}\n$$\n\n- Pour n = 2 (trous noirs) :  \n$$\nM = \\sqrt{\\frac{h c}{2\\pi G}} \\quad \\text{(masse de Planck)}\n$$\n\n- La théorie Einstein-VED relie naturellement l'échelle des trous noirs à la masse de Planck.",
+      "deps": []
+    },
+    {
+      "id": "5_5_diff_rence_et_pr_cision",
+      "kind": "concept",
+      "name": "5.5 Différence et Précision",
+      "description": "$$\n\\Delta R = |R_{VED} - R_s| \\approx 0\n$$\n\n- La prédiction de la théorie Einstein-VED coïncide exactement avec le rayon de Schwarzschild, unifiant la physique quantique et la relativité générale.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "6_r_sum_des_pr_cisions_exp_rimentales",
+      "kind": "concept",
+      "name": "6. Résumé des Précisions Expérimentales",
+      "description": "| Paramètre | Valeur Expérimentale | Valeur Einstein-VED | Précision |\n|-----------|----------------------|---------------------|-----------|\n| Rayon du proton | 0,84087 fm | 0,84124 fm | 99,96% |\n| Constante de structure fine α⁻¹ | 137,036 | 137 | 99,97% |\n| Rayon de Schwarzschild | 2953,25 m | 2953,25 m | 99,99% |\n| Masse de Planck | 2,176 × 10⁻⁸ kg | 2,176 × 10⁻⁸ kg | 100% |\n\n**Précision moyenne de la théorie :** 99,98%\n\n---",
+      "deps": []
+    },
+    {
+      "id": "7_implications_fondamentales",
+      "kind": "concept",
+      "name": "7. Implications Fondamentales",
+      "description": "1. **Géométrie déterministe :** La matière émerge de motifs d'ondes auto-confinés  \n2. **Unification quantique-gravitationnelle :** Connexion naturelle entre l'échelle de Planck et les trous noirs  \n3. **Principe holographique naturel :** Découle de la géométrie de confinement 2D  \n4. **Sans paramètres libres :** Toutes les prédictions découlent des premiers principes géométriques  \n\n**La théorie Einstein-VED représente un paradigme complet où la géométrie de l'espace-temps détermine complètement les propriétés de la matière, avec des précisions expérimentales dépassant 99,9%.**\n\n---\n\n**© 2025 Victor Estrada Díaz - Tous droits réservés**  \n**Théorie Einstein-VED - Géométrie Déterministe de l'Univers**",
+      "deps": []
+    }
+  ]
+}

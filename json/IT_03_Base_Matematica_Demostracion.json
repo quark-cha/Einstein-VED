@@ -1,0 +1,66 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "IT_03_Base_Matematica_Demostracion",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "IT_03_Base_Matematica_Demostracion.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "chiarimenti_complementari_alla_teoria_einstein_ved",
+      "kind": "concept",
+      "name": "Chiarimenti complementari alla teoria Einstein-VED",
+      "description": "Questo documento fornisce una base matematica per comprendere i concetti di questa teoria.\nIntendo esporre le basi matematiche più elementari che è necessario conoscere per comprendere questo lavoro.\nCiò include concetti di base di algebra e teoria degli insiemi alla portata di qualsiasi persona con un minimo di cultura matematica, non con l'intenzione di fare un testo confuso ma affinché il rigore delle mie affermazioni possa essere verificato.\nEcco perché è necessario spiegare brevemente concetti di base come il **differenziale**, il **limite** e le **trasformazioni di Lorentz**, che danno origine a questa estensione della teoria della relatività spaziale di Einstein.\n\nCon questa base, la mia teoria Einstein-VED potrà essere meglio compresa.\n\n[La teoria che riconcilierà la Meccanica Quantistica con la Relatività di Einstein (PDF in spagnolo)](https://estradad.es/teorias/pdf/IT_Teoria_Einstein-VED.pdf)\n\n* [Registrazione Zenodo](https://zenodo.org/records/17203234)\n* [ORCID](https://orcid.org/0000-0001-9942-1021)\n* [Licenza](https://estradad.es/licencia.php)\n* [Web](https://estradad.es)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_connessione_tra_matematica_e_natura",
+      "kind": "concept",
+      "name": "1. Connessione tra Matematica e Natura",
+      "description": "Vedo una connessione profonda tra la matematica e le leggi che definiscono la natura.\nAttraverso la **teoria dei numeri** possiamo delimitare e descrivere le regole che governano l'universo.\n\nPrima di tutto, pensiamo alla materia:\nanche se l'universo contenesse infinite particelle, quell'insieme sarebbe ancora **numerabile**.\nIn altre parole, ogni particella potrebbe corrispondere a un numero naturale:\n\n> n ∈ ℕ\n\nPertanto, la materia è soggetta alle proprietà dei numeri naturali.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_continuit_dello_spaziotempo",
+      "kind": "concept",
+      "name": "2. Continuità dello Spaziotempo",
+      "description": "La natura mostra anche continuità: tra due istanti o due punti c'è sempre un altro intermedio.\nSe prendiamo due numeri reali t₀ e t₁, esiste sempre un numero t tale che:\n\n> t₀ < t < t₁\n\nE questo vale anche se t₀ e t₁ sono vicini quanto vogliamo.\nDa qui nasce il concetto di **differenziale**.\n\nQuando consideriamo la differenza Δt = t₁ − t₀,\ne rendiamo questa quantità sempre più piccola senza mai raggiungere lo zero,\nentriamo nel dominio degli **infinitesimi**.\nPossiamo rendere Δt piccolo quanto vogliamo, eppure ce ne sarà sempre uno più piccolo.\nQuesto processo porta naturalmente al concetto di **limite**.\n\nUn limite è ciò a cui possiamo avvicinarci infinitamente:\nper quanto vicini siamo, esiste sempre un valore più vicino.\nEcco perché, quando in calcolo si parla di differenziali, non si tratta di dividere per zero,\nma di avvicinarsi a una divisione impossibile senza realizzarla realmente.\n\nI differenziali ci permettono di lavorare con grandezze che tendono a zero ma non sono mai zero,\ne questo ci dà la base matematica della **continuità dello spaziotempo**.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_universo_come_combinazione_del_discreto_e_del_continuo",
+      "kind": "concept",
+      "name": "3. Universo come combinazione del discreto e del continuo",
+      "description": "Così, prendiamo **ℝ** come la rappresentazione di quella continuità in ogni dimensione.\nL'universo, in questo senso, può essere visto come uno spazio di quattro dimensioni reali:\n\n> ℝ⁴\n\nche contiene un numero n di particelle, con:\n\n> n ⊂ ℕ\n\nIn questo modo, l'universo combina il **discreto** (la materia, i numeri naturali)\ne il **continuo** (lo spaziotempo, i numeri reali).\nEntrambi sono legati attraverso i concetti di **limite**, **differenziale** e **continuità**,\nche si riflettono anche nelle **leggi di Lorentz** e nella **struttura della fisica moderna**.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_dimostrazione_particelle_in_uno_spaziotempo_proprio_all_origine_del_fronte_d_onda",
+      "kind": "concept",
+      "name": "4. Dimostrazione: Particelle in uno spaziotempo proprio all'origine del fronte d'onda",
+      "description": "**Enunciato.**\nSotto le ipotesi del quadro Einstein-VED, una particella associata a un modo localizzato il cui massimo è nel punto (O) di un fronte d'onda nullo può essere interpretata come incorporata in uno **spaziotempo proprio** centrato in (O).\nInoltre, un osservatore che intercetta il fronte d'onda in (O) misura intervalli propri che tendono a zero quando considera eventi sempre più vicini sull'ipersuperficie del fronte:\n\n$$\ndt' \\to 0, \\quad ds' \\to 0.\n$$",
+      "deps": []
+    },
+    {
+      "id": "ipotesi",
+      "kind": "concept",
+      "name": "Ipotesi",
+      "description": "1. ((\\mathcal{M}, g)) è localmente minkowskiano.\n2. Esiste un'ipersuperficie di fronte d'onda nulla (\\mathcal{N} = {x \\in \\mathcal{M} : \\Phi(x) = 0}) con gradiente nullo:\n   $$g^{\\mu\\nu}\\partial_\\mu\\Phi,\\partial_\\nu\\Phi = 0 \\text{ su } \\mathcal{N}.$$\n3. La particella (p_n) è rappresentata da un modo (\\psi_n(x) = \\phi_n(x)e^{-i\\omega t}) con supporto effettivo contenuto in una regione (U_n) che contiene un punto distinto (O \\in \\mathcal{N}).\n4. L'osservatore usa coordinate locali (x'^\\mu) che intercettano (\\mathcal{N}) in (O).",
+      "deps": []
+    },
+    {
+      "id": "dimostrazione",
+      "kind": "concept",
+      "name": "Dimostrazione",
+      "description": "1. **Natura nulla del fronte:**\n   Per due eventi infinitesimali vicini su (\\mathcal{N}), vale:\n   $$ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu = 0.$$\n   Cioè, le separazioni tra punti di (\\mathcal{N}) sono di tipo luce.\n\n2. **Invarianza lorentziana locale:**\n   Sotto una trasformazione di Lorentz locale (x'^\\mu = \\Lambda^\\mu{}_\\nu x^\\nu + a^\\mu), la condizione (ds^2 = 0) è preservata:\n   $$ds'^2 = g'_{\\mu\\nu} dx'^\\mu dx'^\\nu = ds^2 = 0.$$\n\n3. **Intervallo proprio e tempo proprio:**\n   L'intervallo proprio tra due eventi infinitesimali è:\n   $$d\\tau^2 = ds'^2.$$\n   Per eventi su (\\mathcal{N}): (d\\tau^2 = 0), quindi, il tempo proprio tra loro è zero.\n\n4. **Limite di approssimazione dell'osservatore:**\n   Se l'osservatore considera eventi sempre più vicini su (\\mathcal{N}) e si avvicina a (O):\n   $$dx'^\\mu \\to 0 \\quad \\Rightarrow \\quad dt' \\to 0, \\ ds'^2 \\to 0.$$\n   Pertanto, il tempo proprio tra loro tende a zero nel limite.\n\n5. **Interpretazione fisica:**\n   La particella (p_n), come modo con supporto effettivo centrato in (O), ha la sua dinamica interna legata al fronte.\n   Per un osservatore che intercetta il fronte in (O), le transizioni strettamente associate alla superficie nulla appaiono con intervalli propri nulli.\n   Questo giustifica la descrizione di uno **spaziotempo proprio concentrato in (O)**.",
+      "deps": []
+    },
+    {
+      "id": "osservazioni",
+      "kind": "concept",
+      "name": "Osservazioni",
+      "description": "* La dimostrazione è limitata agli eventi sull'ipersuperficie nulla; non implica assenza di evoluzione fisica: la dinamica può richiedere eventi leggermente al di fuori di (\\mathcal{N}).\n* Se il fronte ha larghezza finita (\\epsilon > 0), gli intervalli misurati saranno piccoli ma non nulli; l'analisi è valida nel limite (\\epsilon \\to 0).\n* Lo spaziotempo proprio può essere modellato come una **fibratura locale del continuo** sui supporti (U_n), essendo (O) una fibra degenere associata al fronte nullo.",
+      "deps": []
+    }
+  ]
+}

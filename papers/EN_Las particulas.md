@@ -17,31 +17,31 @@
 
 2. **END OF QUANTUM INDETERMINISM**: We prove that **probability is not a physical attribute** of nature, but only a measure of our ignorance of the underlying geometry. We calculate **exact values** where previously there were only probability distributions.
 
-3. **EXACT ATOMIC RADII**: For the first time, we provide **deterministic calculations** of atomic radii (1s: 5.29×10⁻¹¹ m, 2p: 2.12×10⁻¹⁰ m, 3d: 4.76×10⁻¹⁰ m) that exactly match the probabilistic maxima of QM, but **without resorting to probabilities**.
+3. **EXACT ATOMIC RADII**: For the first time, we provide **deterministic calculations** of atomic radii $1s: 5.29×10⁻¹¹ m, 2p: 2.12×10⁻¹⁰ m, 3d: 4.76×10⁻¹⁰ m$ that exactly match the probabilistic maxima of QM, but **without resorting to probabilities**.
 
 4. **GEOMETRIC EXPLANATION OF ENTANGLEMENT**: We discover that particles possess a **proper space-time** whose structure explains quantum entanglement and superposition as relativistic effects, not as quantum "magic".
 
 5. **ELIMINATION OF WAVE FUNCTION COLLAPSE**: **We demolish the very concept of "collapse"** — there is no wave function to collapse because there is no real superposition. What QM interprets as collapse is simply **access to the proper space-time** of the particle.
 
-6. **VERIFIABLE PREDICTIONS**: We demonstrate that quarks **CANNOT be point-like** (minimum size ~0.05 fm) and predict nuclear structures with **precision >99%** against LHC data.
+6. **VERIFIABLE PREDICTIONS**: We demonstrate that quarks **CANNOT be point-like** $minimum size ~0.05 fm$ and predict nuclear structures with **precision >99%** against LHC data.
 
 ---
 
 ## Initial Visualization: The Wave that Confined and Became Matter
 
-![Geometric confinement process wave-particle: shows a planar sinusoidal wave that progressively coils forming a three-dimensional tube, culminating in a confined circular standing wave with 3 complete wavelengths](img/EN_confinamiento.svg)
+!$$Geometric confinement process wave-particle: shows a planar sinusoidal wave that progressively coils forming a three-dimensional tube, culminating in a confined circular standing wave with 3 complete wavelengths$$$img/EN_confinamiento.svg$
 *Figure 1: Complete wave-particle confinement process - Transition from free wave to stable confined structure*
 
-![Initial confinement state: sinusoidal wave extended over flat rectangular surface, showing uniform periodic pattern](img/EN_confinamiento_frame_0.svg)
+!$$Initial confinement state: sinusoidal wave extended over flat rectangular surface, showing uniform periodic pattern$$$img/EN_confinamiento_frame_0.svg$
 *Figure 1a: Initial state - Free planar wave before confinement*
 
-![Intermediate transition: wave beginning to curve, showing coiling phase with partial connections between ends](img/EN_confinamiento_frame_30.svg)  
+!$$Intermediate transition: wave beginning to curve, showing coiling phase with partial connections between ends$$$img/EN_confinamiento_frame_30.svg$  
 *Figure 1b: Transition - Initial phase of progressive coiling*
 
-![Advanced confinement: semicircular structure with wave showing interference patterns and tubular geometry formation](img/EN_confinamiento_frame_60.svg)
+!$$Advanced confinement: semicircular structure with wave showing interference patterns and tubular geometry formation$$$img/EN_confinamiento_frame_60.svg$
 *Figure 1c: Partial confinement - Formation of intermediate geometric structure*
 
-![Final confined state: complete circular wave with 3 perfectly distributed cycles, forming stable particle structure](img/EN_confinamiento_frame_89.svg)
+!$$Final confined state: complete circular wave with 3 perfectly distributed cycles, forming stable particle structure$$$img/EN_confinamiento_frame_89.svg$
 *Figure 1d: Final state - Self-confined stable wave with complete resonance*
 
 **Einstein-VED Interpretation:**  
@@ -63,7 +63,7 @@ The Einstein-VED theory is based on the radical extension of the Einsteinian equ
 
 ### 1.2 The Fundamental Relationship That Explains Everything
 
-In natural units (c = 1):
+In natural units $c = 1$:
 
 E = m = λ h
 
@@ -88,44 +88,44 @@ The Einstein-VED theory reveals that **time is not an external parameter** but a
 
 #### 1.4.1 The Two Fundamental Times: dt and δt
 
-**dt - Generation Time (Evolutionary):**
+**dt - Generation Time $Evolutionary$:**
 - Represents the **active temporal dimension** during the confinement process
 - Each instant dt generates a **characteristic spatial section** of the structure
 - The accumulation of these sections through dt builds the **complete 4D geometry**
 - Corresponds to **coordinate time** in general relativity
 
-**δt - Proper Time (Structural):**
+**δt - Proper Time $Structural$:**
 - It is the **frozen internal time** of the particle once confined
-- For particles at velocity c, **dt' → 0** is satisfied (infinite time dilation)
+- For particles at velocity c, **dt' → 0** is satisfied $infinite time dilation$
 - The structure exists in an **"eternal present" δt = t₀** from its creation
 - Explains the **temporal stability** of elementary particles
 
 #### 1.4.2 Generative Process: From Free Wave to Confined Structure
 
-![Fundamental atomic state n=1: smooth blue translucent cylindrical tube representing space-time, with perfect red circle in central section showing confined wave without modulations](img/EN_1_n1_fundamental.svg)
+!$$Fundamental atomic state n=1: smooth blue translucent cylindrical tube representing space-time, with perfect red circle in central section showing confined wave without modulations$$$img/EN_1_n1_fundamental.svg$
 *Figure 2: Fundamental state n=1 - Simple cylindrical geometry showing basic structure of confined space-time*
 
-![Excited atomic state n=3: tubular surface with triple sinusoidal modulation in violet tones, showing 3 protruding lobes with thick red wave following nodal contour](img/EN_2_n3_excitado.svg)
+!$$Excited atomic state n=3: tubular surface with triple sinusoidal modulation in violet tones, showing 3 protruding lobes with thick red wave following nodal contour$$$img/EN_2_n3_excitado.svg$
 *Figure 3: Excited state n=3 - Complex modulated structure with three resonance patterns*
 
-![Side-by-side comparison between smooth cylindrical n=1 state and triple modulated n=3 state, showing contrast between simple and complex geometry](img/EN_3_comparacion_n1_n3.svg)
+!$$Side-by-side comparison between smooth cylindrical n=1 state and triple modulated n=3 state, showing contrast between simple and complex geometry$$$img/EN_3_comparacion_n1_n3.svg$
 *Figure 4: State comparison - Geometric differences between fundamental and excited states*
 
 **The generative process is clearly visualized:**
-![Generative process n=1: multiple concentric red circles vertically distributed generate blue cylindrical surface, with green arrow indicating temporal evolution](img/EN_4_generacion_dt_n1.svg)
+!$$Generative process n=1: multiple concentric red circles vertically distributed generate blue cylindrical surface, with green arrow indicating temporal evolution$$$img/EN_4_generacion_dt_n1.svg$
 *Figure 5: Generative process n=1 - Temporal evolution building cylindrical geometry*
 
-![Generative process n=3: trilobed-shaped red curves vertically stacked generate modulated violet surface, showing inheritance of nodal structure](img/EN_5_generacion_dt_n3.svg)  
+!$$Generative process n=3: trilobed-shaped red curves vertically stacked generate modulated violet surface, showing inheritance of nodal structure$$$img/EN_5_generacion_dt_n3.svg$  
 *Figure 6: Generative process n=3 - Temporal construction of triple modulated structure*
 
 #### 1.4.3 Complete Temporal Evolution and Quantization Condition
 
-![Complete temporal evolution: violet tubular background surface with 4 trilobed red curves at different heights, showing blue evolution line from base to top](img/EN_6_evolucion_temporal.svg)
+!$$Complete temporal evolution: violet tubular background surface with 4 trilobed red curves at different heights, showing blue evolution line from base to top$$$img/EN_6_evolucion_temporal.svg$
 *Figure 7: Complete evolution dt → δt → States n - Complete temporal formation process*
 
 **The fundamental quantization condition arises naturally:**
 
-L = nλ (n ∈ ℤ⁺)
+L = nλ $n ∈ ℤ⁺$
 
 **Where:**
 - **L** is the confinement perimeter in space-time
@@ -154,8 +154,8 @@ L = nλ (n ∈ ℤ⁺)
    - Temporal correlation explains entanglement
 
 4. **Wave-Particle Duality:**
-   - Active dt: wave behavior (generation)
-   - Frozen δt: corpuscular behavior (stable structure)
+   - Active dt: wave behavior $generation$
+   - Frozen δt: corpuscular behavior $stable structure$
 
 **This complete explanation establishes that time is not just a stage where physics occurs, but a fundamental actor in the very structuring of matter.**
 
@@ -171,7 +171,7 @@ Given the fundamental relationship E = m = λh, how does a space-time wave reson
 
 **THREE POSSIBLE GEOMETRIC CONFIGURATIONS:**
 
-**Configuration A: Confinement in Temporal Plane (t = t₀)**
+**Configuration A: Confinement in Temporal Plane $t = t₀$**
 - 2D circular wave in 3D space with fixed t
 - Would respect classical causality  
 - Problem: Why does it select a specific t₀?
@@ -194,7 +194,7 @@ Develop from differential topology the boundary conditions for resonant confinem
 
 ## 2. Experimental Validation: Beyond the Atom
 
-![Exact vs experimental predictions: 4 panels. Top left: red VED bars and green LHC bars for proton and neutron with precision percentages. Top right: horizontal bars comparing scales from proton to point-like limit. Bottom left: logarithmic graph mass-size relationship. Bottom right: explanatory text VED predictions](img/EN_validacion_experimental.svg)
+!$$Exact vs experimental predictions: 4 panels. Top left: red VED bars and green LHC bars for proton and neutron with precision percentages. Top right: horizontal bars comparing scales from proton to point-like limit. Bottom left: logarithmic graph mass-size relationship. Bottom right: explanatory text VED predictions$$$img/EN_validacion_experimental.svg$
 *Figure 8: Einstein-VED predictions match LHC experimental data with **precision >99%** for nuclear radii*
 
 ### 2.1 Experimental Verification: Geometry of 4 Cycles in the Proton
@@ -206,22 +206,22 @@ L_confinement = n · λ_Compton
 
 **For the proton:**
 - Proton mass: m_p = 1.67262192369 × 10⁻²⁷ kg
-- Compton wavelength: λ_p = h/(m_p·c) = 1.32141 × 10⁻¹⁵ m = 1.32141 fm
+- Compton wavelength: λ_p = h/$m_p·c$ = 1.32141 × 10⁻¹⁵ m = 1.32141 fm
 
 **Predicted radius with n = 4:**
-r_predicted = (n · λ_p) / (2π) = (4 × 1.32141 fm) / (2π) = 0.84118 fm
+r_predicted = $n · λ_p$ / $2π$ = $4 × 1.32141 fm$ / $2π$ = 0.84118 fm
 
 **COMPARISON WITH EXPERIMENTAL DATA:**
 
-| Theory | Radius (fm) | Uncertainty | Precision |
+| Theory | Radius $fm$ | Uncertainty | Precision |
 |--------|------------|---------------|-----------|
-| **Einstein-VED (n=4)** | **0.84118** | **Deterministic** | **99.96%** |
+| **Einstein-VED $n=4$** | **0.84118** | **Deterministic** | **99.96%** |
 | **LHC Experimental** | **0.84087** | **± 0.014 fm** | **Reference** |  
 | **Conventional Model** | **1.00** | **± 0.90 fm** | **Low precision** |
 
 **VERIFICATION:**
 Difference = |0.84118 - 0.84087| = 0.00031 fm
-Precision = 100% - (0.00031/0.84087)×100 = 99.96%
+Precision = 100% - $0.00031/0.84087$×100 = 99.96%
 
 **GEOMETRIC MEANING OF THE NUMBER 4:**
 - **4 dimensions** of space-time manifested in confinement
@@ -245,7 +245,7 @@ The proton radius is exactly determined by the resonant confinement condition wi
 
 **Conceptual key:**
 
-Conventional: Probability distribution → Measurement → Collapse → Defined value (why? how?)  
+Conventional: Probability distribution → Measurement → Collapse → Defined value $why? how?$  
 VED: Geometric structure → Measurement → Access to defined reality
 
 ### 3.2 Knowledge vs Geometric Reality
@@ -264,7 +264,7 @@ VED: Geometric structure → Measurement → Access to defined reality
 
 **Einstein-VED reveals** that conventional physics made a categorical error:
 
-| GEOMETRIC REALITY (VED) | CONVENTIONAL INTERPRETATION |
+| GEOMETRIC REALITY $VED$ | CONVENTIONAL INTERPRETATION |
 |-----------------------------|----------------------------------|
 | Exact geometry | Probability distributions |
 | Defined structures | Superposed states |
@@ -278,36 +278,36 @@ Probability distributions do not describe reality — they describe **our ignora
 
 ## 4. Atomic Structures and Proton
 
-![Complete atomic structures: two panels. Left: bar graph comparing red VED radii and blue QM radii for states 1s, 2p, 3d, 4f. Right: linear graph of QM probability densities with vertical lines marking exact VED radii](img/EN_estructuras_atomicas_ved.svg)
+!$$Complete atomic structures: two panels. Left: bar graph comparing red VED radii and blue QM radii for states 1s, 2p, 3d, 4f. Right: linear graph of QM probability densities with vertical lines marking exact VED radii$$$img/EN_estructuras_atomicas_ved.svg$
 *Figure 9: Atomic structures from Einstein-VED perspective - Exact geometry vs probabilistic interpretation*
 
-![VED vs QM comparison: diagram contrasting the deterministic geometric approach of Einstein-VED with the probabilistic approach of conventional quantum mechanics](img/EN_comparacion_ved_mc.svg)
+!$$VED vs QM comparison: diagram contrasting the deterministic geometric approach of Einstein-VED with the probabilistic approach of conventional quantum mechanics$$$img/EN_comparacion_ved_mc.svg$
 *Figure 10: Conceptual comparison - Deterministic geometric approach vs probabilistic approach*
 
-![Proton theoretical evolution: timeline with three error points showing transition from probabilistic QM with high uncertainty, through experimental LHC data, to deterministic VED with geometric precision](img/EN_evolucion_teorica_proton.svg)
+!$$Proton theoretical evolution: timeline with three error points showing transition from probabilistic QM with high uncertainty, through experimental LHC data, to deterministic VED with geometric precision$$$img/EN_evolucion_teorica_proton.svg$
 *Figure 11: Theoretical evolution - From probabilistic interpretation to deterministic geometry*
 
-![Complete proton radii comparison: three horizontal uncertainty bars in blue QM, green LHC and red VED, showing ranges from 0.5 to 1.9 fm with marked mean values](img/EN_protón_doble_escala_corregida.svg)
+!$$Complete proton radii comparison: three horizontal uncertainty bars in blue QM, green LHC and red VED, showing ranges from 0.5 to 1.9 fm with marked mean values$$$img/EN_protón_doble_escala_corregida.svg$
 *Figure 12: Complete proton radii comparison - Wide scale showing differences*
 
-![Proton VED n=4 comparison: graph showing exact coincidence between VED prediction with n=4 and LHC experimental data](img/EN_proton_comparativa_ved_n4.svg)
+!$$Proton VED n=4 comparison: graph showing exact coincidence between VED prediction with n=4 and LHC experimental data$$$img/EN_proton_comparativa_ved_n4.svg$
 *Figure 13: Proton VED n=4 comparison - Exact coincidence with 4-cycle geometry*
 
-![Proton VED n=4 comparison table: detailed table showing numerical values, precisions and theoretical foundations of Einstein-VED prediction](img/EN_tabla_comparativa_proton_ved_n4.svg)
+!$$Proton VED n=4 comparison table: detailed table showing numerical values, precisions and theoretical foundations of Einstein-VED prediction$$$img/EN_tabla_comparativa_proton_ved_n4.svg$
 *Figure 14: Proton VED n=4 comparison table - Complete numerical data*
 
 ---
 
 ## 5. Quantum Entanglement: Geometric Explanation
 
-![Geometric entanglement explanation: two circular diagrams. Left: internal view with red and green particles connected by dotted line inside blue wave front. Right: external view with separated particles and lines of sight from external observer](img/EN_entrelazamiento_geometrico_final.svg)
+!$$Geometric entanglement explanation: two circular diagrams. Left: internal view with red and green particles connected by dotted line inside blue wave front. Right: external view with separated particles and lines of sight from external observer$$$img/EN_entrelazamiento_geometrico_final.svg$
 *Figure 15: Geometric explanation of entanglement - Intrinsic space-time connection and complete Einstein-VED framework*
 
 ---
 
 ## 6. Fundamental Concepts: Confined Space-Time
 
-![Confined space-time concept: three diagrams. Left: uniform blue vector field representing flat space-time. Center: curved red vector field forming vortex with particle circle. Right: linear graph showing progressive energy-matter transition](img/EN_espacio_tiempo_confinado.svg)  
+!$$Confined space-time concept: three diagrams. Left: uniform blue vector field representing flat space-time. Center: curved red vector field forming vortex with particle circle. Right: linear graph showing progressive energy-matter transition$$$img/EN_espacio_tiempo_confinado.svg$  
 *Figure 16: Confined space-time concept - Energy → matter transition through geometric curvature*
 
 ---
@@ -323,23 +323,23 @@ Gravitational mass = Inertial mass
 Matter = Energy = Curved and confined space-time
 
 **Geometric demonstration:**
-![Confined space-time concept: three diagrams. Left: uniform blue vector field representing flat space-time. Center: curved red vector field forming vortex with particle circle. Right: linear graph showing progressive energy-matter transition](img/EN_espacio_tiempo_confinado.svg)  
+!$$Confined space-time concept: three diagrams. Left: uniform blue vector field representing flat space-time. Center: curved red vector field forming vortex with particle circle. Right: linear graph showing progressive energy-matter transition$$$img/EN_espacio_tiempo_confinado.svg$  
 *Figure 17: Energy → matter transition - Left: flat space-time. Center: curved space-time. Right: stable confined structure*
 
 ### 7.2 Demonstration by Specific Cases
 
 **Case 1: Electron as Confined Wave**
-λ_e = h/(m_e c) = 2.426 × 10⁻¹² m
-r_e = α λ_e = 5.291 × 10⁻¹¹ m (Bohr radius)
+λ_e = h/$m_e c$ = 2.426 × 10⁻¹² m
+r_e = α λ_e = 5.291 × 10⁻¹¹ m $Bohr radius$
 
 **VED Interpretation:** The electron does not "have" an associated wave **it is** the confined wave.
 
 **Case 2: Proton as Composite Structure**
-![Exact vs experimental predictions: 4 panels. Top left: red VED bars and green LHC bars for proton and neutron with precision percentages. Top right: horizontal bars comparing scales from proton to point-like limit. Bottom left: logarithmic graph mass-size relationship. Bottom right: explanatory text VED predictions](img/EN_validacion_experimental.svg)
+!$$Exact vs experimental predictions: 4 panels. Top left: red VED bars and green LHC bars for proton and neutron with precision percentages. Top right: horizontal bars comparing scales from proton to point-like limit. Bottom left: logarithmic graph mass-size relationship. Bottom right: explanatory text VED predictions$$$img/EN_validacion_experimental.svg$
 *Figure 18: Exact proton radius from geometry - It is not an "object" but a **stable geometric configuration** of space-time.*
 
 **Case 3: Atoms as Nested Geometries**
-![Complete atomic structures: two panels. Left: bar graph comparing red VED radii and blue QM radii for states 1s, 2p, 3d, 4f. Right: linear graph of QM probability densities with vertical lines marking exact VED radii](img/EN_estructuras_atomicas_ved.svg)
+!$$Complete atomic structures: two panels. Left: bar graph comparing red VED radii and blue QM radii for states 1s, 2p, 3d, 4f. Right: linear graph of QM probability densities with vertical lines marking exact VED radii$$$img/EN_estructuras_atomicas_ved.svg$
 *Figure 19: Atoms are **hierarchical geometric patterns** of space-time, not "probability clouds".*
 
 ### 7.3 The Disappearance of "Material Substance"
@@ -352,7 +352,7 @@ e⁻ + e⁺ → γ + γ
 **Evidence 2: Particle Creation**
 γ + γ → e⁻ + e⁺
 
-**VED Interpretation:** Flat space-time (energy) **restructures** into confined geometries (matter).
+**VED Interpretation:** Flat space-time $energy$ **restructures** into confined geometries $matter$.
 
 **Evidence 3: Mass-Energy Equivalence**
 E = mc²
@@ -363,10 +363,10 @@ E = mc²
 
 **Levels of Geometric Structure:**
 
-1. **Fundamental Level:** Flat space-time (quantum vacuum)
-2. **Particle Level:** Confined waves (electrons, quarks)
-3. **Atomic Level:** Composite structures (atoms, molecules)
-4. **Cosmological Level:** Global geometry (expanding universe)
+1. **Fundamental Level:** Flat space-time $quantum vacuum$
+2. **Particle Level:** Confined waves $electrons, quarks$
+3. **Atomic Level:** Composite structures $atoms, molecules$
+4. **Cosmological Level:** Global geometry $expanding universe$
 
 ### 7.5 Revolutionary Consequences
 

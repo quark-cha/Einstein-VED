@@ -1,0 +1,164 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "RIGOROUS MATHEMATICAL PROOF for particles as space-time: EINSTEIN-VED THEORY",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "EN_10_Apendice_Prueba_Matematica.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "rigorous_mathematical_proof_for_particles_as_space_time_einstein_ved_theory",
+      "kind": "concept",
+      "name": "RIGOROUS MATHEMATICAL PROOF for particles as space-time: EINSTEIN-VED THEORY",
+      "description": "RIGOROUS MATHEMATICAL PROOF for particles as space-time: EINSTEIN-VED THEORY",
+      "deps": []
+    },
+    {
+      "id": "geometric_foundations_of_particles_as_self_confined_waves",
+      "kind": "concept",
+      "name": "Geometric Foundations of Particles as Self-Confined Waves",
+      "description": "[The theory that will reconcile Quantum Mechanics with Einstein's Relativity (PDF in Spanish)](https://estradad.es/teorias/pdf/EN_Teoria_Einstein-VED.pdf)  \n\n- [Zenodo Record](https://zenodo.org/records/17203234)  \n- [ORCID](https://orcid.org/0000-0001-9942-1021)  \n- [License](https://estradad.es/licencia.php)\n- [Web](https://estradad.es)",
+      "deps": []
+    },
+    {
+      "id": "1_fundamental_postulates",
+      "kind": "concept",
+      "name": "1. FUNDAMENTAL POSTULATES",
+      "description": "1. FUNDAMENTAL POSTULATES",
+      "deps": []
+    },
+    {
+      "id": "1_1_space_time_geometry",
+      "kind": "concept",
+      "name": "1.1. Space-Time Geometry",
+      "description": "The universe is a differentiable manifold $\\mathcal{M} = \\mathbb{R}^4$ with metric:\n$$ds^2 = dt^2 - dx^2 - dy^2 - dz^2$$\nNatural units: $c = \\hbar = 1$.",
+      "deps": []
+    },
+    {
+      "id": "1_2_nature_of_particles",
+      "kind": "concept",
+      "name": "1.2. Nature of Particles",
+      "description": "Every massive particle is a **complex scalar field** $\\psi: \\mathcal{M} \\to \\mathbb{C}$ that satisfies:\n$$\\Box \\psi + \\lambda |\\psi|^2 \\psi = 0$$\nwith **self-confinement** conditions.",
+      "deps": []
+    },
+    {
+      "id": "2_deduction_of_self_confinement",
+      "kind": "concept",
+      "name": "2. DEDUCTION OF SELF-CONFINEMENT",
+      "description": "2. DEDUCTION OF SELF-CONFINEMENT",
+      "deps": []
+    },
+    {
+      "id": "2_1_field_energy",
+      "kind": "concept",
+      "name": "2.1. Field Energy",
+      "description": "For $\\psi(\\vec{r}, t) = \\phi(\\vec{r}) e^{-i\\omega t}$:\n$$E[\\phi] = \\int_{\\mathbb{R}^3} \\left[ |\\nabla \\phi|^2 + \\frac{\\lambda}{2} |\\phi|^4 \\right] d^3x$$\nsubject to:\n$$\\int_{\\mathbb{R}^3} |\\phi|^2 d^3x = 1$$",
+      "deps": []
+    },
+    {
+      "id": "2_2_variational_principle",
+      "kind": "concept",
+      "name": "2.2. Variational Principle",
+      "description": "$$\\mathcal{L}[\\phi] = E[\\phi] - \\mu \\left( \\int |\\phi|^2 d^3x - 1 \\right)$$\n$$\\delta \\mathcal{L} = 0 \\Rightarrow -\\nabla^2 \\phi + \\lambda |\\phi|^2 \\phi = \\mu \\phi$$",
+      "deps": []
+    },
+    {
+      "id": "3_solution_for_free_particle",
+      "kind": "concept",
+      "name": "3. SOLUTION FOR FREE PARTICLE",
+      "description": "3. SOLUTION FOR FREE PARTICLE",
+      "deps": []
+    },
+    {
+      "id": "3_1_spherical_ansatz",
+      "kind": "concept",
+      "name": "3.1. Spherical Ansatz",
+      "description": "$$\\phi(r) = A \\cdot \\text{sech}\\left( \\frac{r}{R} \\right)$$",
+      "deps": []
+    },
+    {
+      "id": "3_2_quantization_condition",
+      "kind": "concept",
+      "name": "3.2. Quantization Condition",
+      "description": "$$E = \\mu = m c^2$$\nAs $r \\to \\infty$:\n$$-\\nabla^2 \\phi \\approx m^2 \\phi \\Rightarrow \\phi \\sim \\frac{e^{-mr}}{r}$$\n$$R_C = \\frac{1}{m} = \\frac{\\hbar}{mc}$$",
+      "deps": []
+    },
+    {
+      "id": "4_experimental_verification",
+      "kind": "concept",
+      "name": "4. EXPERIMENTAL VERIFICATION",
+      "description": "| Particle | Mass (MeV) | $R_C$ Theoretical (m) | $R$ Experimental (m) |\n|-----------|-------------|-------------------|------------------------|\n| Electron  | 0.511       | $3.86 \\times 10^{-13}$ | $< 10^{-18}$ |\n| Proton    | 938.3       | $2.10 \\times 10^{-16}$ | $8.4 \\times 10^{-16}$ |",
+      "deps": []
+    },
+    {
+      "id": "5_extension_to_bound_systems",
+      "kind": "concept",
+      "name": "5. EXTENSION TO BOUND SYSTEMS",
+      "description": "5. EXTENSION TO BOUND SYSTEMS",
+      "deps": []
+    },
+    {
+      "id": "5_1_hydrogen_atom",
+      "kind": "concept",
+      "name": "5.1. Hydrogen Atom",
+      "description": "$$-\\nabla^2 \\phi - \\frac{\\alpha}{r} \\phi + \\lambda |\\phi|^2 \\phi = E \\phi$$",
+      "deps": []
+    },
+    {
+      "id": "5_2_resonance_condition",
+      "kind": "concept",
+      "name": "5.2. Resonance Condition",
+      "description": "$$\\oint \\vec{p} \\cdot d\\vec{r} = 2\\pi n \\hbar$$\n$$E_n = -\\frac{\\alpha^2 m}{2n^2}$$",
+      "deps": []
+    },
+    {
+      "id": "6_theoretical_implications",
+      "kind": "concept",
+      "name": "6. THEORETICAL IMPLICATIONS",
+      "description": "6. THEORETICAL IMPLICATIONS",
+      "deps": []
+    },
+    {
+      "id": "6_1_resolution_of_paradoxes",
+      "kind": "concept",
+      "name": "6.1. Resolution of Paradoxes",
+      "description": "- **Entanglement**: Particles sharing resonant mode\n- **Superposition**: Overlap of wave patterns  \n- **Collapse**: Transition between resonant modes",
+      "deps": []
+    },
+    {
+      "id": "6_2_unification_with_relativity",
+      "kind": "concept",
+      "name": "6.2. Unification with Relativity",
+      "description": "$$(i\\gamma^\\mu \\partial_\\mu - m)\\psi = 0$$",
+      "deps": []
+    },
+    {
+      "id": "7_testable_predictions",
+      "kind": "concept",
+      "name": "7. TESTABLE PREDICTIONS",
+      "description": "7. TESTABLE PREDICTIONS",
+      "deps": []
+    },
+    {
+      "id": "7_1_low_energy_modifications",
+      "kind": "concept",
+      "name": "7.1. Low Energy Modifications",
+      "description": "$$V(r) = -\\frac{\\alpha}{r} \\left( 1 + e^{-r/R_C} \\right)$$",
+      "deps": []
+    },
+    {
+      "id": "7_2_new_resonant_states",
+      "kind": "concept",
+      "name": "7.2. New Resonant States",
+      "description": "$$m_n = n \\cdot m_1, \\quad n \\in \\mathbb{N}$$",
+      "deps": []
+    },
+    {
+      "id": "8_conclusion",
+      "kind": "concept",
+      "name": "8. CONCLUSION",
+      "description": "1. ✅ Field equations + self-confinement reproduce **masses and sizes**\n2. ✅ **Compton radius** emerges as natural scale\n3. ✅ **Quantization** arises from resonance conditions  \n4. ✅ Consistent with experimental data\n\n**The Einstein-VED theory provides a unified geometric description resolving quantum paradoxes.**",
+      "deps": []
+    }
+  ]
+}

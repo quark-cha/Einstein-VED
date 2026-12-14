@@ -1,0 +1,27 @@
+GESTIÓN GIT LOCAL — VÍCTOR ESTRADA DÍAZ
+Obra: https://estradad.es/ — Licencia y condiciones: https://estradad.es/licencia.php
+
+Abre git.bat desde esta carpeta. Siempre selecciona la raíz de este proyecto.
+1 muestra el estado. 2 crea Git local si falta. 3 revisa y guarda cambios locales.
+4 configura una conexión de GitHub, pero no crea el repositorio en GitHub.
+5 consulta GitHub. 6 requiere revisión y autorización expresa para enviar.
+No se ejecutan reset --hard, limpieza de archivos, pull automático ni force push.
+El gestor detiene las operaciones si detecta un Git superior, otro destino o
+material privado en los cambios o el historial pendiente. No es un detector
+completo de secretos: revisa siempre los archivos y su contenido antes de enviar.
+No se borra una selección previa ni se sustituyen archivos desde GitHub.
+Las imágenes de img se conservan; los privados, correos, credenciales, entornos,
+comprimidos y respaldos se excluyen de la selección automática.
+
+La reparación local no publica nada. UNIHOLOG y V-COMPUTACION empiezan con
+repositorios locales separados y sin conexión remota. Su historial anterior
+permanece archivado, sin mezclarse con los nuevos repositorios.
+VH se gestiona por separado: GitHub contiene únicamente la entrega autorizada,
+no la carpeta VH completa. No se conectó esa carpeta durante esta reparación.
+
+Revisión de credenciales: seguridad_git.py examina los cambios preparados
+antes de commit y los cambios históricos pendientes antes de push.
+No muestra valores de claves. Si detecta posibles secretos o rutas privadas,
+se detiene. .gitignore excluye configuración, entornos, respaldos y salidas.
+No elimina archivos ni retira automáticamente archivos ya registrados en Git.
+La revisión de patrones no sustituye la revisión humana del contenido.

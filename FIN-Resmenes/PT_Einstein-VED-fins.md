@@ -10,7 +10,7 @@
 
 ---
 
-## 2. Número de ondas de confinamento \(n\)
+## 2. Número de ondas de confinamento \$n\$
 - A estabilidade de uma onda exige **fecho de fase completo**:
 $$L = n \lambda, \quad n \in \mathbb{Z}^+$$
 - **n é exato, não arbitrário**: corresponde ao número de ondas completas no confinamento.
@@ -21,16 +21,16 @@ $$L = n \lambda, \quad n \in \mathbb{Z}^+$$
 
 ## 3. Partículas elementares
 
-**Próton (3D volumétrico)**
+**Próton $3D volumétrico$**
 $$R_p = \frac{n\hbar}{m_p c}, \quad n = 4$$
 - Raio exato dentro dos limites experimentais.
 - n = 4 surge da geometria mínima de fechamento em 4D.
 
-**Elétron (2D superficial)**
+**Elétron $2D superficial$**
 $$R_e = \frac{n\hbar}{m_e c}, \quad n_\text{mín} = 137$$
 - n = 137 é **o mínimo compatível com confinamento fora do núcleo**.
 - Orbitais superiores: n > 137 → estados consecutivos.
-- A "constante de estrutura fina" \(\alpha^{-1} \approx 137\) **surge da geometria**, não é fundamental.
+- A "constante de estrutura fina" \$\alpha^{-1} \approx 137\$ **surge da geometria**, não é fundamental.
 
 ---
 
@@ -46,8 +46,8 @@ $$R = \frac{n \hbar}{m c} \quad \Rightarrow \quad m = \frac{n \hbar}{R c}$$
 $$\frac{n \hbar}{R_\text{VED} c} = \frac{R_s c^2}{2G} \quad \Rightarrow \quad G = \frac{R_\text{VED} R_s c^3}{2 n \hbar}$$
 
 ### 5.1 Distinção de raios
-- **Raio VED \(R_\text{VED}\)**: contém n, determina a massa a partir do confinamento interno da partícula.
-- **Raio de Schwarzschild \(R_s\)**: contém G, representa a geometria gravitacional externa.
+- **Raio VED \$R_\text{VED}\$**: contém n, determina a massa a partir do confinamento interno da partícula.
+- **Raio de Schwarzschild \$R_s\$**: contém G, representa a geometria gravitacional externa.
 - **Não são iguais**, cada um reflete um aspeto físico diferente.
 
 ### 5.2 Produto constante
@@ -61,7 +61,7 @@ $$R_\text{VED} \cdot R_s = \frac{2 n \hbar G}{c^3} = \text{constante}$$
 ## 6. Interpretação holográfica
 - O universo pode ser considerado **uma projeção 2D**.
 - A gravidade **emerge da geometria da superfície** e do número de ondas de partículas confinadas.
-- Ondas livres não confinadas (energia) → n → ∞ → não produzem gravidade.
+- Ondas livres não confinadas $energia$ → n → ∞ → não produzem gravidade.
 
 ---
 
@@ -69,8 +69,8 @@ $$R_\text{VED} \cdot R_s = \frac{2 n \hbar G}{c^3} = \text{constante}$$
 1. Próton: n = 4 → raio exato.
 2. Elétron: n = 137 → primeiro orbital; n > 137 → orbitais sucessivos.
 3. G = G_obs emerge para n = 2.
-4. Energia livre (n → ∞) → sem gravidade.
-5. \(\alpha^{-1} = 137\) → consequência geométrica, não fundamental.
+4. Energia livre $n → ∞$ → sem gravidade.
+5. \$\alpha^{-1} = 137\$ → consequência geométrica, não fundamental.
 6. Tudo derivado de **geometria e ondas determinísticas**, sem mecânica quântica probabilística.
 
 ---
@@ -81,7 +81,7 @@ $$R_\text{VED} \cdot R_s = \frac{2 n \hbar G}{c^3} = \text{constante}$$
 - **n = número inteiro de ondas de confinamento**
 - **Massa e gravidade = propriedades emergentes de n e raios**
 - **Raios VED e Schwarzschild = funções distintas, seu produto constante define G**
-- **Constantes físicas (α, G) = consequência de geometria e holografia**, não parâmetros fundamentais.
+- **Constantes físicas $α, G$ = consequência de geometria e holografia**, não parâmetros fundamentais.
 
 ---
 
@@ -92,26 +92,26 @@ $$R_\text{VED} \cdot R_s = \frac{2 n \hbar G}{c^3} = \text{constante}$$
 # TEORIA EINSTEIN-VED: DESENVOLVIMENTO COMPLETO E RIGOROSO
 
 ## ÍNDICE
-1. [PRINCÍPIOS FUNDAMENTAIS](#1-princípios-fundamentais)
-2. [DESENVOLVIMENTO MATEMÁTICO](#2-desenvolvimento-matemático)
-3. [RAIO VED E MASSA](#3-raio-ved-e-massa)
-4. [RELAÇÃO COM GRAVIDADE](#4-relação-com-gravidade)
-5. [PROVA EMPÍRICA: A QUANTIZAÇÃO DE G](#5-prova-empírica-a-quantização-de-g)
-6. [ESPECTRO DE n E PARTÍCULAS](#6-espectro-de-n-e-partículas)
-7. [CONFINAMENTO VS ENERGIA LIVRE](#7-confinamento-vs-energia-livre)
-8. [CONTENEDOR E CONTEÚDO](#8-contenedor-e-conteúdo)
-9. [DETERMINISMO E REALISMO](#9-determinismo-e-realismo)
-10. [CONCLUSÕES E PREVISÕES](#10-conclusões-e-previsões)
+1. $$PRINCÍPIOS FUNDAMENTAIS$$$#1-princípios-fundamentais$
+2. $$DESENVOLVIMENTO MATEMÁTICO$$$#2-desenvolvimento-matemático$
+3. $$RAIO VED E MASSA$$$#3-raio-ved-e-massa$
+4. $$RELAÇÃO COM GRAVIDADE$$$#4-relação-com-gravidade$
+5. $$PROVA EMPÍRICA: A QUANTIZAÇÃO DE G$$$#5-prova-empírica-a-quantização-de-g$
+6. $$ESPECTRO DE n E PARTÍCULAS$$$#6-espectro-de-n-e-partículas$
+7. $$CONFINAMENTO VS ENERGIA LIVRE$$$#7-confinamento-vs-energia-livre$
+8. $$CONTENEDOR E CONTEÚDO$$$#8-contenedor-e-conteúdo$
+9. $$DETERMINISMO E REALISMO$$$#9-determinismo-e-realismo$
+10. $$CONCLUSÕES E PREVISÕES$$$#10-conclusões-e-previsões$
 
 ---
 
 ## 1. PRINCÍPIOS FUNDAMENTAIS
 
 ### 1.1 Ontologia do espaço-tempo
-O espaço-tempo é a única realidade física existente. Coordenadas: $(T, X, Y, Z)$ ou $3S + T$. É contínuo: $\mathbb{R}^4$.
+O espaço-tempo é a única realidade física existente. Coordenadas: $$T, X, Y, Z$$ ou $3S + T$. É contínuo: $\mathbb{R}^4$.
 
 ### 1.2 Matéria e energia como modos do espaço-tempo
-Não existe separação entre "contenedor" (espaço-tempo) e "conteúdo" (matéria). A **matéria** é uma onda do espaço-tempo confinada, enquanto a **energia** é uma onda não confinada.
+Não existe separação entre "contenedor" $espaço-tempo$ e "conteúdo" $matéria$. A **matéria** é uma onda do espaço-tempo confinada, enquanto a **energia** é uma onda não confinada.
 
 ### 1.3 Princípio de confinamento geométrico
 Uma onda só pode ser estável se satisfizer a condição de ressonância:
@@ -128,22 +128,22 @@ A realidade é 100% determinística. A probabilidade quântica é ignorância ep
 
 ## 2. DESENVOLVIMENTO MATEMÁTICO
 
-### 2.1 Base relativística (unidades naturais $c=1$)
+### 2.1 Base relativística $unidades naturais $c=1$$
 Transformações de Lorentz:
-$$t' = \gamma(t - vS), \quad S' = \gamma(S - vt), \quad \gamma = \frac{1}{\sqrt{1-v^2}}$$
+$$t' = \gamma$t - vS$, \quad S' = \gamma$S - vt$, \quad \gamma = \frac{1}{\sqrt{1-v^2}}$$
 
 Forma diferencial:
-$$dt' = \gamma(dt - v\,dS), \quad dS' = \gamma(dS - v\,dt)$$
+$$dt' = \gamma$dt - v\,dS$, \quad dS' = \gamma$dS - v\,dt$$$
 
-Relação pitagórica diferencial (fundamental) que se deduz diretamente:
+Relação pitagórica diferencial $fundamental$ que se deduz diretamente:
 $$dt^2 = dS^2 + d\tau^2$$
 onde $d\tau$ é o tempo próprio do observado e $dt$ é o tempo do observador.
 
-### 2.2 Contenedor (3S + T)
+### 2.2 Contenedor $3S + T$
 - Variedade diferenciável de 4 dimensões:
   M_contenedor = R^3 × R
   onde 3S são dimensões espaciais e T é temporal.
-- Corte temporal T(t0) permite observar a geometria do conteúdo num instante.
+- Corte temporal T$t0$ permite observar a geometria do conteúdo num instante.
 
 ### 2.3 Conteúdo: matéria e energia
 A ideia baseia-se em **geometria pura**.
@@ -165,7 +165,7 @@ Se conhecermos $\lambda$, é equivalente a conhecer o **comprimento do perímetr
 De facto, esta ideia **geométrica e determinística** permite-nos calcular com precisão o **raio do próton**. Num espaço de 4 dimensões, observamos que é necessário pelo menos **n=4** para que a onda se confine corretamente, indicando que **n tem uma relação direta com a dimensionalidade e o volume do espaço de confinamento**.
 
 Isto permite-nos obter o raio do próton de forma **não probabilística, exata e determinística**, com uma **precisão muito maior do que qualquer medição experimental atual**, colocando um **desafio de verificação futura**.
-$$R_p = \frac{n \hbar}{m_p c} = \frac{4 \cdot 1.0545718 \times 10^{-34}\, \text{J·s}}{(1.6726 \times 10^{-27}\, \text{kg}) (2.9979 \times 10^8\, \text{m/s})} \approx 8.42 \times 10^{-16}\, \text{m}$$
+$$R_p = \frac{n \hbar}{m_p c} = \frac{4 \cdot 1.0545718 \times 10^{-34}\, \text{J·s}}{$1.6726 \times 10^{-27}\, \text{kg}$ $2.9979 \times 10^8\, \text{m/s}$} \approx 8.42 \times 10^{-16}\, \text{m}$$
 
 Comparando com os **limites experimentais atuais**, que colocam o raio do próton aproximadamente em:
 $$R_p^{\text{exp}} \sim 0.841 \times 10^{-15}\, \text{m} \pm 0.001\, \text{fm}$$
@@ -177,7 +177,7 @@ Portanto, podemos afirmar rigorosamente:
 
 Assim definimos:
 - **Partículas e energia**: como modos do espaço-tempo, onde a energia é livre e a matéria está confinada.
-- **Conteúdo e contenedor**: a qualidade do conteúdo (ondas) e a geometria que as limita (confinamento).
+- **Conteúdo e contenedor**: a qualidade do conteúdo $ondas$ e a geometria que as limita $confinamento$.
 
 | Tipo               | Dimensão n | Exemplo               | Geometria         |
 |-------------------|-------------|----------------------|------------------|
@@ -197,7 +197,7 @@ Este é o **comprimento de onda de Compton** reinterpretado como o comprimento d
 Para confinamento circular:
 $$2\pi R = n\lambda = n\cdot\frac{h}{mc}$$
 
-Simplificando com $\hbar = h/(2\pi)$ obtemos a **equação fundamental do raio VED**:
+Simplificando com $\hbar = h/$2\pi$$ obtemos a **equação fundamental do raio VED**:
 $$\boxed{R = \frac{n\hbar}{mc}}$$
 ou equivalentemente:
 $$\boxed{m = \frac{n\hbar}{Rc}}$$
@@ -211,10 +211,10 @@ $$R_{\text{VED}} = \frac{n\hbar}{mc}$$
 
 ### 3.2 A massa como fenómeno emergente
 A massa não é uma propriedade primitiva, mas **emerge** de:
-- $n$: número de modos de confinamento (inteiro)
-- $R$: raio de confinamento (comprimento)
+- $n$: número de modos de confinamento $inteiro$
+- $R$: raio de confinamento $comprimento$
 
-A relação $m \propto n/R$ mostra que para um raio fixo, mais modos (n maior) implicam mais massa, e para um n fixo, um raio maior implica menos massa.
+A relação $m \propto n/R$ mostra que para um raio fixo, mais modos $n maior$ implicam mais massa, e para um n fixo, um raio maior implica menos massa.
 
 ---
 
@@ -235,7 +235,7 @@ $$\boxed{R_{\text{VED}} \cdot R_s = \frac{2n\hbar G}{c^3}}$$
 Resolvendo para $G$ da relação anterior:
 $$G = \frac{R_{\text{VED}} \cdot R_s \cdot c^3}{2n\hbar}$$
 
-Em unidades naturais ($c = \hbar = 1$), isto simplifica-se para:
+Em unidades naturais $$c = \hbar = 1$$, isto simplifica-se para:
 $$G = \frac{R_{\text{VED}} \cdot R_s}{2n}$$
 O que mostra que $G$ é essencialmente uma **"área por modo" dividida por 2**.
 
@@ -243,9 +243,9 @@ O que mostra que $G$ é essencialmente uma **"área por modo" dividida por 2**.
 
 ## 5. PROVA EMPÍRICA: A QUANTIZAÇÃO DE G
 
-### 5.1 A fórmula preditiva $G(n)$
+### 5.1 A fórmula preditiva $G$n$$
 Substituindo as expressões explícitas de $R_{\text{VED}}$ e $R_s$ na fórmula para $G$, obtemos a **previsão quantizada**:
-$$G(n) = G_{\text{exp}} \cdot \frac{2}{n}$$
+$$G$n$ = G_{\text{exp}} \cdot \frac{2}{n}$$
 onde $G_{\text{exp}} = 6.67430 \times 10^{-11} \, \text{m}^3/\text{kg·s}^2$ é o valor medido experimentalmente.
 
 ### 5.2 Verificação experimental: o "alvo" de G
@@ -281,7 +281,7 @@ onde $\alpha \approx 1/137$ é a constante de estrutura fina.
 ### 7.1 O limite n → ∞
 Quando $n \to \infty$, o raio de confinamento torna-se:
 $$\lim_{n \to \infty} R_{\text{VED}} = \lim_{n \to \infty} \frac{n\hbar}{mc} \to \infty$$
-Isto corresponde a **ondas livres** (fotões) que não estão confinadas e, portanto, não geram efeitos gravitacionais.
+Isto corresponde a **ondas livres** $fotões$ que não estão confinadas e, portanto, não geram efeitos gravitacionais.
 
 ### 7.2 Energia como o limite não confinado
 A energia em VED é simplesmente o caso limite em que as ondas não estão confinadas dentro de uma região finita. Isto explica por que:
@@ -296,10 +296,10 @@ A energia em VED é simplesmente o caso limite em que as ondas não estão confi
 ### 8.1 O princípio holográfico em VED
 O universo pode ser entendido como:
 - **Contenedor**: contínuo espaço-tempo 3S+T
-- **Conteúdo**: ondas confinadas (matéria) e ondas livres (energia)
+- **Conteúdo**: ondas confinadas $matéria$ e ondas livres $energia$
 
 ### 8.2 Emergência da realidade 3D a partir de informação 2D
-VED sugere que toda a informação física está codificada numa superfície 2D (o princípio holográfico), e a realidade 3D que percebemos emerge da interação destes modos superficiais.
+VED sugere que toda a informação física está codificada numa superfície 2D $o princípio holográfico$, e a realidade 3D que percebemos emerge da interação destes modos superficiais.
 
 ---
 
@@ -312,7 +312,7 @@ VED fornece uma alternativa à interpretação probabilística da mecânica quâ
 - Não há "colapso" da função de onda
 
 ### 9.2 Variáveis ocultas reinterpretadas
-Em VED, as "variáveis ocultas" são simplesmente os parâmetros geométricos ($n$, $R$, forma de confinamento) que determinam completamente o comportamento do sistema.
+Em VED, as "variáveis ocultas" são simplesmente os parâmetros geométricos $$n$, $R$, forma de confinamento$ que determinam completamente o comportamento do sistema.
 
 ---
 
@@ -326,8 +326,8 @@ Em VED, as "variáveis ocultas" são simplesmente os parâmetros geométricos ($
 5. Fornecida uma alternativa determinística à probabilidade quântica
 
 ### 10.2 Previsões testáveis
-1. **Raio do próton**: $R_p = 0.841 \times 10^{-15}$ m (testável com medições melhoradas)
-2. **Quantização de G**: $G(n) = G_{\text{exp}} \cdot 2/n$ (testável com medições de precisão de G)
+1. **Raio do próton**: $R_p = 0.841 \times 10^{-15}$ m $testável com medições melhoradas$
+2. **Quantização de G**: $G$n$ = G_{\text{exp}} \cdot 2/n$ $testável com medições de precisão de G$
 3. **Orbitais do elétron**: Orbitais sucessivos correspondem a n = 137, 138, 139...
 4. **Novas partículas**: Devem corresponder a valores inteiros de n
 
@@ -340,6 +340,6 @@ Em VED, as "variáveis ocultas" são simplesmente os parâmetros geométricos ($
 ---
 
 **Referências e leituras adicionais**:
-- Desenvolvimento original da teoria: [estradad.es/teorias](https://estradad.es/teorias)
+- Desenvolvimento original da teoria: $$estradad.es/teorias$$$https://estradad.es/teorias$
 - Derivações matemáticas: Ver documentação PDF completa
 - Verificação experimental: Medições de precisão de G e raio do próton

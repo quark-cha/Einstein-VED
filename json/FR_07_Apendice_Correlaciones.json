@@ -1,0 +1,115 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Teoria Einstein-VED: Risolvere i misteri della meccanica quantistica",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "FR_07_Apendice_Correlaciones.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "teoria_einstein_ved_risolvere_i_misteri_della_meccanica_quantistica",
+      "kind": "concept",
+      "name": "Teoria Einstein-VED: Risolvere i misteri della meccanica quantistica",
+      "description": "Teoria Einstein-VED: Risolvere i misteri della meccanica quantistica",
+      "deps": []
+    },
+    {
+      "id": "chiarimenti_complementari_alla_teoria_einstein_ved",
+      "kind": "concept",
+      "name": "Chiarimenti complementari alla teoria Einstein-VED",
+      "description": "Questo documento fornisce spiegazioni aggiuntive e ampliamenti alla teoria originale Einstein-VED, enfatizzando interpretazioni geometriche, tempo proprio ed effetti relativi alla massa.  \nServe come complemento al lavoro originale documentato in Zenodo:  \n\n[La teoria che riconcilierà la Meccanica Quantistica con la Relatività di Einstein (PDF in spagnolo)](https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf)  \n\n- [Registrazione Zenodo](https://zenodo.org/records/17203234)  \n- [ORCID](https://orcid.org/0000-0001-9942-1021)  \n- [Licenza](https://estradad.es/licencia.php)\n- [Web](https://estradad.es)\n\n\n---",
+      "deps": []
+    },
+    {
+      "id": "introduzione",
+      "kind": "concept",
+      "name": "Introduzione",
+      "description": "La teoria Einstein-VED propone un'interpretazione geometrica e relativistica dei fenomeni quantistici, basata sui principi della relatività di Einstein e su un **fronte d'onda globale** condiviso da tutte le particelle coinvolte.  \nA differenza della meccanica quantistica (MQ), Einstein-VED non postula probabilità fondamentali né collasso della funzione d'onda: l'indeterminazione osservata è solo una conseguenza della proiezione della struttura completa del sistema sui parametri spazio-temporali di un osservatore limitato.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "tempo_proprio_condiviso_e_correlazioni",
+      "kind": "concept",
+      "name": "Tempo proprio condiviso e correlazioni",
+      "description": "- Tutte le particelle di un fronte d'onda generato in $t_0$ condividono un **tempo proprio comune** $\\tau$.  \n- Questo tempo proprio non dipende dal tempo o dallo spazio dell'osservatore.  \n- Le correlazioni tra particelle entangled emergono **naturalmente e deterministicamente** dalla coerenza del fronte d'onda.",
+      "deps": []
+    },
+    {
+      "id": "implicazioni",
+      "kind": "concept",
+      "name": "Implicazioni",
+      "description": "1. **Nessuna comunicazione superluminale:** le correlazioni non richiedono trasmissione di informazioni tra particelle separate.  \n2. **Nessuna variabile nascosta locale:** la correlazione deriva dalla struttura globale del fronte d'onda, non da parametri nascosti.  \n3. **L'apparente non-località della meccanica quantistica** si spiega come la proiezione di una realtà geometrica continua sui sistemi di riferimento dell'osservatore.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "critica_alla_probabilit_quantistica",
+      "kind": "concept",
+      "name": "Critica alla probabilità quantistica",
+      "description": "La meccanica quantistica interpreta la funzione d'onda come un oggetto probabilistico fondamentale. Einstein-VED chiarisce:\n\n- **Probabilità classica:** quantifica ciò che ignoriamo.  \n- **Probabilità quantistica:** si applica anche quando lo stato è completamente definito (Ψ noto), generando una contraddizione epistemologica.  \n- **Soluzione Einstein-VED:** l'indeterminazione osservata è semplicemente la mancanza di informazione dell'osservatore sulla struttura completa in $\\tau$.  \n- Il collasso della funzione d'onda non è un processo fisico: è un aggiornamento della conoscenza dell'osservatore nel riflettere la coerenza con la geometria globale.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "correlazioni_quantistiche_senza_collasso_n_segnalazione",
+      "kind": "concept",
+      "name": "Correlazioni quantistiche senza collasso né segnalazione",
+      "description": "Sia una coppia di particelle con risultati $A,B\\in\\{+1,-1\\}$ e orientazioni di misura $a,b$:\n\n$$\nP(A,B \\mid a,b,\\tau) = \\frac{1}{4}\\left(1 + C(a,b,\\tau) AB \\right)\n$$\n\n- Marginalizzando su $B$ o $A$ si ottiene:\n\n$$\nP_A(A \\mid a) = \\sum_B P(A,B \\mid a,b) = \\frac{1}{2}, \\quad P_B(B \\mid b) = \\frac{1}{2}\n$$\n\n- Le correlazioni osservate sono:\n\n$$\nE(a,b) = \\langle AB \\rangle = \\int d\\mu(\\tau) C(a,b,\\tau)\n$$\n\nSe scegliamo $C(a,b,\\tau) = -\\cos(\\alpha - \\beta)$, si ottiene esattamente la correlazione dello stato singoletto, **senza violare la causalità né introdurre collasso**.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "vantaggi_concettuali_di_einstein_ved",
+      "kind": "concept",
+      "name": "Vantaggi concettuali di Einstein-VED",
+      "description": "1. Spiega naturalmente le correlazioni quantistiche che per la meccanica quantistica sono \"magia\".  \n2. Elimina la necessità di variabili nascoste e collasso.  \n3. Mantiene la covarianza relativistica: le predizioni non dipendono dalla foliazione spazio-temporale dell'osservatore.  \n4. Permette di stabilire predizioni falsificabili: deviazioni delle correlazioni possono sorgere se si manipola il tempo proprio condiviso o si altera la coerenza del fronte d'onda.  \n\n---",
+      "deps": []
+    },
+    {
+      "id": "conclusione",
+      "kind": "concept",
+      "name": "Conclusione",
+      "description": "Einstein-VED fornisce un'interpretazione deterministica e geometrica dei fenomeni quantistici, rispettando la relatività ed eliminando le contraddizioni concettuali della meccanica quantistica.  \nLa teoria trasforma l'indeterminazione apparente in **ignoranza osservazionale**, e converte l'entanglement e la non-località in **conseguenze naturali della continuità geometrica** dei sistemi fisici.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "espansione_del_tempo_proprio_e_massa_nella_teoria_einstein_ved",
+      "kind": "concept",
+      "name": "Espansione del tempo proprio e massa nella teoria Einstein-VED",
+      "description": "Espansione del tempo proprio e massa nella teoria Einstein-VED",
+      "deps": []
+    },
+    {
+      "id": "contesto",
+      "kind": "concept",
+      "name": "Contesto",
+      "description": "Nella teoria Einstein-VED, tutte le particelle di un fronte d'onda generato in $t_0$ condividono un tempo proprio comune $\\tau$.  \nCiò permette di spiegare naturalmente le correlazioni quantistiche senza ricorrere a variabili nascoste né al collasso della funzione d'onda.  \n\nUn nuovo aspetto emerge quando si considera la **presenza di massa e la velocità delle particelle**.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "limite_di_velocit_e_tempo_proprio",
+      "kind": "concept",
+      "name": "Limite di velocità e tempo proprio",
+      "description": "- Per particelle in movimento, vale:\n$$\nv = \\frac{ds}{dt}\n$$\n- Nel limite relativistico $v \\to c = 1$ (nelle nostre unità), il differenziale del tempo proprio tende a zero:\n$$\ndt' \\to 0\n$$\n- Tuttavia, **la presenza di massa garantisce** che $v < 1$, assicurando un tempo proprio $\\tau > 0$.  \n- La massa implica inoltre accelerazione nell'ambiente:\n$$\n\\frac{d^2 s}{dt^2} \\neq 0\n$$\n\n---",
+      "deps": []
+    },
+    {
+      "id": "campo_del_tempo_proprio_espanso",
+      "kind": "concept",
+      "name": "Campo del tempo proprio espanso",
+      "description": "A causa della velocità finita e dell'accelerazione associata alla massa, il **tempo proprio osservato si \"espande\"** in funzione della velocità e dell'accelerazione:\n\n$$\nd\\tau = F(v, a)\n$$\n\ndove:\n\n- $v = ds/dt$ è la velocità della particella,\n- $a = d^2 s/dt^2$ è l'accelerazione nell'ambiente,\n- $F$ è un **campo scalare** definito sul fronte d'onda che descrive l'evoluzione locale del tempo proprio.\n\nQuesto campo può essere considerato come un **nuovo oggetto di studio**, che collega massa, movimento e geometria del fronte d'onda.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "conseguenze",
+      "kind": "concept",
+      "name": "Conseguenze",
+      "description": "1. **Nessun tempo assoluto:** il tempo proprio dipende localmente dalla velocità e accelerazione di ciascuna particella.  \n2. **Effetti relativistici emergenti:** la dilatazione temporale e altri fenomeni associati a velocità e massa derivano naturalmente dalla geometria del fronte d'onda.  \n3. **Influenza sulle correlazioni:** particelle con massa e accelerazione modificano la propagazione del loro fronte d'onda, il che può influenzare dinamicamente le correlazioni senza necessità di interazione superluminale.  \n4. **Campo osservazionale continuo:** questo approccio permette di descrivere l'evoluzione del tempo proprio e i suoi effetti su sistemi entangled in modo deterministico e geometrico, senza ricorrere a probabilità ontologiche.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "direzioni_future",
+      "kind": "concept",
+      "name": "Direzioni future",
+      "description": "Lo studio di $F(v, a)$ apre possibilità come:\n\n- Derivare quantitativamente come l'accelerazione influisce sulla coerenza del fronte d'onda.  \n- Stabilire predizioni su deviazioni nelle correlazioni quantistiche per particelle accelerate.  \n- Esplorare connessioni con fenomeni relativistici e cosmologici in un quadro unificato.  \n\nQuesto sviluppo integra naturalmente **massa, velocità e accelerazione** nella teoria Einstein-VED, estendendone la portata oltre le correlazioni quantistiche.",
+      "deps": []
+    }
+  ]
+}

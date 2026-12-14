@@ -5,12 +5,12 @@
 Questo documento fornisce spiegazioni aggiuntive e ampliamenti alla teoria originale Einstein-VED, enfatizzando interpretazioni geometriche, tempo proprio ed effetti relativi alla massa.  
 Serve come complemento al lavoro originale documentato in Zenodo:  
 
-[La teoria che riconcilierà la Meccanica Quantistica con la Relatività di Einstein (PDF in spagnolo)](https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf)  
+$$La teoria che riconcilierà la Meccanica Quantistica con la Relatività di Einstein $PDF in spagnolo$$$$https://estradad.es/teorias/pdf/IT_Teoria_Einstein-VED.pdf$  
 
-- [Registro Zenodo](https://zenodo.org/records/17203234)  
-- [ORCID](https://orcid.org/0000-0001-9942-1021)  
-- [Licenza](https://estradad.es/licencia.php)
-- [Sito Web](https://estradad.es)
+- $$Registro Zenodo$$$https://zenodo.org/records/17203234$  
+- $$ORCID$$$https://orcid.org/0000-0001-9942-1021$  
+- $$Licenza$$$https://estradad.es/licencia.php$
+- $$Sito Web$$$https://estradad.es$
 
 ## Riassunto
 
@@ -21,13 +21,13 @@ In questo documento si propone una reinterpretazione concettuale delle particell
 ## 1. Particelle come modi vibratori confinati
 
 L'equivalenza relativistica di Einstein:
-\[
+\$$
 E = m c^2
-\]
-può essere reinterpretata considerando che *una particella è un modo stazionario di vibrazione dello spazio-tempo* o di un campo fondamentale. La frequenza di questo modo \(\nu\) è relazionata con la sua energia mediante la relazione di Planck:
-\[
+\$$
+può essere reinterpretata considerando che *una particella è un modo stazionario di vibrazione dello spazio-tempo* o di un campo fondamentale. La frequenza di questo modo \$\nu\$ è relazionata con la sua energia mediante la relazione di Planck:
+\$$
 E = h \nu
-\]
+\$$
 
 - La massa di una particella non è un attributo intrinseco separato dalla geometria, ma la *manifestazione energetica di un pattern di vibrazione localmente confinato*.  
 - Ogni tipo di particella corrisponde a un *modo specifico*, determinato dalla topologia e dalla geometria dello spazio-tempo o del campo sottostante.
@@ -51,10 +51,10 @@ Si propone un'interpretazione geometrica:
 - *Materia: capacità di piegare lo spazio-tempo o un campo su sé stesso, generando un **modo stazionario stabile***.  
 - *Energia*: capacità di dispiegare o eccitare modi dello spazio-tempo, permettendo transizioni tra stati.  
 
-Questa relazione spiega l'*intercambiabilità tra massa ed energia* (\(E = mc^2\)) come una manifestazione della *conservazione globale di modi vibratori ed energia topologica*. Il trasferimento di un modo a un altro richiede necessariamente un cambio energetico:
-\[
+Questa relazione spiega l'*intercambiabilità tra massa ed energia* $\$E = mc^2\$$ come una manifestazione della *conservazione globale di modi vibratori ed energia topologica*. Il trasferimento di un modo a un altro richiede necessariamente un cambio energetico:
+\$$
 \Delta E = E_{\text{modo finale}} - E_{\text{modo iniziale}}
-\]
+\$$
 
 ---
 
@@ -63,7 +63,7 @@ Questa relazione spiega l'*intercambiabilità tra massa ed energia* (\(E = mc^2\
 Dalla prospettiva della teoria dei campi e della topologia differenziale:
 
 - Le particelle sono *soluzioni stabili dell'equazione d'onda in varietà compatte o fibrati sullo spazio-tempo*.  
-- La stabilità topologica di ogni modo spiega *perché le particelle non scompaiono spontaneamente* e perché alcune eccitazioni (come i quark dentro gli adroni) permangono confinate.  
+- La stabilità topologica di ogni modo spiega *perché le particelle non scompaiono spontaneamente* e perché alcune eccitazioni $come i quark dentro gli adroni$ permangono confinate.  
 - L'energia dei modi è determinata dagli *autovalori del Laplaciano nella geometria confinante*, il che vincola direttamente massa ↔ frequenza ↔ geometria ↔ topologia.
 
 ---

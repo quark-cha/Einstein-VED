@@ -1,17 +1,17 @@
 # 🌌 Teoría Einstein-VED: Una solución determinista del universo
 
-[![Tamaño del repositorio GitHub](https://img.shields.io/github/repo-size/quark-cha/Einstein-VED?color=blue)](https://github.com/quark-cha/Einstein-VED)
+$$!$$Tamaño del repositorio GitHub$$$https://img.shields.io/github/repo-size/quark-cha/Einstein-VED?color=blue$$$$https://github.com/quark-cha/Einstein-VED$
 
-[![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.17371253-blue)](https://doi.org/10.5281/zenodo.17371253)
+$$!$$Zenodo$$$https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.17371253-blue$$$$https://doi.org/10.5281/zenodo.17371253$
 
-[![Licencia](https://img.shields.io/badge/Licencia-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/)
+$$!$$Licencia$$$https://img.shields.io/badge/Licencia-CC%20BY--SA%204.0-lightgrey$$$$https://creativecommons.org/licenses/by-sa/4.0/$
 
-[![Python](https://img.shields.io/badge/Python-3.11-blue)](https://www.python.org/downloads/release/python-311/)
+$$!$$Python$$$https://img.shields.io/badge/Python-3.11-blue$$$$https://www.python.org/downloads/release/python-311/$
 
-[![Descargar repositorio](https://img.shields.io/badge/Descargar-Repositorio-blue)](https://github.com/quark-cha/Einstein-VED)
+$$!$$Descargar repositorio$$$https://img.shields.io/badge/Descargar-Repositorio-blue$$$$https://github.com/quark-cha/Einstein-VED$
 
 **Autor:** Victor Estrada Diaz  
-[ORCID](https://orcid.org/0000-0001-9942-1021) · [Sitio web](https://estradad.es)
+$$ORCID$$$https://orcid.org/0000-0001-9942-1021$ · $$Sitio web$$$https://estradad.es$
 
 ---
 
@@ -19,10 +19,10 @@
 
 **Einstein-VED** propone una **resolución determinista del dilema Einstein–Bohr**, integrando de forma coherente:
 
-- Determinismo completo *fuera del tiempo* (Einstein).  
-- Indeterminación experiencial *dentro del tiempo* (Bohr).  
+- Determinismo completo *fuera del tiempo* $Einstein$.  
+- Indeterminación experiencial *dentro del tiempo* $Bohr$.  
 - Derivación determinista del **radio del protón**.  
-- Explicación de por qué el **electrón no es puntual**, sino una **superficie geométrica** (origen de los orbitales atómicos).  
+- Explicación de por qué el **electrón no es puntual**, sino una **superficie geométrica** $origen de los orbitales atómicos$.  
 - Derivación de la **constante de estructura fina**.  
 - Deducción de constantes fundamentales, en particular **$G$**, y su conexión con el **principio holográfico**.  
 - Accesibilidad multilingüe y herramientas de visualización.
@@ -33,9 +33,9 @@
 
 | Recurso | Enlace |
 |-------|-------|
-| Zenodo (trabajo original) | https://doi.org/10.5281/zenodo.17371253 |
-| Zenodo (trabajo derivado) | https://zenodo.org/records/18011024 |
-| GitHub (código y cálculos) | https://github.com/quark-cha/Einstein-VED |
+| Zenodo $trabajo original$ | https://doi.org/10.5281/zenodo.17371253 |
+| Zenodo $trabajo derivado$ | https://zenodo.org/records/18011024 |
+| GitHub $código y cálculos$ | https://github.com/quark-cha/Einstein-VED |
 | Sitio web y transcripción de audio | https://estradad.es/catalogo.php?grupo=Einstein-VED |
 
 ---
@@ -68,5 +68,5 @@
 
 - Acceso automático a través del sitio web según el **idioma del navegador**.  
 - Se puede seleccionar explícitamente el idioma agregando el parámetro a la URL:  
-    - `&idioma=pt` (Português)  
-    - `&idioma=el` (Griego)  
+    - `&idioma=pt` $Português$  
+    - `&idioma=el` $Griego$  

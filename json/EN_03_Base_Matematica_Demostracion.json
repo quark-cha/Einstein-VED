@@ -1,0 +1,66 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "EN_03_Base_Matematica_Demostracion",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "EN_03_Base_Matematica_Demostracion.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "complementary_clarifications_to_the_einstein_ved_theory",
+      "kind": "concept",
+      "name": "Complementary clarifications to the Einstein-VED theory",
+      "description": "This document provides a mathematical basis to understand the concepts of this theory.\nI intend to expose the most elementary mathematical bases that need to be known to understand this work.\nThis includes basic concepts of algebra and set theory within reach of any person with a minimum of mathematical culture, not with the intention of making a confusing text but so that the rigor of my statements can be verified.\nThat is why it is necessary to briefly explain basic concepts such as the **differential**, the **limit** and the **Lorentz transformations**, which give rise to this extension of Einstein's theory of spatial relativity.\n\nWith this basis, my Einstein-VED theory can be better understood.\n\n$$The theory that will reconcile Quantum Mechanics with Einstein's Relativity $PDF in Spanish$$$$https://estradad.es/teorias/pdf/EN_Teoria_Einstein-VED.pdf$\n\n* $$Zenodo Record$$$https://zenodo.org/records/17203234$\n* $$ORCID$$$https://orcid.org/0000-0001-9942-1021$\n* $$License$$$https://estradad.es/licencia.php$\n* $$Web$$$https://estradad.es$\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_connection_between_mathematics_and_nature",
+      "kind": "concept",
+      "name": "1. Connection between Mathematics and Nature",
+      "description": "I see a deep connection between mathematics and the laws that define nature.\nThrough **number theory** we can bound and describe the rules that govern the universe.\n\nFirst, let's think about matter:\neven if the universe contained infinite particles, that set would still be **countable**.\nIn other words, each particle could correspond to a natural number:\n\n> n ∈ ℕ\n\nTherefore, matter is subject to the properties of natural numbers.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_continuity_of_space_time",
+      "kind": "concept",
+      "name": "2. Continuity of Space-Time",
+      "description": "Nature also shows continuity: between two instants or two points there is always another intermediate.\nIf we take two real numbers t₀ and t₁, there always exists a number t such that:\n\n> t₀ < t < t₁\n\nAnd this holds even if t₀ and t₁ are as close as we want.\nFrom here the concept of **differential** arises.\n\nWhen we consider the difference Δt = t₁ − t₀,\nand we make that quantity smaller and smaller without reaching zero,\nwe enter the domain of **infinitesimals**.\nWe can make Δt as small as we want, and yet there will always be another smaller one.\nThis process naturally leads to the concept of **limit**.\n\nA limit is that which we can approach infinitely:\nno matter how close we are, there is always a closer value.\nThat is why, when in calculus we speak of differentials, it is not about dividing by zero,\nbut about approaching an impossible division without actually performing it.\n\nDifferentials allow us to work with magnitudes that tend to zero but are never zero,\nand that gives us the mathematical basis for the **continuity of space-time**.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_universe_as_a_combination_of_the_discrete_and_the_continuous",
+      "kind": "concept",
+      "name": "3. Universe as a combination of the discrete and the continuous",
+      "description": "Thus, we take **ℝ** as the representation of that continuity in each dimension.\nThe universe, in this sense, can be seen as a space of four real dimensions:\n\n> ℝ⁴\n\nwhich contains a number n of particles, with:\n\n> n ⊂ ℕ\n\nIn this way, the universe combines the **discrete** $matter, natural numbers$\nand the **continuous** $space-time, real numbers$.\nBoth are related through the concepts of **limit**, **differential** and **continuity**,\nwhich are also reflected in **Lorentz's laws** and in the **structure of modern physics**.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_proof_particles_in_a_proper_space_time_at_the_origin_of_the_wavefront",
+      "kind": "concept",
+      "name": "4. Proof: Particles in a proper space-time at the origin of the wavefront",
+      "description": "**Statement.**\nUnder the hypotheses of the Einstein-VED framework, a particle associated with a localized mode whose maximum is at point $O$ of a null wavefront can be interpreted as embedded in a **proper space-time** centered at $O$.\nFurthermore, an observer who intercepts the wavefront at $O$ measures proper intervals that tend to zero when considering increasingly close events on the wavefront hypersurface:\n\n$$\ndt' \\to 0, \\quad ds' \\to 0.\n$$",
+      "deps": []
+    },
+    {
+      "id": "hypotheses",
+      "kind": "concept",
+      "name": "Hypotheses",
+      "description": "1. $$\\mathcal{M}, g$$ is locally Minkowskian.\n2. There exists a null wavefront hypersurface $\\mathcal{N} = {x \\in \\mathcal{M} : \\Phi$x$ = 0}$ with null gradient:\n   $$g^{\\mu\\nu}\\partial_\\mu\\Phi,\\partial_\\nu\\Phi = 0 \\text{ on } \\mathcal{N}.$$\n3. The particle $p_n$ is represented by a mode $\\psi_n$x$ = \\phi_n$x$e^{-i\\omega t}$ with effective support contained in a region $U_n$ that contains a distinguished point $O \\in \\mathcal{N}$.\n4. The observer uses local coordinates $x'^\\mu$ that intercept $\\mathcal{N}$ at $O$.",
+      "deps": []
+    },
+    {
+      "id": "proof",
+      "kind": "concept",
+      "name": "Proof",
+      "description": "1. **Null nature of the front:**\n   For two neighboring infinitesimal events on $\\mathcal{N}$, it holds:\n   $$ds^2 = g_{\\mu\\nu} dx^\\mu dx^\\nu = 0.$$\n   That is, the separations between points of $\\mathcal{N}$ are light-like.\n\n2. **Local Lorentz invariance:**\n   Under a local Lorentz transformation $x'^\\mu = \\Lambda^\\mu{}_\\nu x^\\nu + a^\\mu$, the condition $ds^2 = 0$ is preserved:\n   $$ds'^2 = g'_{\\mu\\nu} dx'^\\mu dx'^\\nu = ds^2 = 0.$$\n\n3. **Proper interval and proper time:**\n   The proper interval between two infinitesimal events is:\n   $$d\\tau^2 = ds'^2.$$\n   For events on $\\mathcal{N}$: $d\\tau^2 = 0$, therefore, the proper time between them is zero.\n\n4. **Observer approximation limit:**\n   If the observer considers events increasingly closer on $\\mathcal{N}$ and approaches $O$:\n   $$dx'^\\mu \\to 0 \\quad \\Rightarrow \\quad dt' \\to 0, \\ ds'^2 \\to 0.$$\n   Therefore, the proper time between them tends to zero in the limit.\n\n5. **Physical interpretation:**\n   The particle $p_n$, as a mode with effective support centered at $O$, has its internal dynamics linked to the front.\n   For an observer who intercepts the front at $O$, transitions strictly associated with the null surface appear with null proper intervals.\n   This justifies the description of a **proper space-time concentrated at $O$**.",
+      "deps": []
+    },
+    {
+      "id": "observations",
+      "kind": "concept",
+      "name": "Observations",
+      "description": "* The proof is limited to events on the null hypersurface; it does not imply absence of physical evolution: dynamics may require events slightly outside $\\mathcal{N}$.\n* If the front has finite width $\\epsilon > 0$, the measured intervals will be small but not zero; the analysis is valid in the limit $\\epsilon \\to 0$.\n* Proper space-time can be modeled as a **local fibration of the continuum** over the supports $U_n$, with $O$ being a degenerate fiber associated with the null front.",
+      "deps": []
+    }
+  ]
+}

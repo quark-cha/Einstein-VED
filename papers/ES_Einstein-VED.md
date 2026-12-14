@@ -4,10 +4,10 @@ Investigador independiente | Fundamentos de la Física
 Correo académico: quark-cha@estradad.es  
 ORCID: 0000-0001-9942-1021 Web personal: https://estradad.es/teorias  
 ©Víctor Estrada Díaz– 2023 This work is licensed under a Creative Commons  
-Attribution 4.0 International License (CC BY 4.0).  
+Attribution 4.0 International License $CC BY 4.0$.  
 
 # Reconciliación de la mecánica cuántica con la relatividad de Einstein
-“Este trabajo parte de la convicción de que Einstein tenía razón al cuestionar la interpretación probabilística de la mecánica cuántica como una propiedad fundamental de la naturaleza. Al demostrar que los fenómenos cuánticos pueden describirse mediante variables relativistas y no ocultas (λ) —donde la probabilidad ya no es una entidad física, sino una medida de ignorancia epistémica—, se eliminan las contradicciones con la relatividad especial.  
+“Este trabajo parte de la convicción de que Einstein tenía razón al cuestionar la interpretación probabilística de la mecánica cuántica como una propiedad fundamental de la naturaleza. Al demostrar que los fenómenos cuánticos pueden describirse mediante variables relativistas y no ocultas $λ$ —donde la probabilidad ya no es una entidad física, sino una medida de ignorancia epistémica—, se eliminan las contradicciones con la relatividad especial.  
 
 De adoptarse, este marco reconciliaría por fin el mundo relativista de Einstein con el dominio cuántico, resolviendo paradojas como el entrelazamiento sin acción a distancia y el colapso instantáneo de la función de onda. Los datos astrométricos de Gaia respaldan esta visión, revelando anomalías dinámicas que los modelos estándar no pueden explicar.  
 
@@ -17,11 +17,11 @@ Más allá de resolver debates teóricos, esta propuesta abre un nuevo panorama 
 
 **Figure 1: espacio-tiempo**
 
-![Figura geométrica del espacio-tiempo deducida por el autor a partir de las ecuaciones de Lorentz. Aplicando este gráfico podemos ver que dos partículas entrelazadas en antípodas sobre un frente de onda esférico. Desde el marco externo parecen separadas, pero en su propio espacio-tiempo comparten el mismo punto de origen. dt′ (dm para distinguir de dt) tiende a cero, y t = t₀ + 0.](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Figura geométrica del espacio-tiempo deducida por el autor a partir de las ecuaciones de Lorentz. Aplicando este gráfico podemos ver que dos partículas entrelazadas en antípodas sobre un frente de onda esférico. Desde el marco externo parecen separadas, pero en su propio espacio-tiempo comparten el mismo punto de origen. dt′ $dm para distinguir de dt$ tiende a cero, y t = t₀ + 0.$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 **Descripción para personas ciegas:**
 
-Esta figura representa una deducción geométrica original del espacio-tiempo realizada por el autor a partir de las ecuaciones de Lorentz, publicada por primera vez en el año 2000 y mantenida hasta hoy (2025).
+Esta figura representa una deducción geométrica original del espacio-tiempo realizada por el autor a partir de las ecuaciones de Lorentz, publicada por primera vez en el año 2000 y mantenida hasta hoy $2025$.
 
 Es crucial porque define el espacio-tiempo a nivel diferencial en las cuatro dimensiones —tres espaciales y una temporal— y es aplicable a cualquier punto del universo. Del diagrama se puede observar que dos partículas entrelazadas ubicadas en posiciones opuestas sobre un frente de onda esférico comparten su tiempo propio. Desde una perspectiva externa, parecen separadas por una gran distancia. Sin embargo, en su propio marco de referencia, ambas comparten el mismo punto de origen y el mismo instante temporal.
 
@@ -29,7 +29,7 @@ La relación matemática que lo expresa es **dt′ → 0** y **t = t₀ + 0**, l
 
 De hecho, el medir el espacio tiempo en unidades compatibles ya lo estamos haciendo cuando definimos el metro como la distancia que recorre la luz en el vacío durante una fracción de segundo. Entonces, si usamos el segundo como unidad temporal, ¿por qué no usar el "segundo-luz" como unidad espacial? Esta coherencia de unidades revela que espacio y tiempo no son independientes, y que su entrelazamiento da lugar a fenómenos como la superposición, el entrelazamiento cuántico, la incertidumbre espacio-temporal y la conciliación entre la relatividad de Einstein y la mecánica cuántica.
 
-La figura también permite observar la relación trigonométrica entre los diferenciales: la hipotenusa es **dt**, los catetos son **ds** (espacio) y **dm** o **dt′** (tiempo propio del observado). En un frente de onda donde **c = 1**, se cumple que **ds/dt = 1**, por tanto **ds = dt**, lo que implica que todas las partículas —incluso las situadas en antípodas— comparten un mismo instante: **t = t₀ + dm = t₀**. Comparten un espacio-tiempo propio: **t₀, e₀**.
+La figura también permite observar la relación trigonométrica entre los diferenciales: la hipotenusa es **dt**, los catetos son **ds** $espacio$ y **dm** o **dt′** $tiempo propio del observado$. En un frente de onda donde **c = 1**, se cumple que **ds/dt = 1**, por tanto **ds = dt**, lo que implica que todas las partículas —incluso las situadas en antípodas— comparten un mismo instante: **t = t₀ + dm = t₀**. Comparten un espacio-tiempo propio: **t₀, e₀**.
 
 De esta figura se deducen múltiples implicaciones:
 - La fusión del espacio y el tiempo como entidades no independientes.
@@ -39,7 +39,7 @@ De esta figura se deducen múltiples implicaciones:
 - La comprensión de los estados extremos como dualidades complementarias: espacio-tiempo, materia-energía, observador-observado.
 - Y una implicación aun mas amviciosa que es fijar que todo lo observado en el universo surge de las propiedades del tiempo afirmando que el propio espacio surge de la separacion diferencial del flujo de dos puntos distintos en el espacio.
 
-El lector puede observar la relación trigonométrica entre los diferenciales: la hipotenusa es **dt**, los catetos son **ds** (espacio) y **dm** o **dt′** (tiempo propio del observado). En un frente de onda donde **c = 1**, se cumple que **ds/dt = 1**, por tanto **ds = dt**, lo que implica que todas las partículas —incluso las situadas en antípodas— comparten un mismo instante: **t = t₀ + dm = t₀**. Comparten un espacio-tiempo propio: **t₀, e₀**.
+El lector puede observar la relación trigonométrica entre los diferenciales: la hipotenusa es **dt**, los catetos son **ds** $espacio$ y **dm** o **dt′** $tiempo propio del observado$. En un frente de onda donde **c = 1**, se cumple que **ds/dt = 1**, por tanto **ds = dt**, lo que implica que todas las partículas —incluso las situadas en antípodas— comparten un mismo instante: **t = t₀ + dm = t₀**. Comparten un espacio-tiempo propio: **t₀, e₀**.
 
 
 ## Un principio irrenunciable universal: No hay observador privilegiado
@@ -62,20 +62,20 @@ Ambas llevan sistemas de medición y análisis autónomos, que actuarán según 
 El entorno se considera cerrado: las naves no reciben señales externas, no emiten ninguna información durante el experimento, y los sistemas están diseñados para no compartir datos entre ellos hasta que el experimento haya concluido. A y B no pueden observar el exterior ni comunicarse entre sí mientras se encuentran en movimiento.  
 
 
-![Dos naves extraterrestres enfrentadas en el vacío del espacio. Una está pilotada por un humano visible en la cabina; la otra, ligeramente distinta, parece vacía. Ambas están suspendidas en simetría perfecta, sin referencias externas que indiquen cuál iniciará el viaje relativista.](https://estradad.es/teorias/img/espacio/two-alien-spacecraft.png)
+!$$Dos naves extraterrestres enfrentadas en el vacío del espacio. Una está pilotada por un humano visible en la cabina; la otra, ligeramente distinta, parece vacía. Ambas están suspendidas en simetría perfecta, sin referencias externas que indiquen cuál iniciará el viaje relativista.$$$https://estradad.es/teorias/img/espacio/two-alien-spacecraft.png$
 
 **Descripción extendida para personas ciegas:**
 
 La imagen muestra dos naves extraterrestres con forma de platillo suspendidas en el espacio profundo. La nave de la izquierda tiene una cúpula transparente donde se ve claramente a un humano pilotando, con expresión concentrada. La nave de la derecha es similar pero ligeramente distinta, sin piloto visible. Ambas están enfrentadas, flotando en simetría perfecta, sin estrellas, planetas ni fondo que permita saber cuál se moverá. La escena representa un dilema relativista: sin referencias externas, no se puede determinar cuál de las dos iniciará el viaje ni quién se alejará de quién. La ambigüedad es total, y la causalidad queda suspendida.
 
 ### Situación inicial
-Desde el punto medio entre ambas naves, se emite un par de partículas entrelazadas (por ejemplo, fotones con polarización opuesta) que viajan en direcciones opuestas: una hacia A y otra hacia B.  
+Desde el punto medio entre ambas naves, se emite un par de partículas entrelazadas $por ejemplo, fotones con polarización opuesta$ que viajan en direcciones opuestas: una hacia A y otra hacia B.  
 
 Los dispositivos automatizados de ambas naves están programados para realizar una medición concreta sobre la partícula recibida —por ejemplo, medir su polarización respecto a un eje determinado— y almacenar el resultado localmente.
 
 ### Figure 2: Simetría relativista entre dos naves
 
-![Dos naves extraterrestres enfrentadas en simetría perfecta. Una está pilotada por un humano visible en la cabina; la otra, ligeramente distinta, parece autónoma. Desde el centro se emite un par de partículas entrelazadas que viajan hacia cada nave. No hay referencias externas que permitan saber cuál iniciará el viaje relativista.](https://estradad.es/teorias/img/espacio/naves-1.png)
+!$$Dos naves extraterrestres enfrentadas en simetría perfecta. Una está pilotada por un humano visible en la cabina; la otra, ligeramente distinta, parece autónoma. Desde el centro se emite un par de partículas entrelazadas que viajan hacia cada nave. No hay referencias externas que permitan saber cuál iniciará el viaje relativista.$$$https://estradad.es/teorias/img/espacio/naves-1.png$
 
 **Descripción para personas ciegas:**
 
@@ -131,20 +131,20 @@ Esta observación es de importancia suprema, pues nos obliga a preguntarnos:
 - ¿Cómo se coordina el “colapso” entre A y B si ambos pueden alegar haber sido los primeros en realizar su medición, dependiendo del marco usado?  
 - ¿Tiene el universo una jerarquía oculta de observadores, en contra de lo que postula la física relativista?  
 
-El solo hecho de que el formalismo cuántico permita (y en algunos casos exija) tales contradicciones muestra que el problema no es físico, sino epistemológico.  
+El solo hecho de que el formalismo cuántico permita $y en algunos casos exija$ tales contradicciones muestra que el problema no es físico, sino epistemológico.  
 
 La mecánica cuántica mezcla de forma inconsistente el conocimiento del observador con la evolución física del sistema, creando paradojas que no se pueden resolver sin violar algún principio fundamental.  
 
 Como veremos más adelante, esta ambigüedad estructural no se puede salvar con interpretaciones más sofisticadas o ajustes formales. Es necesaria una revisión de base, que distinga claramente entre:  
-- Lo que el sistema es (ontología), y  
-- Lo que el observador sabe o desconoce (epistemología).  
+- Lo que el sistema es $ontología$, y  
+- Lo que el observador sabe o desconoce $epistemología$.  
 
 ---
 
 ### Reencuentro: el observador B regresa
 Tras un período de separación, el observador B —ubicado en una nave automatizada e inicialmente en movimiento relativo respecto a A— regresa al punto de origen. Este retorno puede verse como una trayectoria simétrica, en la que B acelera, se invierte, y vuelve a coincidir con A.  
 
-En este punto, A y B están nuevamente en contacto directo y pueden comparar sus mediciones, tiempos propios, y estados cuánticos observados (o no observados).  
+En este punto, A y B están nuevamente en contacto directo y pueden comparar sus mediciones, tiempos propios, y estados cuánticos observados $o no observados$.  
 
 Aquí introducimos la clave del conflicto entre relatividad y mecánica cuántica:  
 **¿Qué ocurrió con el sistema cuántico compartido mientras A y B estaban separados?**  
@@ -166,7 +166,7 @@ Cualquiera de estas respuestas lleva a contradicciones graves:
 
 ### Reencuentro y conflicto cuántico-relativista
 
-![Dos naves enfrentadas en simetría perfecta. Una está pilotada por un humano; la otra parece autónoma. Una flecha parabólica representa el viaje de regreso del observador B. En el centro, dos ondas entrelazadas simbolizan el sistema cuántico compartido. Debajo, la pregunta: “WHO COLLAPSED THE WAVE FUNCTION?”](https://estradad.es/teorias/img/espacio/naves-2.png)
+!$$Dos naves enfrentadas en simetría perfecta. Una está pilotada por un humano; la otra parece autónoma. Una flecha parabólica representa el viaje de regreso del observador B. En el centro, dos ondas entrelazadas simbolizan el sistema cuántico compartido. Debajo, la pregunta: “WHO COLLAPSED THE WAVE FUNCTION?”$$$https://estradad.es/teorias/img/espacio/naves-2.png$
 
 **Descripción para personas ciegas:**
 
@@ -182,7 +182,7 @@ La imagen ilustra el dilema fundamental entre relatividad y mecánica cuántica:
 El experimento mental de las dos naves automatizadas pone en evidencia que la interpretación probabilística de la mecánica cuántica conduce inevitablemente a conflictos irresolubles con la relatividad especial.  
 
 En concreto:  
-1. Introduce un observador privilegiado (el que mide primero), en contradicción con la relatividad.  
+1. Introduce un observador privilegiado $el que mide primero$, en contradicción con la relatividad.  
 2. Hace depender la realidad física de un sistema de la información disponible para un observador, confundiendo epistemología con ontología.  
 3. Implica una acción instantánea a distancia para explicar las correlaciones, violando la causalidad relativista.  
 
@@ -288,7 +288,7 @@ La función f, introducida en este trabajo, puede ofrecer una herramienta formal
 ## Conclusión general
 Este trabajo defiende que:
 - La mecánica cuántica, en su interpretación estándar, es incompatible con la relatividad de Einstein porque otorga al observador un rol privilegiado y mezcla epistemología con ontología.
-- Las paradojas cuánticas (colapso, entrelazamiento, acción a distancia) se disuelven cuando se reconoce que la probabilidad no es una propiedad física, sino una herramienta válida mientras exista desconocimiento.
+- Las paradojas cuánticas $colapso, entrelazamiento, acción a distancia$ se disuelven cuando se reconoce que la probabilidad no es una propiedad física, sino una herramienta válida mientras exista desconocimiento.
 - La clave no está en postular variables ocultas, sino en comprender que cada evento en el espacio-tiempo define causalmente su futuro desde el marco del observador.
 - Este enfoque es coherente con la relatividad, preserva la causalidad local y permite reinterpretar fenómenos astrofísicos sin recurrir a entidades hipotéticas.
 - En particular, modelos como la materia oscura, MOND o ΛCDM se revelan conceptualmente erróneos: no contemplan el tiempo de propagación de la fuerza gravitatoria, que en escalas galácticas puede ser de miles o cientos de miles de años.
@@ -315,14 +315,14 @@ El camino no está trazado. Está siendo trazado, evento a evento, por cada obse
 
 
 **Referencias**  
-1. Einstein, A., Podolsky, B., & Rosen, N. (1935). *Can quantum-mechanical description of physical reality be considered complete?* Physical Review, 47(10), 777.  
-2. Bell, J. S. (1964). *On the Einstein Podolsky Rosen paradox.* Physics Physique Физика, 1(3), 195–200.  
-3. Gaia Collaboration (2022). *Gaia Data Release 3.* Astronomy & Astrophysics.  
+1. Einstein, A., Podolsky, B., & Rosen, N. $1935$. *Can quantum-mechanical description of physical reality be considered complete?* Physical Review, 47$10$, 777.  
+2. Bell, J. S. $1964$. *On the Einstein Podolsky Rosen paradox.* Physics Physique Физика, 1$3$, 195–200.  
+3. Gaia Collaboration $2022$. *Gaia Data Release 3.* Astronomy & Astrophysics.  
 
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)# Teoría VED: Explicación Determinista del Entrelazamiento Cuántico
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$# Teoría VED: Explicación Determinista del Entrelazamiento Cuántico
 
 **Autor:** Víctor Estrada Díaz  
 **Fecha:** 23 de julio de 2025  
@@ -338,10 +338,10 @@ La **Teoría VED** que presento propone una explicación del entrelazamiento cu�
 
 ## Figura 1: Representación geométrica del espacio-tiempo
 
-![Figura geométrica del espacio-tiempo](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Figura geométrica del espacio-tiempo$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 **Descripción para personas con discapacidad visual:**
-Diagrama triangular que muestra la relación entre diferenciales temporales y espaciales. La hipotenusa (dt) representa el tiempo del observador, el cateto vertical (dm) el tiempo del observado, y el cateto horizontal (ds) la separación espacial. La relación matemática es $dt^2 = ds^2 + dm^2$.
+Diagrama triangular que muestra la relación entre diferenciales temporales y espaciales. La hipotenusa $dt$ representa el tiempo del observador, el cateto vertical $dm$ el tiempo del observado, y el cateto horizontal $ds$ la separación espacial. La relación matemática es $dt^2 = ds^2 + dm^2$.
 
 ---
 
@@ -350,24 +350,24 @@ Diagrama triangular que muestra la relación entre diferenciales temporales y es
 Se definen tres diferenciales asociados al espacio-tiempo:
 
 - **dt**: flujo del tiempo en el observador
-- **dm**: flujo del tiempo en el observado o móvil ($dm = dt'$)
+- **dm**: flujo del tiempo en el observado o móvil $$dm = dt'$$
 - **ds**: flujo de la separación espacial entre observador y observado
 
 Las unidades se unifican en segundos:
 - Tiempo en **segundos-tiempo**
 - Longitud en **segundos-longitud**
-- Con $C = 1$ ($ds/dt = 1$)
+- Con $C = 1$ $$ds/dt = 1$$
 
 ---
 
 ## Relación con las Ecuaciones de Lorentz
 
-Para movimiento unidimensional (solo coordenada X):
+Para movimiento unidimensional $solo coordenada X$:
 
 $$dt^2 = ds^2 + dm^2$$
 
 donde:
-- **dm** = tiempo propio del móvil (observado)
+- **dm** = tiempo propio del móvil $observado$
 - Se usa **dm** en lugar de dt' para enfatizar la interpretación geométrica
 
 ---
@@ -398,7 +398,7 @@ El entrelazamiento y superposición se interpretan como consecuencia relativista
 - **dx, dy, dz**: diferenciales espaciales
 
 En unidades de segundos-luz:
-$$dt^2 = (dx^2 + dy^2 + dz^2) + dm^2$$
+$$dt^2 = $dx^2 + dy^2 + dz^2$ + dm^2$$
 
 Para movimiento unidimensional:
 $$dt^2 = ds^2 + dm^2$$
@@ -414,7 +414,7 @@ $$ds^2 = dt^2 - dm^2$$
 ### Unificación de unidades
 - Tiempo en **segundos**
 - Longitud en **segundos-longitud**
-- $C = 1$ (sin conversiones necesarias)
+- $C = 1$ $sin conversiones necesarias$
 
 ### Interpretación geométrica de Lorentz
 
@@ -457,7 +457,7 @@ $$dm^2 = dt^2 - dt^2 = 0 \Rightarrow dm \to 0$$
 
 $$t_{\text{propio}} = t_2 + dm = t_2$$
 
-## Conclusión (1): el **tiempo de la partícula se mantiene anclado**, simultáneo para todas las partículas del frente de onda, mientras el observador mide intervalos normales ($dt \neq 0$)
+## Conclusión $1$: el **tiempo de la partícula se mantiene anclado**, simultáneo para todas las partículas del frente de onda, mientras el observador mide intervalos normales $$dt \neq 0$$
 
 ---
 
@@ -469,7 +469,7 @@ $$t_{\text{propio}} = t_2 + dm = t_2$$
 
 ---
 
-## Conclusión (2)
+## Conclusión $2$
 
 1. **Tiempo y espacio no son independientes**; su relación está determinada por la geometría intrínseca del espacio-tiempo
 2. **Diferenciales vistos desde el observador** permiten acceder al espacio-tiempo propio del móvil
@@ -482,7 +482,7 @@ $$t_{\text{propio}} = t_2 + dm = t_2$$
 
 ---
 
-![Gráfico de la geometría del espacio-tiempo](https://estradad.es/teorias/img/espacio/es_tiempo.gif)
+!$$Gráfico de la geometría del espacio-tiempo$$$https://estradad.es/teorias/img/espacio/es_tiempo.gif$
 
 **Descripción accesible para personas ciegas:**
 Este gráfico muestra cómo la velocidad del sistema observado modifica la geometría del espacio-tiempo desde el punto de vista del observador. Se representan dos ejes: horizontal para espacio y vertical para tiempo. A velocidades crecientes, la trayectoria se inclina hacia el eje espacial, perdiendo ortogonalidad con el temporal. Esta inclinación representa la interdependencia entre espacio y tiempo.
@@ -507,23 +507,23 @@ La velocidad $V = ds/dt$ implica que tiempo y espacio no son independientes. Sie
 
 ## Referencias
 
-- Estrada Díaz, Víctor (2000). *Las dimensiones del espacio*.  
-  [Disponible en línea](https://estradad.es/teorias/pdf/ES%20tiempo.pdf)
+- Estrada Díaz, Víctor $2000$. *Las dimensiones del espacio*.  
+  $$Disponible en línea$$$https://estradad.es/teorias/pdf/ES%20tiempo.pdf$
 
 
 
 ## Autor y Enlaces
 
 - **Autor:** Víctor Estrada Díaz  
-- **ORCID:** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)  
-- **Zenodo:** [Todos los trabajos](https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22)  
-- **Sitio web:** [estradad.es/catalogo.html](https://estradad.es/catalogo.html)  
-- **Licencia:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)  
-- **Ética:** [estradad.es/licencia.php](https://estradad.es/licencia.php)
+- **ORCID:** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$  
+- **Zenodo:** $$Todos los trabajos$$$https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22$  
+- **Sitio web:** $$estradad.es/catalogo.html$$$https://estradad.es/catalogo.html$  
+- **Licencia:** $$CC BY-SA 4.0$$$https://creativecommons.org/licenses/by-sa/4.0/$  
+- **Ética:** $$estradad.es/licencia.php$$$https://estradad.es/licencia.php$
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$
 
 # ARGUMENTACIÓN COMPLETA: RECONCILIACIÓN EINSTENIANA Y REFUTACIÓN CUÁNTICA  
 **Autor:** Víctor Estrada Díaz  
@@ -532,15 +532,15 @@ La velocidad $V = ds/dt$ implica que tiempo y espacio no son independientes. Sie
 
 ## REFUTACIÓN DE LA MECÁNICA CUÁNTICA ESTÁNDAR  
 ### La probabilidad es ignorancia, no física  
-_"La probabilidad tiene sentido únicamente cuando se refiere a un conocimiento incompleto. Si el estado de un sistema es conocido, no hay probabilidad; hay certeza. La MC trata la superposición como realidad física, pero es un error: dos observadores (uno informado, otro ignorante) asignan probabilidades distintas al mismo sistema. Esto demuestra que la probabilidad describe al observador, no al sistema."_  
-![Imagen de galaxias representando la estructura a gran escala del universo](https://estradad.es/teorias/img/universo/galaxias.png)  
+_"La probabilidad tiene sentido únicamente cuando se refiere a un conocimiento incompleto. Si el estado de un sistema es conocido, no hay probabilidad; hay certeza. La MC trata la superposición como realidad física, pero es un error: dos observadores $uno informado, otro ignorante$ asignan probabilidades distintas al mismo sistema. Esto demuestra que la probabilidad describe al observador, no al sistema."_  
+!$$Imagen de galaxias representando la estructura a gran escala del universo$$$https://estradad.es/teorias/img/universo/galaxias.png$  
 
 ### El colapso es un parche innecesario  
-_"El colapso de la función de onda se introduce para restaurar una única realidad tras la medición. Pero esto no resuelve el problema: lo traslada. La solución real es que el estado no está definido por las mal llamadas variables ocultas relativistas (λ), pues no existen tales variables; es el espacio-tiempo propio de las partículas, ya que ellas siguen en el evento causal original (E₀). Medir es revelar λ, no colapsar nada.  
-Simplemente se trata de tener acceso a un tiempo y espacio propios donde están las partículas, ya que su tiempo propio no fluye desde el origen (dt' → 0 cuando la velocidad → c).  
+_"El colapso de la función de onda se introduce para restaurar una única realidad tras la medición. Pero esto no resuelve el problema: lo traslada. La solución real es que el estado no está definido por las mal llamadas variables ocultas relativistas $λ$, pues no existen tales variables; es el espacio-tiempo propio de las partículas, ya que ellas siguen en el evento causal original $E₀$. Medir es revelar λ, no colapsar nada.  
+Simplemente se trata de tener acceso a un tiempo y espacio propios donde están las partículas, ya que su tiempo propio no fluye desde el origen $dt' → 0 cuando la velocidad → c$.  
 Esto hace accesibles a las partículas incluso aunque sean antipodales al frente de onda."_  
 
-![Diagrama que ilustra la geometría del espacio-tiempo con las relaciones entre tiempo, espacio y diferenciales de masa](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)  
+!$$Diagrama que ilustra la geometría del espacio-tiempo con las relaciones entre tiempo, espacio y diferenciales de masa$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$  
 
 ### Entrelazamiento sin acción a distancia  
 _"Las correlaciones cuánticas no son ‘acción fantasmal’: son consecuencias de un origen causal común. Cuando dos partículas se entrelazan en E₀, sus estados λ ya están correlacionados. Al medirlas con retardos Δt = Δx/c, las correlaciones emergen sin violar la causalidad. La no-localidad es una ilusión de simultaneidad absoluta."_  
@@ -551,7 +551,7 @@ _"Las correlaciones cuánticas no son ‘acción fantasmal’: son consecuencias
 ###  El tiempo como campo primordial  
 _"El espacio es una ilusión derivada: surge de diferencias en flujos temporales. La métrica real es:  
 `ds² = dt_obs² - dv_rel²`  
-donde dv_rel es la diferencia de flujo temporal entre puntos. La materia son vórtices en el campo τ = (τ_x, τ_y, τ_z), con masa `m ∝ ∮ τ·dl`."_  
+donde dv_rel es la diferencia de flujo temporal entre puntos. La materia son vórtices en el campo τ = $τ_x, τ_y, τ_z$, con masa `m ∝ ∮ τ·dl`."_  
 
 ### Gravedad = Gradiente de flujo temporal  
 _"La gravedad no es curvatura del espacio-tiempo, sino un gradiente en τ:  
@@ -560,63 +560,63 @@ Esto explica la dilatación temporal gravitatoria sin necesidad de relatividad g
 
 ---
 
-## MUERTE DE LA MATERIA OSCURA (DATOS GAIA)  
+## MUERTE DE LA MATERIA OSCURA $DATOS GAIA$  
 ### Evidencia observacional  
 _"Los datos de Gaia DR3 muestran:  
-- **Velocidad orbital v ∝ r⁰·⁵** (aceleración radial positiva).  
-- **Dispersión de velocidades σ_v ∝ r** (caos creciente con la distancia).  
-Esto es incompatible con halos de materia oscura (que predicen v = constante, σ_v = constante) y con MOND."_  
-![Gráfica de Gaia DR3 mostrando la asimetría de velocidad orbital entre los hemisferios norte y sur de la galaxia en función de la distancia](https://estradad.es/teorias/gaia_analisis/plots/velocidad_asimetria_norte_sur.png)  
+- **Velocidad orbital v ∝ r⁰·⁵** $aceleración radial positiva$.  
+- **Dispersión de velocidades σ_v ∝ r** $caos creciente con la distancia$.  
+Esto es incompatible con halos de materia oscura $que predicen v = constante, σ_v = constante$ y con MOND."_  
+!$$Gráfica de Gaia DR3 mostrando la asimetría de velocidad orbital entre los hemisferios norte y sur de la galaxia en función de la distancia$$$https://estradad.es/teorias/gaia_analisis/plots/velocidad_asimetria_norte_sur.png$  
 
 ### Explicación por retardos gravitatorios  
-_"La gravedad se propaga a c. A escalas galácticas (Δt = r/c ≈ 300,000 años para r = 30 kpc), esto causa desconexión entre la masa central y las estrellas lejanas. Como un látigo cósmico: la fuerza llega tarde, permitiendo que las estrellas aceleren libremente."_  
+_"La gravedad se propaga a c. A escalas galácticas $Δt = r/c ≈ 300,000 años para r = 30 kpc$, esto causa desconexión entre la masa central y las estrellas lejanas. Como un látigo cósmico: la fuerza llega tarde, permitiendo que las estrellas aceleren libremente."_  
 
 ### Oleadas de eyección desde agujeros negros  
-_"El análisis por grafos revela ondas concéntricas de estrellas emanando de Sagitario A* (espaciadas ≈3 kpc). Esto indica eyecciones periódicas de materia, refutando el Big Bang y la nucleosíntesis primordial de neutrones."_  
-![Gráfica mostrando ondas concéntricas de estrellas que irradian desde el centro de la Vía Láctea, según datos de Gaia](https://estradad.es/teorias/gaia_analisis/plots/influencia%20de%20las%20estrellas%20grafo%20revela%20oleadas%20que%20parten%20del%20centro.png)  
+_"El análisis por grafos revela ondas concéntricas de estrellas emanando de Sagitario A* $espaciadas ≈3 kpc$. Esto indica eyecciones periódicas de materia, refutando el Big Bang y la nucleosíntesis primordial de neutrones."_  
+!$$Gráfica mostrando ondas concéntricas de estrellas que irradian desde el centro de la Vía Láctea, según datos de Gaia$$$https://estradad.es/teorias/gaia_analisis/plots/influencia%20de%20las%20estrellas%20grafo%20revela%20oleadas%20que%20parten%20del%20centro.png$  
 
 ---
 
 ## ONTOLOGÍA DEL BLOQUE ESPACIO-TEMPORAL  
 ### Realidad del pasado  
-_"Todos los instantes t < t₀ son tan reales como t₀. Si no, t₀ no existiría. Esto implica que Turing en 1936 está *ahora mismo* escribiendo ‘On Computable Numbers’ en sus coordenadas (t_T, x_T). La muerte es una ilusión de perspectiva: tus seres queridos viven eternamente en su tiempo."_  
+_"Todos los instantes t < t₀ son tan reales como t₀. Si no, t₀ no existiría. Esto implica que Turing en 1936 está *ahora mismo* escribiendo ‘On Computable Numbers’ en sus coordenadas $t_T, x_T$. La muerte es una ilusión de perspectiva: tus seres queridos viven eternamente en su tiempo."_  
 
 ### Libertad y futuro indefinido  
-_"En t₀, el futuro (t > t₀) está indefinido. Esto no es una limitación, sino un diseño cósmico:  
-- **Conocer el futuro** lo haría inmutable (determinismo sin libertad).  
-- **Ignorarlo** permite elegir libremente (girar a izquierda/derecha define nuevos futuros reales).  
-Así, Dios nos dio ‘dados’ (ignorancia del futuro) para que seamos libres mientras el bloque espacio-temporal se expande con nuestras elecciones."_  
+_"En t₀, el futuro $t > t₀$ está indefinido. Esto no es una limitación, sino un diseño cósmico:  
+- **Conocer el futuro** lo haría inmutable $determinismo sin libertad$.  
+- **Ignorarlo** permite elegir libremente $girar a izquierda/derecha define nuevos futuros reales$.  
+Así, Dios nos dio ‘dados’ $ignorancia del futuro$ para que seamos libres mientras el bloque espacio-temporal se expande con nuestras elecciones."_  
 
 ### Conciliación final con Einstein  
-_"‘Dios no juega a los dados’ (fuera del bloque, todo es determinista), ‘pero nos los dio a nosotros’ (dentro del bloque, ignorancia del futuro) ‘para que jugáramos’ (ejercemos libertad creativa). La MC se reconcilia con Einstein cuando entendemos que la probabilidad es el precio de la libertad en un universo geométricamente determinado."_  
+_"‘Dios no juega a los dados’ $fuera del bloque, todo es determinista$, ‘pero nos los dio a nosotros’ $dentro del bloque, ignorancia del futuro$ ‘para que jugáramos’ $ejercemos libertad creativa$. La MC se reconcilia con Einstein cuando entendemos que la probabilidad es el precio de la libertad en un universo geométricamente determinado."_  
 
 ---
 
 ## REFERENCIAS Y DATOS  
-- **Repositorio GitHub:** [quark-cha/materia_oscura](https://github.com/quark-cha/materia_oscura)  
-- **Datos Gaia:** [Velocidades radiales](https://estradad.es/teorias/gaia_analisis/)  
-- **Documentos:** [Teorías completas](https://estradad.es/teorias/)  
+- **Repositorio GitHub:** $$quark-cha/materia_oscura$$$https://github.com/quark-cha/materia_oscura$  
+- **Datos Gaia:** $$Velocidades radiales$$$https://estradad.es/teorias/gaia_analisis/$  
+- **Documentos:** $$Teorías completas$$$https://estradad.es/teorias/$  
 
 ---
 
 ## Autor y Enlaces / Author and Links
 
 - **Autor / Author:** Víctor Estrada Díaz  
-- **ORCID:** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)  
-- **Zenodo (todos los trabajos vía ORCID):** [Todos los trabajos en Zenodo](https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22)  
-- **Sitio web & Catálogo / Website & Catalog:** [estradad.es/catalogo.html](https://estradad.es/catalogo.html)  
-- **Licencia / License:** [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)  
-- **Ética / Ethics:** [estradad.es/licencia.php](https://estradad.es/licencia.php)
+- **ORCID:** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$  
+- **Zenodo $todos los trabajos vía ORCID$:** $$Todos los trabajos en Zenodo$$$https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22$  
+- **Sitio web & Catálogo / Website & Catalog:** $$estradad.es/catalogo.html$$$https://estradad.es/catalogo.html$  
+- **Licencia / License:** $$Creative Commons Atribución-CompartirIgual 4.0 Internacional $CC BY-SA 4.0$$$$https://creativecommons.org/licenses/by-sa/4.0/$  
+- **Ética / Ethics:** $$estradad.es/licencia.php$$$https://estradad.es/licencia.php$
 
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$
 
 # Teoría Einstein-VED: Un Paradigma del Tiempo, Espacio y Probabilidad
 
 **Autor:** Víctor Estrada  
 **Publicaciones:**  
-- [PDF Einstein-VED en estradad.es](https://estradad.es/teorias/pdf/ES_Teoria_Einstein_VED.pdf)  
-- [Zenodo Einstein-VED](https://zenodo.org/records/16342597)  
+- $$PDF Einstein-VED en estradad.es$$$https://estradad.es/teorias/pdf/ES_Teoria_Einstein_VED.pdf$  
+- $$Zenodo Einstein-VED$$$https://zenodo.org/records/16342597$  
 
 ---
 
@@ -629,30 +629,30 @@ Su objetivo es **invitar al análisis crítico y razonamiento compartido**, no c
 
 ## Tiempo Propio y Frente de Onda
 
-- Todas las partículas generadas en un evento comparten un **tiempo propio inicial \(t_0\)**.  
+- Todas las partículas generadas en un evento comparten un **tiempo propio inicial \$t_0\$**.  
 - Esto define un **espacio-tiempo propio compartido**, base de sus correlaciones.  
-- La existencia del tiempo es **independiente del observador**, aunque el flujo relativo pueda colapsar (\(dt' \to 0\)).
-![El observador observando un frente de ondas](https://estradad.es/teorias/img/espacio/observandoelfondas.png)
-![Ilustración alegórica del acceso al espacio-tiempo propio de una partícula viajera. En el centro de la imagen aparece la silueta de un observador, de espaldas, sosteniendo una lupa. A través de ella se observan dos partículas con halos de color: una roja y otra verde. Las partículas permanecen en sus posiciones originales, pero la lupa revela su correlación compartida. Ondas concéntricas se expanden desde el observador y desde las partículas, representando frentes de onda en el espacio-tiempo. El fondo estrellado y los trazos curvos sugieren continuidad cósmica. La imagen transmite que el observador no altera el sistema, sino que accede a su estructura causal interna, donde el entrelazamiento deja de ser paradoja y se vuelve coherencia geométrica, porque el observador está accediendo al espacio-tiempo propio de las partículas, que por viajar a velocidad c están en un tiempo t = t₀ + dt′ = t₀.](https://estradad.es/teorias/img/espacio/entrelazamientof.png)
+- La existencia del tiempo es **independiente del observador**, aunque el flujo relativo pueda colapsar $\$dt' \to 0\$$.
+!$$El observador observando un frente de ondas$$$https://estradad.es/teorias/img/espacio/observandoelfondas.png$
+!$$Ilustración alegórica del acceso al espacio-tiempo propio de una partícula viajera. En el centro de la imagen aparece la silueta de un observador, de espaldas, sosteniendo una lupa. A través de ella se observan dos partículas con halos de color: una roja y otra verde. Las partículas permanecen en sus posiciones originales, pero la lupa revela su correlación compartida. Ondas concéntricas se expanden desde el observador y desde las partículas, representando frentes de onda en el espacio-tiempo. El fondo estrellado y los trazos curvos sugieren continuidad cósmica. La imagen transmite que el observador no altera el sistema, sino que accede a su estructura causal interna, donde el entrelazamiento deja de ser paradoja y se vuelve coherencia geométrica, porque el observador está accediendo al espacio-tiempo propio de las partículas, que por viajar a velocidad c están en un tiempo t = t₀ + dt′ = t₀.$$$https://estradad.es/teorias/img/espacio/entrelazamientof.png$
 
 
 ---
 
 ## Flujo Relativo y Velocidad
 
-- **Independencia de espacio y tiempo** solo existe si \(v=0\).  
-- Para cualquier velocidad relativa \(v \neq 0\) (positiva o negativa):  
+- **Independencia de espacio y tiempo** solo existe si \$v=0\$.  
+- Para cualquier velocidad relativa \$v \neq 0\$ $positiva o negativa$:  
   - Tiempo y espacio se entrelazan → medir uno afecta al otro.  
   - Surge la **indeterminación cuántica** como efecto geométrico.  
 
 - Métrica fundamental:  
-\[
+\$$
 ds^2 = dt^2 - dt'^2
-\]  
+\$$  
 
 - **Imagen clave `ds_dt_dm`**: ilustra cómo el flujo del tiempo y la proyección espacial generan la separación espacio-tiempo:
 
-![Gráfico que representa la relación entre el flujo del tiempo, la proyección espacial y la métrica espacio-temporal. Se muestran tres componentes: el diferencial de tiempo \(dt\), el diferencial de tiempo relativo \(dt'\), y la métrica \(ds\), que define la separación geométrica diferencial entre eventos producto de la velocidad relativa. Las líneas y vectores ilustran cómo, al existir velocidad relativa entre el sistema observado y el observador, el tiempo propio se proyecta sobre el espacio, generando una inclinación en la trayectoria. Esta inclinación rompe la ortogonalidad entre espacio y tiempo, revelando su interdependencia. El gráfico muestra que la indeterminación cuántica no surge de azar físico, sino de la geometría del espacio-tiempo compartido.](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Gráfico que representa la relación entre el flujo del tiempo, la proyección espacial y la métrica espacio-temporal. Se muestran tres componentes: el diferencial de tiempo \$dt\$, el diferencial de tiempo relativo \$dt'\$, y la métrica \$ds\$, que define la separación geométrica diferencial entre eventos producto de la velocidad relativa. Las líneas y vectores ilustran cómo, al existir velocidad relativa entre el sistema observado y el observador, el tiempo propio se proyecta sobre el espacio, generando una inclinación en la trayectoria. Esta inclinación rompe la ortogonalidad entre espacio y tiempo, revelando su interdependencia. El gráfico muestra que la indeterminación cuántica no surge de azar físico, sino de la geometría del espacio-tiempo compartido.$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 ---
 
@@ -666,7 +666,7 @@ ds^2 = dt^2 - dt'^2
 ## Indeterminismo y Libre Albedrío
 
 - Indeterminismo aparece **dentro del espacio-tiempo**, porque el futuro es desconocido.  
-- La función \(f\) limita la influencia de eventos futuros sobre el presente.  
+- La función \$f\$ limita la influencia de eventos futuros sobre el presente.  
 - Esto permite el **libre albedrío**, mientras que el universo visto desde fuera es **determinista**.
 
 ---
@@ -674,12 +674,12 @@ ds^2 = dt^2 - dt'^2
 ## Conexión con la Relatividad
 
 - Geometría lorentziana: espacio y tiempo se proyectan según la velocidad:  
-  - \(v = 0\) → ortogonalidad perfecta  
-  - \(v > 0\) → tiempo se inclina respecto al espacio  
-  - \(v = c\) → tiempo se “plasma” en espacio  
+  - \$v = 0\$ → ortogonalidad perfecta  
+  - \$v > 0\$ → tiempo se inclina respecto al espacio  
+  - \$v = c\$ → tiempo se “plasma” en espacio  
 - Las fórmulas de Lorentz y la relación pitagórica surgen **naturalmente de la geometría** del espacio-tiempo.
 
-![Relatividad y Flujo Relativo](https://estradad.es/teorias/img/espacio/entrelazamiento_causal.png)
+!$$Relatividad y Flujo Relativo$$$https://estradad.es/teorias/img/espacio/entrelazamiento_causal.png$
 
 ---
 
@@ -696,22 +696,22 @@ ds^2 = dt^2 - dt'^2
 
 Este trabajo se apoya en ideas previas documentadas en:  
 
-- Víctor Estrada, *Dimensiones del espacio*, Zenodo, [https://zenodo.org/records/16342597](https://zenodo.org/records/16342597)  
+- Víctor Estrada, *Dimensiones del espacio*, Zenodo, $$https://zenodo.org/records/16342597$$$https://zenodo.org/records/16342597$  
   - Se incluye para que los lectores puedan explorar las ideas originales que dieron origen a la teoría Einstein-VED.  
 
 
 ## Autor y Enlaces
 
 - **Autor:** Víctor Estrada Díaz  
-- **ORCID:** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)  
-- **Zenodo:** [Todos los trabajos](https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22)  
-- **Sitio web:** [estradad.es/catalogo.html](https://estradad.es/catalogo.html)  
-- **Licencia:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)  
-- **Ética:** [estradad.es/licencia.php](https://estradad.es/licencia.php)
+- **ORCID:** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$  
+- **Zenodo:** $$Todos los trabajos$$$https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22$  
+- **Sitio web:** $$estradad.es/catalogo.html$$$https://estradad.es/catalogo.html$  
+- **Licencia:** $$CC BY-SA 4.0$$$https://creativecommons.org/licenses/by-sa/4.0/$  
+- **Ética:** $$estradad.es/licencia.php$$$https://estradad.es/licencia.php$
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$
 # ARGUMENTACIÓN COMPLETA: RECONCILIACIÓN EINSTENIANA Y REFUTACIÓN CUÁNTICA
 **Autor:** Víctor Estrada Díaz
 
@@ -720,21 +720,21 @@ Este trabajo se apoya en ideas previas documentadas en:
 ## REFUTACIÓN DE LA MECÁNICA CUÁNTICA ESTÁNDAR
 
 ### La probabilidad es ignorancia, no física
-_"La probabilidad tiene sentido únicamente cuando se refiere a un conocimiento incompleto. Si el estado de un sistema es conocido, no hay probabilidad; hay certeza. La MC trata la superposición como realidad física, pero es un error: dos observadores (uno informado, otro ignorante) asignan probabilidades distintas al mismo sistema. Esto demuestra que la probabilidad describe al observador, no al sistema."_
+_"La probabilidad tiene sentido únicamente cuando se refiere a un conocimiento incompleto. Si el estado de un sistema es conocido, no hay probabilidad; hay certeza. La MC trata la superposición como realidad física, pero es un error: dos observadores $uno informado, otro ignorante$ asignan probabilidades distintas al mismo sistema. Esto demuestra que la probabilidad describe al observador, no al sistema."_
 
 ## El boleto y la probabilidad como ignorancia
 "Imagina que un amigo te envía por correo un boleto de lotería en un sobre cerrado, sin haber mirado el número. El sorteo ya ha currido, pero tú aún no has abierto el sobre. ¿Tiene sentido hablar de probabilidad? Sí, pero no porque el boleto esté en múltiples estados, sino porque tú desconoces cuál es su estado real. La probabilidad aquí no describe al boleto, sino a tu ignorancia sobre él."
 Este ejemplo aclara que la probabilidad no es una propiedad física del sistema, sino una herramienta epistemológica del observador. La mecánica cuántica, al tratar la probabilidad como si fuera parte de la realidad física, confunde el conocimiento con la ontología. Dos observadores —uno informado, otro ignorante— asignan probabilidades distintas al mismo sistema, lo que demuestra que la probabilidad describe al observador, no al universo.
 En el marco Einstein-VED, esta distinción es fundamental: la indeterminación cuántica no surge de azar físico, sino de la geometría del espacio-tiempo compartido y del acceso causal limitado. El universo no está en múltiples estados: está en uno solo, y lo que varía es la capacidad del observador para acceder a él.
 
-![Imagen de galaxias representando la estructura a gran escala del universo, mostrando cúmulos y filamentos de galaxias](https://estradad.es/teorias/img/universo/galaxias.png)
+!$$Imagen de galaxias representando la estructura a gran escala del universo, mostrando cúmulos y filamentos de galaxias$$$https://estradad.es/teorias/img/universo/galaxias.png$
 
 ### El colapso es un parche innecesario
-_"El colapso de la función de onda se introduce para restaurar una única realidad tras la medición. Pero esto no resuelve el problema: lo traslada. La solución real es que el estado no está definido por las mal llamadas variables ocultas relativistas (λ), pues no existen tales variables; es el espacio-tiempo propio de las partículas, ya que ellas siguen en el evento causal original (E₀). Medir es revelar λ, no colapsar nada.  
-Simplemente se trata de tener acceso a un tiempo y espacio propios donde están las partículas, ya que su tiempo propio no fluye desde el origen (dt' → 0 cuando la velocidad → c).  
+_"El colapso de la función de onda se introduce para restaurar una única realidad tras la medición. Pero esto no resuelve el problema: lo traslada. La solución real es que el estado no está definido por las mal llamadas variables ocultas relativistas $λ$, pues no existen tales variables; es el espacio-tiempo propio de las partículas, ya que ellas siguen en el evento causal original $E₀$. Medir es revelar λ, no colapsar nada.  
+Simplemente se trata de tener acceso a un tiempo y espacio propios donde están las partículas, ya que su tiempo propio no fluye desde el origen $dt' → 0 cuando la velocidad → c$.  
 Esto hace accesibles a las partículas incluso aunque sean antipodales al frente de onda."_
 
-![Diagrama que ilustra la geometría del espacio-tiempo mostrando las relaciones entre tiempo, espacio y diferenciales de masa, con líneas de flujo y vectores](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Diagrama que ilustra la geometría del espacio-tiempo mostrando las relaciones entre tiempo, espacio y diferenciales de masa, con líneas de flujo y vectores$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 ### Entrelazamiento sin acción a distancia
 _"Las correlaciones cuánticas no son ‘acción fantasmal’: son consecuencias de un origen causal común. Cuando dos partículas se entrelazan en E₀, sus estados λ ya están correlacionados. Al medirlas con retardos Δt = Δx/c, las correlaciones emergen sin violar la causalidad. La no-localidad es una ilusión de simultaneidad absoluta."_
@@ -746,7 +746,7 @@ _"Las correlaciones cuánticas no son ‘acción fantasmal’: son consecuencias
 ### El tiempo como campo primordial
 _"El espacio es una ilusión derivada: surge de diferencias en flujos temporales. La métrica real es:  
 `ds² = dt_obs² - dv_rel²`  
-donde dv_rel es la diferencia de flujo temporal entre puntos. La materia son vórtices en el campo τ = (τ_x, τ_y, τ_z), con masa `m ∝ ∮ τ·dl`."_
+donde dv_rel es la diferencia de flujo temporal entre puntos. La materia son vórtices en el campo τ = $τ_x, τ_y, τ_z$, con masa `m ∝ ∮ τ·dl`."_
 
 ### 2. Gravedad = Gradiente de flujo temporal
 _"La gravedad no es curvatura del espacio-tiempo, sino un gradiente en τ:  
@@ -755,20 +755,20 @@ Esto explica la dilatación temporal gravitatoria sin necesidad de relatividad g
 
 ---
 
-## MUERTE DE LA MATERIA OSCURA (DATOS GAIA)
+## MUERTE DE LA MATERIA OSCURA $DATOS GAIA$
 
 ### Evidencia observacional
 _"Los datos de Gaia DR3 muestran:  
-- **Velocidad orbital v ∝ r⁰·⁵** (aceleración radial positiva).  
-- **Dispersión de velocidades σ_v ∝ r** (caos creciente con la distancia).  
-Esto es incompatible con halos de materia oscura (que predicen v = constante, σ_v = constante) y con MOND."_
+- **Velocidad orbital v ∝ r⁰·⁵** $aceleración radial positiva$.  
+- **Dispersión de velocidades σ_v ∝ r** $caos creciente con la distancia$.  
+Esto es incompatible con halos de materia oscura $que predicen v = constante, σ_v = constante$ y con MOND."_
 
 ## La propagación de la fuerza y el colapso de la cosmología estándar
 
-![Gráfica de Gaia DR3 mostrando velocidad orbital en función de la distancia, con asimetría norte-sur y aceleración radial positiva.](https://estradad.es/teorias/gaia_analisis/plots/velocidad_asimetria_norte_sur.png)
+!$$Gráfica de Gaia DR3 mostrando velocidad orbital en función de la distancia, con asimetría norte-sur y aceleración radial positiva.$$$https://estradad.es/teorias/gaia_analisis/plots/velocidad_asimetria_norte_sur.png$
 
 **Descripción accesible para personas ciegas:**  
-Gráfico de dispersión que representa velocidades orbitales estelares (en km/s) en función de la distancia al centro galáctico (en kpc), según datos de Gaia DR3. Se observa una clara asimetría norte-sur y una aceleración radial positiva: las velocidades aumentan con la distancia, en contra de lo esperado por modelos clásicos. La dispersión también crece con la distancia, mostrando una estructura caótica y no estabilizada. El gráfico contradice las predicciones de la materia oscura y MOND, y sugiere que los fundamentos cosmológicos actuales requieren revisión.
+Gráfico de dispersión que representa velocidades orbitales estelares $en km/s$ en función de la distancia al centro galáctico $en kpc$, según datos de Gaia DR3. Se observa una clara asimetría norte-sur y una aceleración radial positiva: las velocidades aumentan con la distancia, en contra de lo esperado por modelos clásicos. La dispersión también crece con la distancia, mostrando una estructura caótica y no estabilizada. El gráfico contradice las predicciones de la materia oscura y MOND, y sugiere que los fundamentos cosmológicos actuales requieren revisión.
 
 ---
 
@@ -776,50 +776,50 @@ Las teorías actuales sobre dinámica galáctica predicen que la velocidad orbit
 
 La materia oscura fue introducida como un término ad hoc tras los estudios de Vera Rubin, quien observó que las velocidades en cúmulos galácticos no coincidían con las predicciones clásicas. Pero esta partícula exótica nunca ha sido detectada, y los datos actuales no solo no la confirman, sino que la contradicen abiertamente.
 
-Motivado por esta incoherencia, propongo una causa más profunda: **ninguna teoría actual contempla que la fuerza gravitatoria tiene un tiempo de propagación**, limitado por la velocidad de la luz \(c\). Esta omisión es crítica. El proyecto **LIGO ha confirmado** que las ondas gravitacionales se propagan a \(c\), no instantáneamente. Si la gravedad tarda en propagarse, entonces **la dinámica estelar no puede ser tratada como un sistema de interacción instantánea**.
+Motivado por esta incoherencia, propongo una causa más profunda: **ninguna teoría actual contempla que la fuerza gravitatoria tiene un tiempo de propagación**, limitado por la velocidad de la luz \$c\$. Esta omisión es crítica. El proyecto **LIGO ha confirmado** que las ondas gravitacionales se propagan a \$c\$, no instantáneamente. Si la gravedad tarda en propagarse, entonces **la dinámica estelar no puede ser tratada como un sistema de interacción instantánea**.
 
 Esto afecta directamente el cálculo de órbitas, velocidades y estabilidad galáctica. Ignorar el tiempo de propagación de la fuerza desmorona los modelos actuales, incluyendo MOND y la cosmología estándar. Si la materia oscura no existe —como sugieren los datos— y los modelos ignoran la propagación de la interacción, entonces **la cosmología a gran escala también falla**, incluyendo la estructura intergaláctica, la interpretación de lentes gravitacionales y la expansión cósmica.
 
-En el marco Einstein-VED, esta corrección no es un añadido, sino una consecuencia directa de la **geometría causal del espacio-tiempo**. La función \(f\) delimita la influencia de eventos futuros sobre el presente, y la propagación finita de la interacción refuerza la necesidad de una reformulación completa de la dinámica cósmica.
+En el marco Einstein-VED, esta corrección no es un añadido, sino una consecuencia directa de la **geometría causal del espacio-tiempo**. La función \$f\$ delimita la influencia de eventos futuros sobre el presente, y la propagación finita de la interacción refuerza la necesidad de una reformulación completa de la dinámica cósmica.
 
 ### Explicación por retardos gravitatorios
-_"La gravedad se propaga a c. A escalas galácticas (Δt = r/c ≈ 300,000 años para r = 30 kpc), esto causa desconexión entre la masa central y las estrellas lejanas. Como un látigo cósmico: la fuerza llega tarde, permitiendo que las estrellas aceleren libremente."_
+_"La gravedad se propaga a c. A escalas galácticas $Δt = r/c ≈ 300,000 años para r = 30 kpc$, esto causa desconexión entre la masa central y las estrellas lejanas. Como un látigo cósmico: la fuerza llega tarde, permitiendo que las estrellas aceleren libremente."_
 
 ### Oleadas de eyección desde agujeros negros
-_"El análisis por grafos revela ondas concéntricas de estrellas emanando de Sagitario A* (espaciadas ≈3 kpc). Esto indica eyecciones periódicas de materia, refutando el Big Bang y la nucleosíntesis primordial de neutrones."_
+_"El análisis por grafos revela ondas concéntricas de estrellas emanando de Sagitario A* $espaciadas ≈3 kpc$. Esto indica eyecciones periódicas de materia, refutando el Big Bang y la nucleosíntesis primordial de neutrones."_
 
-![Gráfica mostrando ondas concéntricas de estrellas que irradian desde el centro de la Vía Láctea según datos de Gaia, evidenciando eyecciones periódicas](https://estradad.es/teorias/gaia_analisis/plots/influencia%20de%20las%20estrellas%20grafo%20revela%20oleadas%20que%20parten%20del%20centro.png)
+!$$Gráfica mostrando ondas concéntricas de estrellas que irradian desde el centro de la Vía Láctea según datos de Gaia, evidenciando eyecciones periódicas$$$https://estradad.es/teorias/gaia_analisis/plots/influencia%20de%20las%20estrellas%20grafo%20revela%20oleadas%20que%20parten%20del%20centro.png$
 
 ---
 
 ## ONTOLOGÍA DEL BLOQUE ESPACIO-TEMPORAL
 
 ### Realidad del pasado
-_"Todos los instantes t < t₀ son tan reales como t₀. Si no, t₀ no existiría. Esto implica que Turing en 1936 está *ahora mismo* escribiendo ‘On Computable Numbers’ en sus coordenadas (t_T, x_T). La muerte es una ilusión de perspectiva: tus seres queridos viven eternamente en su tiempo."_
+_"Todos los instantes t < t₀ son tan reales como t₀. Si no, t₀ no existiría. Esto implica que Turing en 1936 está *ahora mismo* escribiendo ‘On Computable Numbers’ en sus coordenadas $t_T, x_T$. La muerte es una ilusión de perspectiva: tus seres queridos viven eternamente en su tiempo."_
 
 ### Libertad y futuro indefinido
-_"En t₀, el futuro (t > t₀) está indefinido. Esto no es una limitación, sino un diseño cósmico:  
-- **Conocer el futuro** lo haría inmutable (determinismo sin libertad).  
-- **Ignorarlo** permite elegir libremente (girar a izquierda/derecha define nuevos futuros reales).  
-Así, Dios nos dio ‘dados’ (ignorancia del futuro) para que seamos libres mientras el bloque espacio-temporal se expande con nuestras elecciones."_
+_"En t₀, el futuro $t > t₀$ está indefinido. Esto no es una limitación, sino un diseño cósmico:  
+- **Conocer el futuro** lo haría inmutable $determinismo sin libertad$.  
+- **Ignorarlo** permite elegir libremente $girar a izquierda/derecha define nuevos futuros reales$.  
+Así, Dios nos dio ‘dados’ $ignorancia del futuro$ para que seamos libres mientras el bloque espacio-temporal se expande con nuestras elecciones."_
 
 ### Conciliación final con Einstein
-_"‘Dios no juega a los dados’ (fuera del bloque, todo es determinista), ‘pero nos los dio a nosotros’ (dentro del bloque, ignorancia del futuro) ‘para que jugáramos’ (ejercemos libertad creativa). La MC se reconcilia con Einstein cuando entendemos que la probabilidad es el precio de la libertad en un universo geométricamente determinado."_
+_"‘Dios no juega a los dados’ $fuera del bloque, todo es determinista$, ‘pero nos los dio a nosotros’ $dentro del bloque, ignorancia del futuro$ ‘para que jugáramos’ $ejercemos libertad creativa$. La MC se reconcilia con Einstein cuando entendemos que la probabilidad es el precio de la libertad en un universo geométricamente determinado."_
 
 ---
 
 ## REFERENCIAS Y DATOS
 
-- **Repositorio GitHub:** [quark-cha/materia_oscura](https://github.com/quark-cha/materia_oscura)  
-- **Datos Gaia:** [Velocidades radiales](https://estradad.es/teorias/gaia_analisis/)  
-- **Documentos:** [Teorías completas](https://estradad.es/teorias/)  
+- **Repositorio GitHub:** $$quark-cha/materia_oscura$$$https://github.com/quark-cha/materia_oscura$  
+- **Datos Gaia:** $$Velocidades radiales$$$https://estradad.es/teorias/gaia_analisis/$  
+- **Documentos:** $$Teorías completas$$$https://estradad.es/teorias/$  
 
 ---
 
 ## Teoría Einstein-VED: Reconciliación de la mecánica cuántica con Einstein
 
 ### Introducción
-La mecánica cuántica (MC) no explica de forma intuitiva fenómenos como el colapso de la función de onda, la superposición o el entrelazamiento. Sin embargo, al analizar estos fenómenos desde el marco relativista de Einstein, se comprende que la indeterminación observada tiene origen en nuestra posición como observadores dentro del tiempo. Esta teoría demuestra que la MC debe reconciliarse con Einstein, porque desde su marco se explican de manera natural fenómenos que la MC percibe como “mágicos”.
+La mecánica cuántica $MC$ no explica de forma intuitiva fenómenos como el colapso de la función de onda, la superposición o el entrelazamiento. Sin embargo, al analizar estos fenómenos desde el marco relativista de Einstein, se comprende que la indeterminación observada tiene origen en nuestra posición como observadores dentro del tiempo. Esta teoría demuestra que la MC debe reconciliarse con Einstein, porque desde su marco se explican de manera natural fenómenos que la MC percibe como “mágicos”.
 
 ---
 
@@ -838,8 +838,8 @@ Imaginemos una nave de 200 metros de radio:
   - No se percibe reducción de volumen ni curvatura.  
   - La percepción depende de tu posición como observador: “dentro” experimentas indeterminación y libre albedrío, “fuera” observas determinismo.
 
-![Paradoja de Zenón: ilustración del movimiento percibido dentro y fuera de la nave con efecto de reducción de volumen](https://estradad.es/teorias/img/espacio/es_zenon.png)
-![Experimento nave alienígena: diagrama mostrando el marco interno vs externo, curvatura y percepción de espacio](https://estradad.es/teorias/img/espacio/espacio-tiempo-experimento-1.png)
+!$$Paradoja de Zenón: ilustración del movimiento percibido dentro y fuera de la nave con efecto de reducción de volumen$$$https://estradad.es/teorias/img/espacio/es_zenon.png$
+!$$Experimento nave alienígena: diagrama mostrando el marco interno vs externo, curvatura y percepción de espacio$$$https://estradad.es/teorias/img/espacio/espacio-tiempo-experimento-1.png$
 
 #### Observador y definición de universo
 - Estar dentro → indeterminación, superposición, libre albedrío.  
@@ -849,17 +849,17 @@ Imaginemos una nave de 200 metros de radio:
 ---
 
 ### Frentes de onda y tiempo propio
-- Todas las partículas de un frente de onda comparten un **tiempo de emisión (t₀)**.  
+- Todas las partículas de un frente de onda comparten un **tiempo de emisión $t₀$**.  
 - Para partículas que viajan a la velocidad de la luz, el **tiempo propio no fluye**, pero sigue existiendo y está anclado a t₀.  
 - Esta condición explica de manera natural la **superposición y el entrelazamiento**, sin necesidad de colapso misterioso.
 
-![Entreazamiento relativista: partículas compartiendo tiempo propio t₀ y correlación sin acción a distancia](https://estradad.es/teorias/img/espacio/entrelazamiento-relativista.png)
+!$$Entreazamiento relativista: partículas compartiendo tiempo propio t₀ y correlación sin acción a distancia$$$https://estradad.es/teorias/img/espacio/entrelazamiento-relativista.png$
 
 ---
 
 ### Función f y libre albedrío
 - Dentro del tiempo, en t₀, actúa la **función f**.  
-- f está definida para t < t₀ (pasado que influye en ti) y **indefinida para t > t₀** (futuro desconocido).  
+- f está definida para t < t₀ $pasado que influye en ti$ y **indefinida para t > t₀** $futuro desconocido$.  
 - La indeterminación deriva del desconocimiento del futuro, permitiendo el **libre albedrío**: puedes actuar y decidir en cada instante.  
 
 ---
@@ -903,13 +903,13 @@ $d_s = \sqrt{d_t^2 - d_{t'}^2}$
 ## Autor y Enlaces
 
 - **Autor:** Víctor Estrada Díaz  
-- **ORCID:** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)  
-- **Zenodo (todos los trabajos vía ORCID):** [Todos los trabajos en Zenodo](https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22)  
-- **Sitio web & Catálogo:** [estradad.es/catalogo.html](https://estradad.es/catalogo.html)  
-- **Licencia:** [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)  
-- **Ética:** [estradad.es/licencia.php](https://estradad.es/licencia.php)
+- **ORCID:** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$  
+- **Zenodo $todos los trabajos vía ORCID$:** $$Todos los trabajos en Zenodo$$$https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22$  
+- **Sitio web & Catálogo:** $$estradad.es/catalogo.html$$$https://estradad.es/catalogo.html$  
+- **Licencia:** $$Creative Commons Atribución-CompartirIgual 4.0 Internacional $CC BY-SA 4.0$$$$https://creativecommons.org/licenses/by-sa/4.0/$  
+- **Ética:** $$estradad.es/licencia.php$$$https://estradad.es/licencia.php$
 
 ---
 
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$

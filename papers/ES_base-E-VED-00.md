@@ -6,12 +6,12 @@ Eso incluye conceptos basicos de algebra y teoria de conjuntos al alcance de cua
 
 Con esta base podrá entenderse mejor mi teoria Einstein-VED
 
-[La teoría que reconciliará la Mecánica Cuántica con la Relatividad de Einstein (PDF en español)](https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf)  
+$$La teoría que reconciliará la Mecánica Cuántica con la Relatividad de Einstein $PDF en español$$$$https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf$  
 
-- [Registro en Zenodo](https://zenodo.org/records/17203234)  
-- [ORCID](https://orcid.org/0000-0001-9942-1021)  
-- [Licencia](https://estradad.es/licencia.php)
-- [Web](https://estradad.es)
+- $$Registro en Zenodo$$$https://zenodo.org/records/17203234$  
+- $$ORCID$$$https://orcid.org/0000-0001-9942-1021$  
+- $$Licencia$$$https://estradad.es/licencia.php$
+- $$Web$$$https://estradad.es$
 
 Veo una conexión profunda entre las matemáticas y las leyes que definen la naturaleza.
 A través de la teoría de números podemos acotar y describir las reglas que rigen el universo.
@@ -69,8 +69,8 @@ que contiene un número n de partículas, con:
 
 
 
-De esta forma, el universo combina lo discreto (la materia, los números naturales)
-y lo continuo (el espacio-tiempo, los números reales).
+De esta forma, el universo combina lo discreto $la materia, los números naturales$
+y lo continuo $el espacio-tiempo, los números reales$.
 Ambos se relacionan a través de los conceptos de límite, diferencial y continuidad,
 que también se reflejan en las leyes de Lorentz y en la estructura de la física moderna.
 

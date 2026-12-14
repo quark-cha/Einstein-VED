@@ -4,10 +4,10 @@ Chercheur indépendant | Fondements de la Physique
 Courriel académique: quark-cha@estradad.es  
 ORCID: 0000-0001-9942-1021 Site web personnel: https://estradad.es/teorias  
 ©Víctor Estrada Díaz– 2023 Ce travail est sous licence Creative Commons  
-Attribution 4.0 International (CC BY 4.0).  
+Attribution 4.0 International $CC BY 4.0$.  
 
 # Réconciliation de la mécanique quantique avec la relativité d'Einstein
-« Ce travail part de la conviction qu'Einstein avait raison de remettre en question l'interprétation probabiliste de la mécanique quantique en tant que propriété fondamentale de la nature. En démontrant que les phénomènes quantiques peuvent être décrits par des variables relativistes et non cachées (λ) — où la probabilité n'est plus une entité physique, mais une mesure d'ignorance épistémique —, on élimine les contradictions avec la relativité restreinte.  
+« Ce travail part de la conviction qu'Einstein avait raison de remettre en question l'interprétation probabiliste de la mécanique quantique en tant que propriété fondamentale de la nature. En démontrant que les phénomènes quantiques peuvent être décrits par des variables relativistes et non cachées $λ$ — où la probabilité n'est plus une entité physique, mais une mesure d'ignorance épistémique —, on élimine les contradictions avec la relativité restreinte.  
 
 Si elle est adoptée, ce cadre réconcilierait enfin le monde relativiste d'Einstein avec le domaine quantique, résolvant des paradoxes tels que l'intrication sans action à distance et l'effondrement instantané de la fonction d'onde. Les données astrométriques de Gaia étayent cette vision, révélant des anomalies dynamiques que les modèles standard ne peuvent expliquer.  
 
@@ -17,11 +17,11 @@ Au-delà de résoudre des débats théoriques, cette proposition ouvre un nouvea
 
 **Figure 1 : espace-temps**
 
-![Figure géométrique de l'espace-temps déduite par l'auteur à partir des équations de Lorentz. En appliquant ce graphique, nous pouvons voir que deux particules intriquées aux antipodes sur un front d'onde sphérique. Depuis le cadre externe, elles semblent séparées, mais dans leur propre espace-temps, elles partagent le même point d'origine. dt′ (dm pour distinguer de dt) tend vers zéro, et t = t₀ + 0.](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Figure géométrique de l'espace-temps déduite par l'auteur à partir des équations de Lorentz. En appliquant ce graphique, nous pouvons voir que deux particules intriquées aux antipodes sur un front d'onde sphérique. Depuis le cadre externe, elles semblent séparées, mais dans leur propre espace-temps, elles partagent le même point d'origine. dt′ $dm pour distinguer de dt$ tend vers zéro, et t = t₀ + 0.$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 **Description pour les personnes aveugles :**
 
-Cette figure représente une déduction géométrique originale de l'espace-temps réalisée par l'auteur à partir des équations de Lorentz, publiée pour la première fois en l'an 2000 et maintenue jusqu'à aujourd'hui (2025).
+Cette figure représente une déduction géométrique originale de l'espace-temps réalisée par l'auteur à partir des équations de Lorentz, publiée pour la première fois en l'an 2000 et maintenue jusqu'à aujourd'hui $2025$.
 
 Elle est cruciale car elle définit l'espace-temps au niveau différentiel dans les quatre dimensions — trois spatiales et une temporelle — et est applicable à n'importe quel point de l'univers. Du diagramme, on peut observer que deux particules intriquées situées à des positions opposées sur un front d'onde sphérique partagent leur temps propre. Depuis une perspective externe, elles semblent séparées par une grande distance. Cependant, dans leur propre référentiel, les deux partagent le même point d'origine et le même instant temporel.
 
@@ -29,7 +29,7 @@ La relation mathématique qui l'exprime est **dt′ → 0** et **t = t₀ + 0**,
 
 En fait, mesurer l'espace-temps en unités compatibles, nous le faisons déjà lorsque nous définissons le mètre comme la distance parcourue par la lumière dans le vide pendant une fraction de seconde. Donc, si nous utilisons la seconde comme unité temporelle, pourquoi ne pas utiliser la « seconde-lumière » comme unité spatiale ? Cette cohérence d'unités révèle que l'espace et le temps ne sont pas indépendants, et que leur intrication donne lieu à des phénomènes tels que la superposition, l'intrication quantique, l'indétermination spatio-temporelle et la conciliation entre la relativité d'Einstein et la mécanique quantique.
 
-La figure permet également d'observer la relation trigonométrique entre les différentielles : l'hypoténuse est **dt**, les cathètes sont **ds** (espace) et **dm** ou **dt′** (temps propre de l'observé). Sur un front d'onde où **c = 1**, on a **ds/dt = 1**, donc **ds = dt**, ce qui implique que toutes les particules — même celles situées aux antipodes — partagent un même instant : **t = t₀ + dm = t₀**. Elles partagent un espace-temps propre : **t₀, e₀**.
+La figure permet également d'observer la relation trigonométrique entre les différentielles : l'hypoténuse est **dt**, les cathètes sont **ds** $espace$ et **dm** ou **dt′** $temps propre de l'observé$. Sur un front d'onde où **c = 1**, on a **ds/dt = 1**, donc **ds = dt**, ce qui implique que toutes les particules — même celles situées aux antipodes — partagent un même instant : **t = t₀ + dm = t₀**. Elles partagent un espace-temps propre : **t₀, e₀**.
 
 De cette figure, on déduit de multiples implications :
 - La fusion de l'espace et du temps en tant qu'entités non indépendantes.
@@ -39,7 +39,7 @@ De cette figure, on déduit de multiples implications :
 - La compréhension des états extrêmes comme des dualités complémentaires : espace-temps, matière-énergie, observateur-observé.
 - Et une implication encore plus ambitieuse qui est d'établir que tout ce qui est observé dans l'univers émerge des propriétés du temps, affirmant que l'espace lui-même surgit de la séparation différentielle du flux de deux points distincts dans l'espace.
 
-Le lecteur peut observer la relation trigonométrique entre les différentielles : l'hypoténuse est **dt**, les cathètes sont **ds** (espace) et **dm** ou **dt′** (temps propre de l'observé). Sur un front d'onde où **c = 1**, on a **ds/dt = 1**, donc **ds = dt**, ce qui implique que toutes les particules — même celles situées aux antipodes — partagent un même instant : **t = t₀ + dm = t₀**. Elles partagent un espace-temps propre : **t₀, e₀**.
+Le lecteur peut observer la relation trigonométrique entre les différentielles : l'hypoténuse est **dt**, les cathètes sont **ds** $espace$ et **dm** ou **dt′** $temps propre de l'observé$. Sur un front d'onde où **c = 1**, on a **ds/dt = 1**, donc **ds = dt**, ce qui implique que toutes les particules — même celles situées aux antipodes — partagent un même instant : **t = t₀ + dm = t₀**. Elles partagent un espace-temps propre : **t₀, e₀**.
 
 ## Un principe universel non-négociable : Aucun observateur privilégié
 Nous établissons comme point de départ le principe suivant, compatible avec la relativité restreinte :  
@@ -60,20 +60,20 @@ Les deux disposent de systèmes de mesure et d'analyse autonomes, qui agiront se
 
 L'environnement est considéré comme fermé : les vaisseaux ne reçoivent pas de signaux externes, n'émettent aucune information pendant l'expérience, et les systèmes sont conçus pour ne pas partager de données entre eux jusqu'à ce que l'expérience soit conclue. A et B ne peuvent pas observer l'extérieur ni communiquer entre eux pendant qu'ils sont en mouvement.  
 
-![Deux vaisseaux extraterrestres face à face dans le vide de l'espace. L'un est piloté par un humain visible dans la cabine ; l'autre, légèrement différent, semble vide. Les deux sont suspendus dans une symétrie parfaite, sans références externes indiquant lequel entamera le voyage relativiste.](https://estradad.es/teorias/img/espacio/two-alien-spacecraft.png)
+!$$Deux vaisseaux extraterrestres face à face dans le vide de l'espace. L'un est piloté par un humain visible dans la cabine ; l'autre, légèrement différent, semble vide. Les deux sont suspendus dans une symétrie parfaite, sans références externes indiquant lequel entamera le voyage relativiste.$$$https://estradad.es/teorias/img/espacio/two-alien-spacecraft.png$
 
 **Description étendue pour les personnes aveugles :**
 
 L'image montre deux vaisseaux extraterrestres en forme de soucoupe suspendus dans l'espace profond. Le vaisseau de gauche a un dôme transparent où l'on voit clairement un humain en train de piloter, avec une expression concentrée. Le vaisseau de droite est similaire mais légèrement différent, sans pilote visible. Les deux sont face à face, flottant en symétrie parfaite, sans étoiles, planètes ou arrière-plan permettant de savoir lequel bougera. La scène représente un dilemme relativiste : sans références externes, on ne peut pas déterminer lequel des deux entamera le voyage ni qui s'éloignera de qui. L'ambiguïté est totale, et la causalité reste suspendue.
 
 ### Situation initiale
-Depuis le point médian entre les deux vaisseaux, on émet une paire de particules intriquées (par exemple, des photons avec une polarisation opposée) qui voyagent dans des directions opposées : une vers A et l'autre vers B.  
+Depuis le point médian entre les deux vaisseaux, on émet une paire de particules intriquées $par exemple, des photons avec une polarisation opposée$ qui voyagent dans des directions opposées : une vers A et l'autre vers B.  
 
 Les dispositifs automatisés des deux vaisseaux sont programmés pour effectuer une mesure concrète sur la particule reçue — par exemple, mesurer sa polarisation par rapport à un axe déterminé — et stocker le résultat localement.
 
 ### Figure 2 : Symétrie relativiste entre deux vaisseaux
 
-![Deux vaisseaux extraterrestres face à face en symétrie parfaite. L'un est piloté par un humain visible dans la cabine ; l'autre, légèrement différent, semble autonome. Depuis le centre, on émet une paire de particules intriquées qui voyagent vers chaque vaisseau. Il n'y a pas de références externes permettant de savoir lequel entamera le voyage relativiste.](https://estradad.es/teorias/img/espacio/naves-1.png)
+!$$Deux vaisseaux extraterrestres face à face en symétrie parfaite. L'un est piloté par un humain visible dans la cabine ; l'autre, légèrement différent, semble autonome. Depuis le centre, on émet une paire de particules intriquées qui voyagent vers chaque vaisseau. Il n'y a pas de références externes permettant de savoir lequel entamera le voyage relativiste.$$$https://estradad.es/teorias/img/espacio/naves-1.png$
 
 **Description pour les personnes aveugles :**
 
@@ -129,20 +129,20 @@ Cette observation est d'une importance suprême, car elle nous oblige à nous de
 - Comment l'« effondrement » se coordonne-t-il entre A et B si les deux peuvent affirmer avoir été les premiers à effectuer leur mesure, selon le référentiel utilisé ?  
 - L'univers a-t-il une hiérarchie cachée d'observateurs, contrairement à ce que postule la physique relativiste ?  
 
-Le simple fait que le formalisme quantique permette (et dans certains cas exige) de telles contradictions montre que le problème n'est pas physique, mais épistémologique.  
+Le simple fait que le formalisme quantique permette $et dans certains cas exige$ de telles contradictions montre que le problème n'est pas physique, mais épistémologique.  
 
 La mécanique quantique mélange de manière inconsistante la connaissance de l'observateur avec l'évolution physique du système, créant des paradoxes qui ne peuvent être résolus sans violer quelque principe fondamental.  
 
 Comme nous le verrons plus tard, cette ambiguïté structurelle ne peut être sauvée par des interprétations plus sophistiquées ou des ajustements formels. Une révision de base est nécessaire, qui distingue clairement entre :  
-- Ce qu'est le système (ontologie), et  
-- Ce que l'observateur sait ou ignore (épistémologie).  
+- Ce qu'est le système $ontologie$, et  
+- Ce que l'observateur sait ou ignore $épistémologie$.  
 
 ---
 
 ### Retrouvailles : l'observateur B revient
 Après une période de séparation, l'observateur B — situé dans un vaisseau automatisé et initialement en mouvement relatif par rapport à A — revient au point d'origine. Ce retour peut être vu comme une trajectoire symétrique, dans laquelle B accélère, s'inverse, et coïncide à nouveau avec A.  
 
-À ce stade, A et B sont à nouveau en contact direct et peuvent comparer leurs mesures, temps propres, et états quantiques observés (ou non observés).  
+À ce stade, A et B sont à nouveau en contact direct et peuvent comparer leurs mesures, temps propres, et états quantiques observés $ou non observés$.  
 
 Ici, nous introduisons la clé du conflit entre relativité et mécanique quantique :  
 **Qu'est-il arrivé au système quantique partagé pendant que A et B étaient séparés ?**  
@@ -164,7 +164,7 @@ N'importe laquelle de ces réponses mène à de graves contradictions :
 
 ### Retrouvailles et conflit quantique-relativiste
 
-![Deux vaisseaux face à face en symétrie parfaite. L'un est piloté par un humain ; l'autre semble autonome. Une flèche parabolique représente le voyage de retour de l'observateur B. Au centre, deux ondes intriquées symbolisent le système quantique partagé. En dessous, la question : « QUI A EFFONDRÉ LA FONCTION D'ONDE ? »](https://estradad.es/teorias/img/espacio/naves-2.png)
+!$$Deux vaisseaux face à face en symétrie parfaite. L'un est piloté par un humain ; l'autre semble autonome. Une flèche parabolique représente le voyage de retour de l'observateur B. Au centre, deux ondes intriquées symbolisent le système quantique partagé. En dessous, la question : « QUI A EFFONDRÉ LA FONCTION D'ONDE ? »$$$https://estradad.es/teorias/img/espacio/naves-2.png$
 
 **Description pour les personnes aveugles :**
 
@@ -180,7 +180,7 @@ L'image illustre le dilemme fondamental entre relativité et mécanique quantiqu
 L'expérience de pensée des deux vaisseaux automatisés met en évidence que l'interprétation probabiliste de la mécanique quantique conduit inévitablement à des conflits insolubles avec la relativité restreinte.  
 
 Concrètement :  
-1. Elle introduit un observateur privilégié (celui qui mesure en premier), en contradiction avec la relativité.  
+1. Elle introduit un observateur privilégié $celui qui mesure en premier$, en contradiction avec la relativité.  
 2. Elle fait dépendre la réalité physique d'un système de l'information disponible pour un observateur, confondant épistémologie avec ontologie.  
 3. Elle implique une action instantanée à distance pour expliquer les corrélations, violant la causalité relativiste.  
 
@@ -286,7 +286,7 @@ La fonction f, introduite dans ce travail, peut offrir un outil formel pour mod�
 ## Conclusion générale
 Ce travail défend que :
 - La mécanique quantique, dans son interprétation standard, est incompatible avec la relativité d'Einstein parce qu'elle accorde à l'observateur un rôle privilégié et mélange épistémologie avec ontologie.
-- Les paradoxes quantiques (effondrement, intrication, action à distance) se dissolvent quand on reconnaît que la probabilité n'est pas une propriété physique, mais un outil valide tant qu'existe la méconnaissance.
+- Les paradoxes quantiques $effondrement, intrication, action à distance$ se dissolvent quand on reconnaît que la probabilité n'est pas une propriété physique, mais un outil valide tant qu'existe la méconnaissance.
 - La clé n'est pas de postuler des variables cachées, mais de comprendre que chaque événement dans l'espace-temps définit causalement son futur depuis le référentiel de l'observateur.
 - Cette approche est cohérente avec la relativité, préserve la causalité locale et permet de réinterpréter des phénomènes astrophysiques sans recourir à des entités hypothétiques.
 - En particulier, des modèles comme la matière noire, MOND ou ΛCDM se révèlent conceptuellement erronés : ils ne contemplent pas le temps de propagation de la force gravitationnelle, qui aux échelles galactiques peut être de milliers ou de centaines de milliers d'années.
@@ -311,13 +311,13 @@ Le chemin n'est pas tracé. Il est en train d'être tracé, événement par év�
 ---
 
 **Références**  
-1. Einstein, A., Podolsky, B., & Rosen, N. (1935). *Can quantum-mechanical description of physical reality be considered complete?* Physical Review, 47(10), 777.  
-2. Bell, J. S. (1964). *On the Einstein Podolsky Rosen paradox.* Physics Physique Физика, 1(3), 195–200.  
-3. Gaia Collaboration (2022). *Gaia Data Release 3.* Astronomy & Astrophysics.  
+1. Einstein, A., Podolsky, B., & Rosen, N. $1935$. *Can quantum-mechanical description of physical reality be considered complete?* Physical Review, 47$10$, 777.  
+2. Bell, J. S. $1964$. *On the Einstein Podolsky Rosen paradox.* Physics Physique Физика, 1$3$, 195–200.  
+3. Gaia Collaboration $2022$. *Gaia Data Release 3.* Astronomy & Astrophysics.  
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$
 
 # Théorie VED : Explication Déterministe de l'Intrication Quantique
 
@@ -335,10 +335,10 @@ La **Théorie VED** que je présente propose une explication de l'intrication qu
 
 ## Figure 1 : Représentation géométrique de l'espace-temps
 
-![Figure géométrique de l'espace-temps](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Figure géométrique de l'espace-temps$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 **Description pour les personnes avec un handicap visuel :**
-Diagramme triangulaire montrant la relation entre les différentielles temporelles et spatiales. L'hypoténuse (dt) représente le temps de l'observateur, la cathète verticale (dm) le temps de l'observé, et la cathète horizontale (ds) la séparation spatiale. La relation mathématique est $dt^2 = ds^2 + dm^2$.
+Diagramme triangulaire montrant la relation entre les différentielles temporelles et spatiales. L'hypoténuse $dt$ représente le temps de l'observateur, la cathète verticale $dm$ le temps de l'observé, et la cathète horizontale $ds$ la séparation spatiale. La relation mathématique est $dt^2 = ds^2 + dm^2$.
 
 ---
 
@@ -347,24 +347,24 @@ Diagramme triangulaire montrant la relation entre les différentielles temporell
 On définit trois différentielles associées à l'espace-temps :
 
 - **dt** : flux du temps dans l'observateur
-- **dm** : flux du temps dans l'observé ou mobile ($dm = dt'$)
+- **dm** : flux du temps dans l'observé ou mobile $$dm = dt'$$
 - **ds** : flux de la séparation spatiale entre observateur et observé
 
 Les unités sont unifiées en secondes :
 - Temps en **secondes-temps**
 - Longueur en **secondes-longueur**
-- Avec $C = 1$ ($ds/dt = 1$)
+- Avec $C = 1$ $$ds/dt = 1$$
 
 ---
 
 ## Relation avec les Équations de Lorentz
 
-Pour un mouvement unidimensionnel (coordonnée X uniquement) :
+Pour un mouvement unidimensionnel $coordonnée X uniquement$ :
 
 $$dt^2 = ds^2 + dm^2$$
 
 où :
-- **dm** = temps propre du mobile (observé)
+- **dm** = temps propre du mobile $observé$
 - On utilise **dm** au lieu de dt' pour souligner l'interprétation géométrique
 
 ---
@@ -395,7 +395,7 @@ L'intrication et la superposition s'interprètent comme une conséquence relativ
 - **dx, dy, dz** : différentielles spatiales
 
 En unités de secondes-lumière :
-$$dt^2 = (dx^2 + dy^2 + dz^2) + dm^2$$
+$$dt^2 = $dx^2 + dy^2 + dz^2$ + dm^2$$
 
 Pour un mouvement unidimensionnel :
 $$dt^2 = ds^2 + dm^2$$
@@ -411,7 +411,7 @@ $$ds^2 = dt^2 - dm^2$$
 ### Unification des unités
 - Temps en **secondes**
 - Longueur en **secondes-longueur**
-- $C = 1$ (sans conversions nécessaires)
+- $C = 1$ $sans conversions nécessaires$
 
 ### Interprétation géométrique de Lorentz
 
@@ -454,7 +454,7 @@ $$dm^2 = dt^2 - dt^2 = 0 \Rightarrow dm \to 0$$
 
 $$t_{\text{propre}} = t_2 + dm = t_2$$
 
-## Conclusion (1) : le **temps de la particule reste ancré**, simultané pour toutes les particules du front d'onde, tandis que l'observateur mesure des intervalles normaux ($dt \neq 0$)
+## Conclusion $1$ : le **temps de la particule reste ancré**, simultané pour toutes les particules du front d'onde, tandis que l'observateur mesure des intervalles normaux $$dt \neq 0$$
 
 ---
 
@@ -466,7 +466,7 @@ $$t_{\text{propre}} = t_2 + dm = t_2$$
 
 ---
 
-## Conclusion (2)
+## Conclusion $2$
 
 1. **Le temps et l'espace ne sont pas indépendants** ; leur relation est déterminée par la géométrie intrinsèque de l'espace-temps
 2. Les **différentielles vues depuis l'observateur** permettent d'accéder à l'espace-temps propre du mobile
@@ -479,7 +479,7 @@ $$t_{\text{propre}} = t_2 + dm = t_2$$
 
 ---
 
-![Graphique de la géométrie de l'espace-temps](https://estradad.es/teorias/img/espacio/es_tiempo.gif)
+!$$Graphique de la géométrie de l'espace-temps$$$https://estradad.es/teorias/img/espacio/es_tiempo.gif$
 
 **Description accessible pour les personnes aveugles :**
 Ce graphique montre comment la vitesse du système observé modifie la géométrie de l'espace-temps depuis le point de vue de l'observateur. Deux axes sont représentés : horizontal pour l'espace et vertical pour le temps. À des vitesses croissantes, la trajectoire s'incline vers l'axe spatial, perdant l'orthogonalité avec l'axe temporel. Cette inclinaison représente l'interdépendance entre l'espace et le temps.
@@ -503,21 +503,21 @@ La vitesse $V = ds/dt$ implique que le temps et l'espace ne sont pas indépendan
 
 ## Références
 
-- Estrada Díaz, Víctor (2000). *Les dimensions de l'espace*.  
-  [Disponible en ligne](https://estradad.es/teorias/pdf/ES%20tiempo.pdf)
+- Estrada Díaz, Víctor $2000$. *Les dimensions de l'espace*.  
+  $$Disponible en ligne$$$https://estradad.es/teorias/pdf/ES%20tiempo.pdf$
 
 ## Auteur et Liens
 
 - **Auteur :** Víctor Estrada Díaz  
-- **ORCID :** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)  
-- **Zenodo :** [Tous les travaux](https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22)  
-- **Site web :** [estradad.es/catalogo.html](https://estradad.es/catalogo.html)  
-- **Licence :** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)  
-- **Éthique :** [estradad.es/licencia.php](https://estradad.es/licencia.php)
+- **ORCID :** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$  
+- **Zenodo :** $$Tous les travaux$$$https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22$  
+- **Site web :** $$estradad.es/catalogo.html$$$https://estradad.es/catalogo.html$  
+- **Licence :** $$CC BY-SA 4.0$$$https://creativecommons.org/licenses/by-sa/4.0/$  
+- **Éthique :** $$estradad.es/licencia.php$$$https://estradad.es/licencia.php$
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$
 
 # ARGUMENTATION COMPLÈTE : RÉCONCILIATION EINSTEINIENNE ET RÉFUTATION QUANTIQUE
 **Auteur :** Víctor Estrada Díaz
@@ -527,21 +527,21 @@ La vitesse $V = ds/dt$ implique que le temps et l'espace ne sont pas indépendan
 ## RÉFUTATION DE LA MÉCANIQUE QUANTIQUE STANDARD
 
 ### La probabilité est ignorance, pas physique
-_"La probabilité n'a de sens que lorsqu'elle se réfère à une connaissance incomplète. Si l'état d'un système est connu, il n'y a pas de probabilité ; il y a certitude. La MC traite la superposition comme une réalité physique, mais c'est une erreur : deux observateurs (l'un informé, l'autre ignorant) assignent des probabilités différentes au même système. Cela démontre que la probabilité décrit l'observateur, pas le système."_
+_"La probabilité n'a de sens que lorsqu'elle se réfère à une connaissance incomplète. Si l'état d'un système est connu, il n'y a pas de probabilité ; il y a certitude. La MC traite la superposition comme une réalité physique, mais c'est une erreur : deux observateurs $l'un informé, l'autre ignorant$ assignent des probabilités différentes au même système. Cela démontre que la probabilité décrit l'observateur, pas le système."_
 
 ## Le billet et la probabilité comme ignorance
 "Imagine qu'un ami t'envoie par courrier un billet de loterie dans une enveloppe fermée, sans avoir regardé le numéro. Le tirage a déjà eu lieu, mais tu n'as pas encore ouvert l'enveloppe. Est-il sensé de parler de probabilité ? Oui, mais pas parce que le billet est dans plusieurs états, mais parce que tu ignores quel est son état réel. La probabilité ici ne décrit pas le billet, mais ton ignorance à son sujet."
 Cet exemple clarifie que la probabilité n'est pas une propriété physique du système, mais un outil épistémologique de l'observateur. La mécanique quantique, en traitant la probabilité comme si elle faisait partie de la réalité physique, confond la connaissance avec l'ontologie. Deux observateurs — l'un informé, l'autre ignorant — assignent des probabilités différentes au même système, ce qui démontre que la probabilité décrit l'observateur, pas l'univers.
 Dans le cadre Einstein-VED, cette distinction est fondamentale : l'indétermination quantique ne surgit pas du hasard physique, mais de la géométrie de l'espace-temps partagé et de l'accès causal limité. L'univers n'est pas dans plusieurs états : il est dans un seul, et ce qui varie est la capacité de l'observateur à y accéder.
 
-![Image de galaxies représentant la structure à grande échelle de l'univers, montrant des amas et des filaments de galaxies](https://estradad.es/teorias/img/universo/galaxias.png)
+!$$Image de galaxies représentant la structure à grande échelle de l'univers, montrant des amas et des filaments de galaxies$$$https://estradad.es/teorias/img/universo/galaxias.png$
 
 ### L'effondrement est un pansement inutile
-_"L'effondrement de la fonction d'onde est introduit pour restaurer une unique réalité après la mesure. Mais cela ne résout pas le problème : il le déplace. La solution réelle est que l'état n'est pas défini par les soi-disant variables cachées relativistes (λ), car de telles variables n'existent pas ; c'est l'espace-temps propre des particules, puisqu'elles restent dans l'événement causal original (E₀). Mesurer c'est révéler λ, n'effondrer rien.  
-Il s'agit simplement d'avoir accès à un temps et un espace propres où se trouvent les particules, puisque leur temps propre ne s'écoule pas depuis l'origine (dt' → 0 quand la vitesse → c).  
+_"L'effondrement de la fonction d'onde est introduit pour restaurer une unique réalité après la mesure. Mais cela ne résout pas le problème : il le déplace. La solution réelle est que l'état n'est pas défini par les soi-disant variables cachées relativistes $λ$, car de telles variables n'existent pas ; c'est l'espace-temps propre des particules, puisqu'elles restent dans l'événement causal original $E₀$. Mesurer c'est révéler λ, n'effondrer rien.  
+Il s'agit simplement d'avoir accès à un temps et un espace propres où se trouvent les particules, puisque leur temps propre ne s'écoule pas depuis l'origine $dt' → 0 quand la vitesse → c$.  
 Cela rend les particules accessibles même si elles sont antipodales au front d'onde."_
 
-![Diagramme illustrant la géométrie de l'espace-temps montrant les relations entre temps, espace et différentielles de masse, avec des lignes de flux et des vecteurs](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Diagramme illustrant la géométrie de l'espace-temps montrant les relations entre temps, espace et différentielles de masse, avec des lignes de flux et des vecteurs$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 ### Intrication sans action à distance
 _"Les corrélations quantiques ne sont pas une 'action fantôme' : ce sont des conséquences d'une origine causale commune. Quand deux particules s'intriquent en E₀, leurs états λ sont déjà corrélés. En les mesurant avec des retards Δt = Δx/c, les corrélations émergent sans violer la causalité. La non-localité est une illusion de simultanéité absolue."_
@@ -553,7 +553,7 @@ _"Les corrélations quantiques ne sont pas une 'action fantôme' : ce sont des c
 ### Le temps comme champ primordial
 _"L'espace est une illusion dérivée : il surgit de différences dans les flux temporels. La métrique réelle est :  
 `ds² = dt_obs² - dv_rel²`  
-où dv_rel est la différence de flux temporel entre points. La matière sont des vortex dans le champ τ = (τ_x, τ_y, τ_z), avec masse `m ∝ ∮ τ·dl`."_
+où dv_rel est la différence de flux temporel entre points. La matière sont des vortex dans le champ τ = $τ_x, τ_y, τ_z$, avec masse `m ∝ ∮ τ·dl`."_
 
 ### Gravité = Gradient de flux temporel
 _"La gravité n'est pas une courbure de l'espace-temps, mais un gradient en τ :  
@@ -562,20 +562,20 @@ Cela explique la dilatation temporelle gravitationnelle sans avoir besoin de rel
 
 ---
 
-## MORT DE LA MATIÈRE NOIRE (DONNÉES GAIA)
+## MORT DE LA MATIÈRE NOIRE $DONNÉES GAIA$
 
 ### Preuve observationnelle
 _"Les données de Gaia DR3 montrent :  
-- **Vitesse orbitale v ∝ r⁰·⁵** (accélération radiale positive).  
-- **Dispersion des vitesses σ_v ∝ r** (chaos croissant avec la distance).  
-Ceci est incompatible avec les halos de matière noire (qui prédisent v = constante, σ_v = constante) et avec MOND."_
+- **Vitesse orbitale v ∝ r⁰·⁵** $accélération radiale positive$.  
+- **Dispersion des vitesses σ_v ∝ r** $chaos croissant avec la distance$.  
+Ceci est incompatible avec les halos de matière noire $qui prédisent v = constante, σ_v = constante$ et avec MOND."_
 
 ## La propagation de la force et l'effondrement de la cosmologie standard
 
-![Graphique de Gaia DR3 montrant la vitesse orbitale en fonction de la distance, avec asymétrie nord-sud et accélération radiale positive.](https://estradad.es/teorias/gaia_analisis/plots/velocidad_asimetria_norte_sur.png)
+!$$Graphique de Gaia DR3 montrant la vitesse orbitale en fonction de la distance, avec asymétrie nord-sud et accélération radiale positive.$$$https://estradad.es/teorias/gaia_analisis/plots/velocidad_asimetria_norte_sur.png$
 
 **Description accessible pour les personnes aveugles :**  
-Graphique de dispersion représentant les vitesses orbitales stellaires (en km/s) en fonction de la distance au centre galactique (en kpc), selon les données de Gaia DR3. On observe une nette asymétrie nord-sud et une accélération radiale positive : les vitesses augmentent avec la distance, contrairement à ce qu'attendent les modèles classiques. La dispersion croît aussi avec la distance, montrant une structure chaotique et non stabilisée. Le graphique contredit les prédictions de la matière noire et MOND, et suggère que les fondements cosmologiques actuels nécessitent une révision.
+Graphique de dispersion représentant les vitesses orbitales stellaires $en km/s$ en fonction de la distance au centre galactique $en kpc$, selon les données de Gaia DR3. On observe une nette asymétrie nord-sud et une accélération radiale positive : les vitesses augmentent avec la distance, contrairement à ce qu'attendent les modèles classiques. La dispersion croît aussi avec la distance, montrant une structure chaotique et non stabilisée. Le graphique contredit les prédictions de la matière noire et MOND, et suggère que les fondements cosmologiques actuels nécessitent une révision.
 
 ---
 
@@ -583,50 +583,50 @@ Les théories actuelles sur la dynamique galactique prédisent que la vitesse or
 
 La matière noire a été introduite comme un terme ad hoc après les études de Vera Rubin, qui a observé que les vitesses dans les amas galactiques ne coïncidaient pas avec les prédictions classiques. Mais cette particule exotique n'a jamais été détectée, et les données actuelles non seulement ne la confirment pas, mais la contredisent ouvertement.
 
-Motivé par cette incohérence, je propose une cause plus profonde : **aucune théorie actuelle ne considère que la force gravitationnelle a un temps de propagation**, limité par la vitesse de la lumière \(c\). Cette omission est critique. Le projet **LIGO a confirmé** que les ondes gravitationnelles se propagent à \(c\), pas instantanément. Si la gravité met du temps à se propager, alors **la dynamique stellaire ne peut pas être traitée comme un système d'interaction instantanée**.
+Motivé par cette incohérence, je propose une cause plus profonde : **aucune théorie actuelle ne considère que la force gravitationnelle a un temps de propagation**, limité par la vitesse de la lumière \$c\$. Cette omission est critique. Le projet **LIGO a confirmé** que les ondes gravitationnelles se propagent à \$c\$, pas instantanément. Si la gravité met du temps à se propager, alors **la dynamique stellaire ne peut pas être traitée comme un système d'interaction instantanée**.
 
 Cela affecte directement le calcul des orbites, des vitesses et de la stabilité galactique. Ignorer le temps de propagation de la force démolit les modèles actuels, y compris MOND et la cosmologie standard. Si la matière noire n'existe pas — comme le suggèrent les données — et que les modèles ignorent la propagation de l'interaction, alors **la cosmologie à grande échelle échoue aussi**, y compris la structure intergalactique, l'interprétation des lentilles gravitationnelles et l'expansion cosmique.
 
-Dans le cadre Einstein-VED, cette correction n'est pas un ajout, mais une conséquence directe de la **géométrie causale de l'espace-temps**. La fonction \(f\) délimite l'influence des événements futurs sur le présent, et la propagation finie de l'interaction renforce la nécessité d'une reformulation complète de la dynamique cosmique.
+Dans le cadre Einstein-VED, cette correction n'est pas un ajout, mais une conséquence directe de la **géométrie causale de l'espace-temps**. La fonction \$f\$ délimite l'influence des événements futurs sur le présent, et la propagation finie de l'interaction renforce la nécessité d'une reformulation complète de la dynamique cosmique.
 
 ### Explication par les retards gravitationnels
-_"La gravité se propage à c. Aux échelles galactiques (Δt = r/c ≈ 300 000 ans pour r = 30 kpc), cela cause une déconnexion entre la masse centrale et les étoiles lointaines. Comme un fouet cosmique : la force arrive en retard, permettant aux étoiles d'accélérer librement."_
+_"La gravité se propage à c. Aux échelles galactiques $Δt = r/c ≈ 300 000 ans pour r = 30 kpc$, cela cause une déconnexion entre la masse centrale et les étoiles lointaines. Comme un fouet cosmique : la force arrive en retard, permettant aux étoiles d'accélérer librement."_
 
 ### Vagues d'éjection depuis les trous noirs
-_"L'analyse par graphes révèle des ondes concentriques d'étoiles émanant de Sagittaire A* (espacées ≈3 kpc). Cela indique des éjections périodiques de matière, réfutant le Big Bang et la nucléosynthèse primordiale de neutrons."_
+_"L'analyse par graphes révèle des ondes concentriques d'étoiles émanant de Sagittaire A* $espacées ≈3 kpc$. Cela indique des éjections périodiques de matière, réfutant le Big Bang et la nucléosynthèse primordiale de neutrons."_
 
-![Graphique montrant des ondes concentriques d'étoiles irradiant depuis le centre de la Voie Lactée selon les données de Gaia, mettant en évidence des éjections périodiques](https://estradad.es/teorias/gaia_analisis/plots/influencia%20de%20las%20estrellas%20grafo%20revela%20oleadas%20que%20parten%20del%20centro.png)
+!$$Graphique montrant des ondes concentriques d'étoiles irradiant depuis le centre de la Voie Lactée selon les données de Gaia, mettant en évidence des éjections périodiques$$$https://estradad.es/teorias/gaia_analisis/plots/influencia%20de%20las%20estrellas%20grafo%20revela%20oleadas%20que%20parten%20del%20centro.png$
 
 ---
 
 ## ONTOLOGIE DU BLOC ESPACE-TEMPS
 
 ### Réalité du passé
-_"Tous les instants t < t₀ sont aussi réels que t₀. Sinon, t₀ n'existerait pas. Cela implique que Turing en 1936 est *en ce moment même* en train d'écrire 'On Computable Numbers' dans ses coordonnées (t_T, x_T). La mort est une illusion de perspective : tes proches vivent éternellement dans leur temps."_
+_"Tous les instants t < t₀ sont aussi réels que t₀. Sinon, t₀ n'existerait pas. Cela implique que Turing en 1936 est *en ce moment même* en train d'écrire 'On Computable Numbers' dans ses coordonnées $t_T, x_T$. La mort est une illusion de perspective : tes proches vivent éternellement dans leur temps."_
 
 ### Liberté et futur indéfini
-_"En t₀, le futur (t > t₀) est indéfini. Ce n'est pas une limitation, mais une conception cosmique :  
-- **Connaître le futur** le rendrait immuable (déterminisme sans liberté).  
-- **L'ignorer** permet de choisir librement (tourner à gauche/droite définit de nouveaux futurs réels).  
-Ainsi, Dieu nous a donné des 'dés' (ignorance du futur) pour que nous soyons libres tandis que le bloc espace-temps s'étend avec nos choix."_
+_"En t₀, le futur $t > t₀$ est indéfini. Ce n'est pas une limitation, mais une conception cosmique :  
+- **Connaître le futur** le rendrait immuable $déterminisme sans liberté$.  
+- **L'ignorer** permet de choisir librement $tourner à gauche/droite définit de nouveaux futurs réels$.  
+Ainsi, Dieu nous a donné des 'dés' $ignorance du futur$ pour que nous soyons libres tandis que le bloc espace-temps s'étend avec nos choix."_
 
 ### Conciliation finale avec Einstein
-_" 'Dieu ne joue pas aux dés' (en dehors du bloc, tout est déterministe), 'mais il nous les a donnés à nous' (dans le bloc, ignorance du futur) 'pour que nous jouions' (nous exerçons une liberté créative). La MC se réconcilie avec Einstein quand nous comprenons que la probabilité est le prix de la liberté dans un univers géométriquement déterminé."_
+_" 'Dieu ne joue pas aux dés' $en dehors du bloc, tout est déterministe$, 'mais il nous les a donnés à nous' $dans le bloc, ignorance du futur$ 'pour que nous jouions' $nous exerçons une liberté créative$. La MC se réconcilie avec Einstein quand nous comprenons que la probabilité est le prix de la liberté dans un univers géométriquement déterminé."_
 
 ---
 
 ## RÉFÉRENCES ET DONNÉES
 
-- **Dépôt GitHub :** [quark-cha/materia_oscura](https://github.com/quark-cha/materia_oscura)  
-- **Données Gaia :** [Vitesses radiales](https://estradad.es/teorias/gaia_analisis/)  
-- **Documents :** [Théories complètes](https://estradad.es/teorias/)  
+- **Dépôt GitHub :** $$quark-cha/materia_oscura$$$https://github.com/quark-cha/materia_oscura$  
+- **Données Gaia :** $$Vitesses radiales$$$https://estradad.es/teorias/gaia_analisis/$  
+- **Documents :** $$Théories complètes$$$https://estradad.es/teorias/$  
 
 ---
 
 ## Théorie Einstein-VED : Réconciliation de la mécanique quantique avec Einstein
 
 ### Introduction
-La mécanique quantique (MC) n'explique pas de façon intuitive des phénomènes comme l'effondrement de la fonction d'onde, la superposition ou l'intrication. Cependant, en analysant ces phénomènes depuis le cadre relativiste d'Einstein, on comprend que l'indétermination observée a son origine dans notre position en tant qu'observateurs à l'intérieur du temps. Cette théorie démontre que la MC doit se réconcilier avec Einstein, car depuis son cadre s'expliquent naturellement des phénomènes que la MC perçoit comme 'magiques'.
+La mécanique quantique $MC$ n'explique pas de façon intuitive des phénomènes comme l'effondrement de la fonction d'onde, la superposition ou l'intrication. Cependant, en analysant ces phénomènes depuis le cadre relativiste d'Einstein, on comprend que l'indétermination observée a son origine dans notre position en tant qu'observateurs à l'intérieur du temps. Cette théorie démontre que la MC doit se réconcilier avec Einstein, car depuis son cadre s'expliquent naturellement des phénomènes que la MC perçoit comme 'magiques'.
 
 ---
 
@@ -645,8 +645,8 @@ Imaginons un vaisseau de 200 mètres de rayon :
   - On ne perçoit pas de réduction de volume ni de courbure.  
   - La perception dépend de ta position en tant qu'observateur : 'dedans' tu expérimentes indétermination et libre arbitre, 'dehors' tu observes déterminisme.
 
-![Paradoxe de Zénon : illustration du mouvement perçu à l'intérieur et à l'extérieur du vaisseau avec effet de réduction de volume](https://estradad.es/teorias/img/espacio/es_zenon.png)
-![Expérience vaisseau alien : diagramme montrant le cadre interne vs externe, courbure et perception de l'espace](https://estradad.es/teorias/img/espacio/espacio-tiempo-experimento-1.png)
+!$$Paradoxe de Zénon : illustration du mouvement perçu à l'intérieur et à l'extérieur du vaisseau avec effet de réduction de volume$$$https://estradad.es/teorias/img/espacio/es_zenon.png$
+!$$Expérience vaisseau alien : diagramme montrant le cadre interne vs externe, courbure et perception de l'espace$$$https://estradad.es/teorias/img/espacio/espacio-tiempo-experimento-1.png$
 
 #### Observateur et définition d'univers
 - Être dedans → indétermination, superposition, libre arbitre.  
@@ -656,17 +656,17 @@ Imaginons un vaisseau de 200 mètres de rayon :
 ---
 
 ### Fronts d'onde et temps propre
-- Toutes les particules d'un front d'onde partagent un **temps d'émission (t₀)**.  
+- Toutes les particules d'un front d'onde partagent un **temps d'émission $t₀$**.  
 - Pour les particules qui voyagent à la vitesse de la lumière, le **temps propre ne s'écoule pas**, mais il existe toujours et est ancré à t₀.  
 - Cette condition explique naturellement la **superposition et l'intrication**, sans besoin d'un effondrement mystérieux.
 
-![Intrication relativiste : particules partageant le temps propre t₀ et corrélation sans action à distance](https://estradad.es/teorias/img/espacio/entrelazamiento-relativista.png)
+!$$Intrication relativiste : particules partageant le temps propre t₀ et corrélation sans action à distance$$$https://estradad.es/teorias/img/espacio/entrelazamiento-relativista.png$
 
 ---
 
 ### Fonction f et libre arbitre
 - À l'intérieur du temps, en t₀, agit la **fonction f**.  
-- f est définie pour t < t₀ (passé qui influence sur toi) et **indéfinie pour t > t₀** (futur inconnu).  
+- f est définie pour t < t₀ $passé qui influence sur toi$ et **indéfinie pour t > t₀** $futur inconnu$.  
 - L'indétermination dérive de la méconnaissance du futur, permettant le **libre arbitre** : tu peux agir et décider à chaque instant.  
 
 ---
@@ -708,12 +708,12 @@ $d_s = \sqrt{d_t^2 - d_{t'}^2}$
 ## Auteur et Liens
 
 - **Auteur :** Víctor Estrada Díaz  
-- **ORCID :** [0000-0001-9942-1021](https://orcid.org/0000-0001-9942-1021)  
-- **Zenodo (tous les travaux via ORCID) :** [Tous les travaux dans Zenodo](https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22)  
-- **Site web & Catalogue :** [estradad.es/catalogo.html](https://estradad.es/catalogo.html)  
-- **Licence :** [Creative Commons Attribution-Partage dans les Mêmes Conditions 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)  
-- **Éthique :** [estradad.es/licencia.php](https://estradad.es/licencia.php)
+- **ORCID :** $$0000-0001-9942-1021$$$https://orcid.org/0000-0001-9942-1021$  
+- **Zenodo $tous les travaux via ORCID$ :** $$Tous les travaux dans Zenodo$$$https://zenodo.org/search?q=creators.orcid:%220000-0001-9942-1021%22$  
+- **Site web & Catalogue :** $$estradad.es/catalogo.html$$$https://estradad.es/catalogo.html$  
+- **Licence :** $$Creative Commons Attribution-Partage dans les Mêmes Conditions 4.0 International $CC BY-SA 4.0$$$$https://creativecommons.org/licenses/by-sa/4.0/$  
+- **Éthique :** $$estradad.es/licencia.php$$$https://estradad.es/licencia.php$
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$

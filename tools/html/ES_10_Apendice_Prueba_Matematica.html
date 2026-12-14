@@ -1,0 +1,149 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {{ box-sizing: border-box; }}
+body {{
+    font-family: "DejaVu Sans", "Noto Sans", "Arial", sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}}
+.container {{
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 15mm;
+}}
+img {{
+    max-width: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    display: block;
+    margin: 1em auto;
+}}
+pre {{
+    background: #f6f8fa;
+    padding: 10px;
+    border-radius: 6px;
+    overflow: auto;
+    max-width: 100%;
+}}
+code {{ font-family: monospace; }}
+table {{
+    width: 100% !important;
+    max-width: 100% !important;
+    border-collapse: collapse;
+}}
+</style>
+<script>
+window.MathJax = {{
+  tex: {{
+    inlineMath: [['$', '$'], ['\(', '\)']],
+    displayMath: [['$$', '$$'], ['\[', '\]']]
+  }},
+  svg: {{ fontCache: 'global' }},
+  options: {{
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }}
+}};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+<div class="container">
+<h1>DEMOSTRACIÓN MATEMÁTICA RIGUROSA para partículas como espacio-tiempo: TEORÍA EINSTEIN-VED</h1>
+<h1>Fundamentos Geométricos de Partículas como Ondas Autoconfinadas</h1>
+<p><a href="https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf">La teoría que reconciliará la Mecánica Cuántica con la Relatividad de Einstein (PDF en español)</a>  </p>
+<ul>
+<li><a href="https://zenodo.org/records/17203234">Registro en Zenodo</a>  </li>
+<li><a href="https://orcid.org/0000-0001-9942-1021">ORCID</a>  </li>
+<li><a href="https://estradad.es/licencia.php">Licencia</a></li>
+<li><a href="https://estradad.es">Web</a></li>
+</ul>
+<h2>1. POSTULADOS FUNDAMENTALES</h2>
+<h3>1.1. Geometría Espacio-Temporal</h3>
+<p>El universo es una variedad diferenciable \(\mathcal{M} = \mathbb{R}^4\) con métrica:
+\[ds^2 = dt^2 - dx^2 - dy^2 - dz^2\]
+Unidades naturales: \(c = \hbar = 1\).</p>
+<h3>1.2. Naturaleza de las Partículas</h3>
+<p>Toda partícula masiva es un <strong>campo escalar complejo</strong> \(\psi: \mathcal{M} \to \mathbb{C}\) que satisface:
+\[\Box \psi + \lambda |\psi|^2 \psi = 0\]
+con condiciones de <strong>autoconfinamiento</strong>.</p>
+<h2>2. DEDUCCIÓN DEL AUTOCONFINAMIENTO</h2>
+<h3>2.1. Energía del Campo</h3>
+<p>Para \(\psi(\vec{r}, t) = \phi(\vec{r}) e^{-i\omega t}\):
+\[E[\phi] = \int_{\mathbb{R}^3} \left[ |\nabla \phi|^2 + \frac{\lambda}{2} |\phi|^4 \right] d^3x\]
+sujeto a:
+\[\int_{\mathbb{R}^3} |\phi|^2 d^3x = 1\]</p>
+<h3>2.2. Principio Variacional</h3>
+<p>\[\mathcal{L}[\phi] = E[\phi] - \mu \left( \int |\phi|^2 d^3x - 1 \right)\]
+\[\delta \mathcal{L} = 0 \Rightarrow -\nabla^2 \phi + \lambda |\phi|^2 \phi = \mu \phi\]</p>
+<h2>3. SOLUCIÓN PARA PARTÍCULA LIBRE</h2>
+<h3>3.1. Ansatz Esférico</h3>
+<p>\[\phi(r) = A \cdot \text{sech}\left( \frac{r}{R} \right)\]</p>
+<h3>3.2. Condición de Cuantización</h3>
+<p>\[E = \mu = m c^2\]
+Para \(r \to \infty\):
+\[-\nabla^2 \phi \approx m^2 \phi \Rightarrow \phi \sim \frac{e^{-mr}}{r}\]
+\[R_C = \frac{1}{m} = \frac{\hbar}{mc}\]</p>
+<h2>4. VERIFICACIÓN EXPERIMENTAL</h2>
+<table>
+<thead>
+<tr>
+<th>Partícula</th>
+<th>Masa (MeV)</th>
+<th>\(R_C\) Teórico (m)</th>
+<th>\(R\) Experimental (m)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Electrón</td>
+<td>0.511</td>
+<td>\(3.86 \times 10^{-13}\)</td>
+<td>\(< 10^{-18}\)</td>
+</tr>
+<tr>
+<td>Protón</td>
+<td>938.3</td>
+<td>\(2.10 \times 10^{-16}\)</td>
+<td>\(8.4 \times 10^{-16}\)</td>
+</tr>
+</tbody>
+</table>
+<h2>5. EXTENSIÓN A SISTEMAS LIGADOS</h2>
+<h3>5.1. Átomo de Hidrógeno</h3>
+<p>\[-\nabla^2 \phi - \frac{\alpha}{r} \phi + \lambda |\phi|^2 \phi = E \phi\]</p>
+<h3>5.2. Condición de Resonancia</h3>
+<p>\[\oint \vec{p} \cdot d\vec{r} = 2\pi n \hbar\]
+\[E_n = -\frac{\alpha^2 m}{2n^2}\]</p>
+<h2>6. IMPLICACIONES TEÓRICAS</h2>
+<h3>6.1. Resolución de Paradojas</h3>
+<ul>
+<li><strong>Entrelazamiento</strong>: Partículas compartiendo modo resonante</li>
+<li><strong>Superposición</strong>: Solapamiento de patrones ondulatorios  </li>
+<li><strong>Colapso</strong>: Transición entre modos resonantes</li>
+</ul>
+<h3>6.2. Unificación con Relatividad</h3>
+<p>\[(i\gamma^\mu \partial_\mu - m)\psi = 0\]</p>
+<h2>7. PREDICCIONES COMPROBABLES</h2>
+<h3>7.1. Modificaciones a Bajas Energías</h3>
+<p>\[V(r) = -\frac{\alpha}{r} \left( 1 + e^{-r/R_C} \right)\]</p>
+<h3>7.2. Nuevos Estados Resonantes</h3>
+<p>\[m_n = n \cdot m_1, \quad n \in \mathbb{N}\]</p>
+<h2>8. CONCLUSIÓN</h2>
+<ol>
+<li>✅ Ecuaciones de campo + autoconfinamiento reproducen <strong>masas y tamaños</strong></li>
+<li>✅ <strong>Radio de Compton</strong> emerge como escala natural</li>
+<li>✅ <strong>Cuantización</strong> surge de condiciones de resonancia  </li>
+<li>✅ Consistente con datos experimentales</li>
+</ol>
+<p><strong>La teoría Einstein-VED provee descripción geométrica unificada resolviendo paradojas cuánticas.</strong></p>
+</div>
+</body>
+</html>

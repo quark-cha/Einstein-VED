@@ -1,0 +1,172 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {{ box-sizing: border-box; }}
+body {{
+    font-family: "DejaVu Sans", "Noto Sans", "Arial", sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}}
+.container {{
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 15mm;
+}}
+img {{
+    max-width: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    display: block;
+    margin: 1em auto;
+}}
+pre {{
+    background: #f6f8fa;
+    padding: 10px;
+    border-radius: 6px;
+    overflow: auto;
+    max-width: 100%;
+}}
+code {{ font-family: monospace; }}
+table {{
+    width: 100% !important;
+    max-width: 100% !important;
+    border-collapse: collapse;
+}}
+</style>
+<script>
+window.MathJax = {{
+  tex: {{
+    inlineMath: [['$', '$'], ['\(', '\)']],
+    displayMath: [['$$', '$$'], ['\[', '\]']]
+  }},
+  svg: {{ fontCache: 'global' }},
+  options: {{
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }}
+}};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+<div class="container">
+<h2>Aclaraciones complementarias a la teoría Einstein-VED</h2>
+<p>Este documento proporciona una base matemática para entender los conceptos de esta teoría.
+Pretendo exponer las bases matemáticas más elementales que se necesitan conocer para entender este trabajo.
+Eso incluye conceptos básicos de álgebra y teoría de conjuntos al alcance de cualquier persona con un mínimo de cultura matemática, no con la intención de hacer un texto confuso sino que pueda ser comprobada la rigurosidad de mis afirmaciones.
+Es por ello que es preciso exponer con brevedad conceptos básicos como el <strong>diferencial</strong>, el <strong>límite</strong> y las <strong>transformaciones de Lorentz</strong>, que dan lugar a esta extensión de la teoría de la relatividad espacial de Einstein.</p>
+<p>Con esta base podrá entenderse mejor mi teoría Einstein-VED.</p>
+<p><a href="https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf">La teoría que reconciliará la Mecánica Cuántica con la Relatividad de Einstein (PDF en español)</a></p>
+<ul>
+<li><a href="https://zenodo.org/records/17203234">Registro en Zenodo</a></li>
+<li><a href="https://orcid.org/0000-0001-9942-1021">ORCID</a></li>
+<li><a href="https://estradad.es/licencia.php">Licencia</a></li>
+<li><a href="https://estradad.es">Web</a></li>
+</ul>
+<hr />
+<h3>1. Conexión entre Matemáticas y Naturaleza</h3>
+<p>Veo una conexión profunda entre las matemáticas y las leyes que definen la naturaleza.
+A través de la <strong>teoría de números</strong> podemos acotar y describir las reglas que rigen el universo.</p>
+<p>Primero, pensemos en la materia:
+aunque el universo contuviera infinitas partículas, ese conjunto seguiría siendo <strong>numerable</strong>.
+En otras palabras, cada partícula podría corresponder a un número natural:</p>
+<blockquote>
+<p>n ∈ ℕ</p>
+</blockquote>
+<p>Por tanto, la materia está sujeta a las propiedades de los números naturales.</p>
+<hr />
+<h3>2. Continuidad del Espacio-Tempo</h3>
+<p>La naturaleza también muestra continuidad: entre dos instantes o dos puntos siempre hay otro intermedio.
+Si tomamos dos números reales t₀ y t₁, siempre existe un número t tal que:</p>
+<blockquote>
+<p>t₀ &lt; t &lt; t₁</p>
+</blockquote>
+<p>Y esto vale aunque t₀ y t₁ estén tan próximos como queramos.
+De aquí nace el concepto de <strong>diferencial</strong>.</p>
+<p>Cuando consideramos la diferencia Δt = t₁ − t₀,
+y hacemos que esa cantidad sea cada vez más pequeña sin llegar a cero,
+entramos en el dominio de los <strong>infinitesimales</strong>.
+Podemos hacer Δt tan pequeño como queramos, y aún así siempre habrá otro más pequeño.
+Ese proceso lleva naturalmente al concepto de <strong>límite</strong>.</p>
+<p>Un límite es aquello a lo que podemos aproximarnos de manera infinita:
+por muy cerca que estemos, siempre existe un valor más próximo.
+Por eso, cuando en cálculo se habla de diferenciales, no se trata de dividir por cero,
+sino de aproximarse a una división imposible sin realizarla realmente.</p>
+<p>Los diferenciales nos permiten trabajar con magnitudes que tienden a cero pero que nunca son cero,
+y eso nos da la base matemática de la <strong>continuidad del espacio-tiempo</strong>.</p>
+<hr />
+<h3>3. Universo como combinación de lo discreto y lo continuo</h3>
+<p>Así, tomamos <strong>ℝ</strong> como la representación de esa continuidad en cada dimensión.
+El universo, en este sentido, puede verse como un espacio de cuatro dimensiones reales:</p>
+<blockquote>
+<p>ℝ⁴</p>
+</blockquote>
+<p>que contiene un número n de partículas, con:</p>
+<blockquote>
+<p>n ⊂ ℕ</p>
+</blockquote>
+<p>De esta forma, el universo combina lo <strong>discreto</strong> (la materia, los números naturales)
+y lo <strong>continuo</strong> (el espacio-tiempo, los números reales).
+Ambos se relacionan a través de los conceptos de <strong>límite</strong>, <strong>diferencial</strong> y <strong>continuidad</strong>,
+que también se reflejan en las <strong>leyes de Lorentz</strong> y en la <strong>estructura de la física moderna</strong>.</p>
+<hr />
+<h3>4. Demostración: Partículas en un espacio-tiempo propio en el origen del frente de onda</h3>
+<p><strong>Enunciado.</strong>
+Bajo las hipótesis del marco Einstein-VED, una partícula asociada a un modo localizado cuyo máximo está en el punto (O) de un frente de onda nulo puede ser interpretada como embebida en un <strong>espacio-tiempo propio</strong> centrado en (O).
+Además, un observador que intercepta el frente de onda en (O) mide intervalos propios que tienden a cero cuando considera eventos cada vez más próximos sobre la hipersuperficie del frente:</p>
+<p>\[dt' \to 0, \quad ds' \to 0.\]</p>
+<h4>Hipótesis</h4>
+<ol>
+<li>((\mathcal{M}, g)) es localmente Minkowskiano.</li>
+<li>Existe una hipersuperficie de frente de onda nula (\mathcal{N} = {x \in \mathcal{M} : \Phi(x) = 0}) con gradiente nulo:
+   \[g^{\mu\nu}\partial_\mu\Phi,\partial_\nu\Phi = 0 \text{ en } \mathcal{N}.\]</li>
+<li>La partícula (p_n) está representada por un modo (\psi_n(x) = \phi_n(x)e^{-i\omega t}) con soporte efectivo contenido en una región (U_n) que contiene un punto distinguido (O \in \mathcal{N}).</li>
+<li>El observador usa coordenadas locales (x'^\mu) que interceptan (\mathcal{N}) en (O).</li>
+</ol>
+<h4>Demostración</h4>
+<ol>
+<li>
+<p><strong>Naturaleza nula del frente:</strong>
+   Para dos eventos infinitesimales vecinos sobre (\mathcal{N}), se cumple:
+   \[ds^2 = g_{\mu\nu} dx^\mu dx^\nu = 0.\]
+   Es decir, las separaciones entre puntos de (\mathcal{N}) son de tipo luz.</p>
+</li>
+<li>
+<p><strong>Invariancia Lorentziana local:</strong>
+   Bajo una transformación local Lorentz (x'^\mu = \Lambda^\mu{}*\nu x^\nu + a^\mu), la condición (ds^2 = 0) se conserva:
+   \[ds'^2 = g'*{\mu\nu} dx'^\mu dx'^\nu = ds^2 = 0.\]</p>
+</li>
+<li>
+<p><strong>Intervalo propio y tiempo propio:</strong>
+   El intervalo propio entre dos eventos infinitesimales es:
+   \[d\tau^2 = ds'^2.\]
+   Para eventos sobre (\mathcal{N}): (d\tau^2 = 0), por tanto, el tiempo propio entre ellos se anula.</p>
+</li>
+<li>
+<p><strong>Límite de aproximación del observador:</strong>
+   Si el observador considera eventos cada vez más próximos en (\mathcal{N}) y se aproxima a (O):
+   \[dx'^\mu \to 0 \quad \Rightarrow \quad dt' \to 0, \ ds'^2 \to 0.\]
+   Por tanto, el tiempo propio entre ellos tiende a cero en el límite.</p>
+</li>
+<li>
+<p><strong>Interpretación física:</strong>
+   La partícula (p_n), como modo con soporte efectivo centrado en (O), tiene su dinámica interna ligada al frente.
+   Para un observador que intercepta el frente en (O), las transiciones asociadas estrictamente a la superficie nula aparecen con intervalos propios nulos.
+   Esto justifica la descripción de un <strong>espacio-tiempo propio concentrado en (O)</strong>.</p>
+</li>
+</ol>
+<h4>Observaciones</h4>
+<ul>
+<li>La demostración se limita a eventos sobre la hipersuperficie nula; no implica ausencia de evolución física: la dinámica puede requerir eventos ligeramente fuera de (\mathcal{N}).</li>
+<li>Si el frente tiene anchura finita (\epsilon &gt; 0), los intervalos medidos serán pequeños pero no nulos; el análisis es válido en el límite (\epsilon \to 0).</li>
+<li>El espacio-tiempo propio puede modelarse como una <strong>fibración local del continuo</strong> sobre los soportes (U_n), siendo (O) una fibra degenerada asociada al frente nulo.</li>
+</ul>
+</div>
+</body>
+</html>

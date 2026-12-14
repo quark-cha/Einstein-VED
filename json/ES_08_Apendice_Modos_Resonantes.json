@@ -1,0 +1,80 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Materia y Energía como Modos Resonantes del Espacio-Tiempo: Una Perspectiva Topológica",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "ES_08_Apendice_Modos_Resonantes.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "materia_y_energ_a_como_modos_resonantes_del_espacio_tiempo_una_perspectiva_topol_gica",
+      "kind": "concept",
+      "name": "Materia y Energía como Modos Resonantes del Espacio-Tiempo: Una Perspectiva Topológica",
+      "description": "Materia y Energía como Modos Resonantes del Espacio-Tiempo: Una Perspectiva Topológica",
+      "deps": []
+    },
+    {
+      "id": "aclaraciones_complementarias_a_la_teor_a_einstein_ved",
+      "kind": "concept",
+      "name": "Aclaraciones complementarias a la teoría Einstein-VED",
+      "description": "Este documento proporciona explicaciones adicionales y ampliaciones a la teoría original Einstein-VED, haciendo énfasis en interpretaciones geométricas, tiempo propio y efectos relacionados con la masa.  \nSirve como complemento al trabajo original documentado en Zenodo:  \n\n[La teoría que reconciliará la Mecánica Cuántica con la Relatividad de Einstein (PDF en español)](https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf)  \n\n- [Registro en Zenodo](https://zenodo.org/records/17203234)  \n- [ORCID](https://orcid.org/0000-0001-9942-1021)  \n- [Licencia](https://estradad.es/licencia.php)\n- [Web](https://estradad.es)",
+      "deps": []
+    },
+    {
+      "id": "resumen",
+      "kind": "concept",
+      "name": "Resumen",
+      "description": "En este documento se propone una reinterpretación conceptual de las partículas y la materia: las partículas con masa no son objetos fundamentales independientes del espacio-tiempo, sino *modos vibratorios confinados del propio espacio-tiempo o de campos fundamentales*. La masa se manifiesta como la energía de estos modos confinados, mientras que la energía se interpreta como la capacidad de desdoblar o excitar modos adicionales. Este enfoque permite explicar de manera natural fenómenos como la cuantización de energía, el confinamiento, la estabilidad de las partículas y la resolución de la catástrofe ultravioleta sin recurrir a postulados ad hoc.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_part_culas_como_modos_vibratorios_confinados",
+      "kind": "concept",
+      "name": "1. Partículas como modos vibratorios confinados",
+      "description": "La equivalencia relativista de Einstein:\n$$\nE = m c^2\n$$\npuede reinterpretarse considerando que *una partícula es un modo estacionario de vibración del espacio-tiempo* o de un campo fundamental. La frecuencia de este modo $\\nu$ está relacionada con su energía mediante la relación de Planck:\n$$\nE = h \\nu\n$$\n\n- La masa de una partícula no es un atributo intrínseco separado de la geometría, sino la *manifestación energética de un patrón de vibración localmente confinado*.  \n- Cada tipo de partícula corresponde a un *modo específico*, determinado por la topología y la geometría del espacio-tiempo o del campo subyacente.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_confinamiento_y_estabilidad_la_cat_strofe_ultravioleta",
+      "kind": "concept",
+      "name": "2. Confinamiento y estabilidad: la catástrofe ultravioleta",
+      "description": "La catástrofe ultravioleta surge en la física clásica al considerar un espectro continuo de modos de radiación. Desde la perspectiva de modos resonantes:\n\n- El espacio-tiempo actúa como un *resonador curvado y compacto, con topología que impone **modos discretos y energías cuantizadas*.  \n- Los modos estacionarios *no irradian energía libremente*, eliminando la divergencia clásica en altas frecuencias.  \n- La cuantización de energía no es un postulado arbitrario, sino *una consecuencia natural de la geometría y topología del espacio-tiempo*.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_masa_y_energ_a_como_dobles_topol_gicos",
+      "kind": "concept",
+      "name": "3. Masa y energía como dobles topológicos",
+      "description": "Se propone una interpretación geométrica:\n\n- *Materia: capacidad de doblar el espacio-tiempo o un campo sobre sí mismo, generando un **modo estacionario estable*.  \n- *Energía*: capacidad de desdoblar o excitar modos del espacio-tiempo, permitiendo transiciones entre estados.  \n\nEsta relación explica la *intercambiabilidad entre masa y energía* ($E = mc^2$) como una manifestación de la *conservación global de modos vibratorios y energía topológica*. La transferencia de un modo a otro requiere necesariamente un cambio energético:\n$$\n\\Delta E = E_{\\text{modo final}} - E_{\\text{modo inicial}}\n$$\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_implicaciones_topol_gicas",
+      "kind": "concept",
+      "name": "4. Implicaciones topológicas",
+      "description": "Desde la perspectiva de la teoría de campos y la topología diferencial:\n\n- Las partículas son *soluciones estables de la ecuación de onda en variedades compactas o fibrados sobre el espacio-tiempo*.  \n- La estabilidad topológica de cada modo explica *por qué las partículas no desaparecen espontáneamente* y por qué algunas excitaciones (como quarks dentro de hadrones) permanecen confinadas.  \n- La energía de los modos está determinada por los *valores propios del Laplaciano en la geometría confinante*, lo que vincula directamente masa ↔ frecuencia ↔ geometría ↔ topología.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "5_visi_n_unificada",
+      "kind": "concept",
+      "name": "5. Visión unificada",
+      "description": "Bajo este marco:\n\n- No existen partículas elementales en el sentido clásico; lo que llamamos partículas son *nichos vibracionales del espacio-tiempo*.  \n- La materia no se distingue fundamentalmente del espacio-tiempo; la *topología y la vibración del espacio* generan la percepción de masa, carga y otras propiedades.  \n- Todas las interacciones y emisiones se interpretan como *cambios de modo, acoplamiento entre modos o transferencia de energía* entre nichos topológicos.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "6_conclusi_n",
+      "kind": "concept",
+      "name": "6. Conclusión",
+      "description": "La línea argumental presentada propone:\n\n1. *Partículas = modos vibratorios confinados del espacio-tiempo*.  \n2. *Masa = energía de confinamiento*, medida en electronvoltios.  \n3. *Energía = capacidad de desdoblamiento* de modos.  \n4. *Interacciones y transiciones* = cambios de modo, acoplamiento topológico y transferencia de energía.  \n5. *Topología y geometría* determinan la cuantización natural de energía y estabilidad de partículas, resolviendo problemas clásicos como la catástrofe ultravioleta.  \n\nEste enfoque unifica *materia, energía y espacio-tiempo* en un marco conceptual coherente, riguroso y compatible con teorías de campo, relatividad y topología diferencial.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "referencias_conceptuales",
+      "kind": "concept",
+      "name": "Referencias conceptuales",
+      "description": "- Einstein, A. Relativity: The Special and General Theory  \n- Planck, M. Über das Gesetz der Energieverteilung im Normalspektrum  \n- Peskin, M., Schroeder, D. An Introduction to Quantum Field Theory  \n- Nakahara, M. Geometry, Topology and Physics  \n- Witten, E. Topological Quantum Field Theory\n\n---",
+      "deps": []
+    }
+  ]
+}

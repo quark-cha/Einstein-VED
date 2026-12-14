@@ -1,0 +1,34 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Relatividad Holográfica Determinista (Versión Extendida)",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "RG_y_Einstein-VED.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "T_munu",
+      "kind": "theorem",
+      "name": "** definido por las masas como ondas $\\lambda_h$.",
+      "description": "** definido por las masas como ondas $\\lambda_h$.  \n2. **Tensor de Einstein $G_{\\mu\\nu}$:** calculado exactamente usando $g_\\text{hol}$.  \n3. **Curvatura $R_{\\mu\\nu}, R$:** determinada a partir de $G_{\\mu\\nu}$.  \n4. **Geometría exacta:** la métrica del espacio-tiempo surge de manera completamente derivable.\n\n---\n\n## 6. Concepto de masa como onda\n\n- Cada masa se representa por su **longitud de onda $\\lambda_h$**.  \n- Esto convierte la gravedad en un **fenómeno emergente de información**.  \n- Permite que $T_{\\mu\\nu}$ y $G_{\\mu\\nu}$ se calculen **exactamente**.\n\n---\n\n## 7. Diagrama conceptual (Mermaid)\n\n```mermaid\nflowchart LR\n    A[λ_h: Longitud de onda de la masa] --> B[T_{μν}: Tensor energía-momento]\n    C[ℓ: Longitud holográfica] --> D[g_hol: Gravedad holográfica exacta]\n    B --> E[G_{μν}: Tensor de Einstein]\n    D --> E\n    E --> F[Curvatura del espacio-tiempo]\n    F --> G[Geometría exacta del espacio]\n    \n    style A fill:#f9f,stroke:#333,stroke-width:2px\n    style B fill:#9f9,stroke:#333,stroke-width:2px\n    style C fill:#ff9,stroke:#333,stroke-width:2px\n    style D fill:#9ff,stroke:#333,stroke-width:2px\n    style E fill:#f99,stroke:#333,stroke-width:2px\n    style F fill:#ccf,stroke:#333,stroke-width:2px\n    style G fill:#ffc,stroke:#333,stroke-width:2px",
+      "deps": [],
+      "proof": {
+        "method": "derivation",
+        "status": "declared",
+        "steps": [
+          "** definido por las masas como ondas $\\lambda_h$. 2. **Tensor de Einstein $G_{\\mu\\nu}$:** calculado exactamente usando $g_\\text{hol}$. 3. **Curvatura $R_{\\mu\\nu}, R$:** determinada a partir de $G_{\\mu\\nu}$. 4. **Geometría exacta:** la métrica del espacio-tiempo surge de manera completamente derivable.",
+          "## 6.",
+          "Concepto de masa como onda",
+          "Cada masa se representa por su **longitud de onda $\\lambda_h$**. - Esto convierte la gravedad en un **fenómeno emergente de información**. - Permite que $T_{\\mu\\nu}$ y $G_{\\mu\\nu}$ se calculen **exactamente**.",
+          "## 7.",
+          "Diagrama conceptual (Mermaid)",
+          "```mermaid flowchart LR A[λ_h: Longitud de onda de la masa] --> B[T_{μν}: Tensor energía-momento] C[ℓ: Longitud holográfica] --> D[g_hol: Gravedad holográfica exacta] B --> E[G_{μν}: Tensor de Einstein] D --> E E --> F[Curvatura del espacio-tiempo] F --> G[Geometría exacta del espacio]",
+          "style A fill:#f9f,stroke:#333,stroke-width:2px style B fill:#9f9,stroke:#333,stroke-width:2px style C fill:#ff9,stroke:#333,stroke-width:2px style D fill:#9ff,stroke:#333,stroke-width:2px style E fill:#f99,stroke:#333,stroke-width:2px style F fill:#ccf,stroke:#333,stroke-width:2px style G fill:#ffc,stroke:#333,stroke-width:2px"
+        ],
+        "system": "Lean",
+        "formalization": "lean/RG_y_Einstein-VED.lean",
+        "verified": false
+      }
+    }
+  ]
+}

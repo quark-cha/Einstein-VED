@@ -4,12 +4,12 @@
 Este documento proporciona explicaciones adicionales y ampliaciones a la teoría original Einstein-VED, haciendo énfasis en interpretaciones geométricas, tiempo propio y efectos relacionados con la masa.  
 Sirve como complemento al trabajo original documentado en Zenodo:  
 
-[La teoría que reconciliará la Mecánica Cuántica con la Relatividad de Einstein (PDF en español)](https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf)  
+$$La teoría que reconciliará la Mecánica Cuántica con la Relatividad de Einstein $PDF en español$$$$https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf$  
 
-- [Registro en Zenodo](https://zenodo.org/records/17203234)  
-- [ORCID](https://orcid.org/0000-0001-9942-1021)  
-- [Licencia](https://estradad.es/licencia.php)
-- [Web](https://estradad.es)
+- $$Registro en Zenodo$$$https://zenodo.org/records/17203234$  
+- $$ORCID$$$https://orcid.org/0000-0001-9942-1021$  
+- $$Licencia$$$https://estradad.es/licencia.php$
+- $$Web$$$https://estradad.es$
 
 
 ## 1. Resumen
@@ -24,7 +24,7 @@ Interpretación de los doblamientos:
 - $n = 2$: dualidad materia/antimateria y carga eléctrica  
 - $n = 3$: carga de color y confinamiento  
 
-Este enfoque unifica lo **continuo** (la línea de mundo) y lo **discreto** (los doblamientos), ofreciendo un marco aritmogeométrico para las simetrías fundamentales.
+Este enfoque unifica lo **continuo** $la línea de mundo$ y lo **discreto** $los doblamientos$, ofreciendo un marco aritmogeométrico para las simetrías fundamentales.
 
 ---
 
@@ -33,20 +33,20 @@ Este enfoque unifica lo **continuo** (la línea de mundo) y lo **discreto** (los
 Sea una partícula cuya historia temporal se describe como un **cilindro espacio-temporal**, llamado $\Gamma$.  
 
 $$
-\Gamma = \{ (x, y, z, t) \mid (x, y, z) \in \Sigma(t), \ t \in \mathbb{R} \}
+\Gamma = \{ $x, y, z, t$ \mid $x, y, z$ \in \Sigma$t$, \ t \in \mathbb{R} \}
 $$
 
 **Descripción verbal para transcripción:**
 
-- $\Gamma$ es el conjunto de todos los cuádruples $(x, y, z, t)$, donde $t$ recorre todos los números reales.  
-- Para cada instante $t$, la partícula ocupa la sección espacial $\Sigma(t)$ en el espacio tridimensional.  
-- Conceptualmente, $\Sigma(t)$ representa la localización de la partícula en R³ en ese instante.  
+- $\Gamma$ es el conjunto de todos los cuádruples $$x, y, z, t$$, donde $t$ recorre todos los números reales.  
+- Para cada instante $t$, la partícula ocupa la sección espacial $\Sigma$t$$ en el espacio tridimensional.  
+- Conceptualmente, $\Sigma$t$$ representa la localización de la partícula en R³ en ese instante.  
 - La partícula no aparece ni desaparece: existe en todos los instantes de $\Gamma$.  
 
 **Propiedades clave:**
 
 1. Todos los puntos de $\Gamma$ son reales, independiente del instante de observación $t_0$.  
-2. Cada instante $t_0$ define un **corte observable**, $\Sigma(t_0)$.  
+2. Cada instante $t_0$ define un **corte observable**, $\Sigma$t_0$$.  
 3. La existencia completa se extiende a lo largo de toda la historia temporal.
 
 ---
@@ -76,7 +76,7 @@ $$
 - Esto genera:
   - Dualidad materia / antimateria  
   - Polaridad eléctrica $+/-$  
-  - Simetría U(1)  
+  - Simetría U$1$  
 
 - **Verbalización de la ecuación:**  
   “Cada tiempo t se divide en dos ramas, t positivo y t negativo, representando materia y antimateria”.
@@ -90,7 +90,7 @@ $$
 **Confinamiento:** solo la combinación de los tres modos reproduce la simetría completa y es observable.  
 
 - **Verbalización de la restricción topológica:**  
-  Sigma_completo(t) = Sigma_rojo(t) ∪ Sigma_verde(t) ∪ Sigma_azul(t)  
+  Sigma_completo$t$ = Sigma_rojo$t$ ∪ Sigma_verde$t$ ∪ Sigma_azul$t$  
   “La unión de las tres secciones de color en cada instante t es la forma observable de la partícula.”
 
 ---
@@ -100,28 +100,28 @@ $$
 Nivel n | Doblado sobre | Grupo de simetría | Manifestación física  
 ---------|---------------|-----------------|--------------------  
 1       | Ninguno       | —               | Espacio-tiempo plano  
-2       | Dimensión temporal | U(1)        | Carga eléctrica, materia/antimateria  
-3       | Tres dimensiones espaciales | SU(3) | Carga de color, confinamiento  
+2       | Dimensión temporal | U$1$        | Carga eléctrica, materia/antimateria  
+3       | Tres dimensiones espaciales | SU$3$ | Carga de color, confinamiento  
 4       | Espacio-tiempo completo | ? | Posible unificación o gravitación cuántica  
 
 - Cada $T_n$ se interpreta como **fibrado principal** con grupo estructural $G_n$.  
-- Los generadores de SU(3) se corresponden con las tres dimensiones espaciales x, y, z.
+- Los generadores de SU$3$ se corresponden con las tres dimensiones espaciales x, y, z.
 
 **Verbalización:**
 
 - Un fibrado principal es un objeto que asigna a cada punto de $\mathbb{R}^4$ un conjunto de fibras con simetría $G_n$.  
-- La acción de $G_n$ sobre la fibra determina cómo las propiedades físicas (como color) se manifiestan.
+- La acción de $G_n$ sobre la fibra determina cómo las propiedades físicas $como color$ se manifiestan.
 
 ---
 
 ## 5. Formalización del confinamiento
 
-Sea Sigma(t) la sección espacial de un quark con color $c_i$.  
+Sea Sigma$t$ la sección espacial de un quark con color $c_i$.  
 
 - Solo la combinación de los tres colores es observable:
 
 $$
-\Sigma_{\text{completo}}(t) = \Sigma_{\text{rojo}}(t) \cup \Sigma_{\text{verde}}(t) \cup \Sigma_{\text{azul}}(t)
+\Sigma_{\text{completo}}$t$ = \Sigma_{\text{rojo}}$t$ \cup \Sigma_{\text{verde}}$t$ \cup \Sigma_{\text{azul}}$t$
 $$
 
 - **Verbalización:**  
@@ -142,7 +142,7 @@ $$
 
 - La línea de mundo Gamma es continua en R4.  
 - Los doblamientos T_n introducen **niveles discretos** que generan simetrías y propiedades observables.  
-- Lo continuo (Gamma) y lo discreto (doblamientos) se combinan en un **marco aritmogeométrico**.
+- Lo continuo $Gamma$ y lo discreto $doblamientos$ se combinan en un **marco aritmogeométrico**.
 
 ---
 
@@ -202,7 +202,7 @@ $$
 - Sea rho la densidad de energía asociada a la sección espacial en el instante crítico t crítico.  
 - La energía local en el instante crítico se obtiene sumando toda la densidad de energía en la sección espacial coincidente.  
 - Para partículas con masas m uno y m dos, la densidad de energía se aproxima a la suma de las masas multiplicada por la velocidad de la luz al cuadrado, concentrada en la posición de coincidencia.  
-- La energía total liberada se aproxima a la suma de las masas por c al cuadrado: energía liberada aproximadamente igual a (m uno más m dos) por c al cuadrado.  
+- La energía total liberada se aproxima a la suma de las masas por c al cuadrado: energía liberada aproximadamente igual a $m uno más m dos$ por c al cuadrado.  
 
 **Interpretación narrativa:**  
 - Toda la masa de las partículas se convierte en energía en el instante de coincidencia espacial.

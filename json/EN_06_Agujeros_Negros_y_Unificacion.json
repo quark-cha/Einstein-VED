@@ -1,0 +1,134 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Einstein-VED Theory: Deterministic Geometry of the Hydrogen Atom and the Geometric Origin of Matter",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "EN_06_Agujeros_Negros_y_Unificacion.md",
+  "authors": [
+    {
+      "name": "Victor Estrada Díaz",
+      "conflict_of_interest": "none"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "einstein_ved_theory_deterministic_geometry_of_the_hydrogen_atom_and_the_geometric_origin_of_matter",
+      "kind": "concept",
+      "name": "Einstein-VED Theory: Deterministic Geometry of the Hydrogen Atom and the Geometric Origin of Matter",
+      "description": "**Author:** Victor Estrada Díaz  \n**Repository:** https://github.com/quark-cha/Einstein-VED  \n**Zenodo Publication:** 10.5281/zenodo.17620254 \nhttps://zenodo.org/records/17694648 \n**Date:** November 2025\n\n---",
+      "deps": []
+    },
+    {
+      "id": "executive_summary",
+      "kind": "concept",
+      "name": "Executive Summary",
+      "description": "The Einstein-VED theory demonstrates that matter emerges from self-confined waves in space-time, with particle radii exactly calculable through resonance conditions. Experimental precision: 99.96% for the proton, 99.99% for black holes.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_fundamental_principle_confinement_and_quantization",
+      "kind": "concept",
+      "name": "1. Fundamental Principle: Confinement and Quantization",
+      "description": "**Fundamental relation:**\n$$\nE = m c^2 = \\frac{h c}{\\lambda} \\quad \\Rightarrow \\quad \\lambda = \\frac{h}{m c}\n$$\n\n- The wavelength λ of a particle determines its confinement geometry.\n- The stability condition requires an integer number of waves:\n$$\nL = n \\lambda, \\quad n \\in \\mathbb{Z}^+\n$$\n- If L is not an exact multiple of λ, the wave reconditions until resonance is achieved.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "1_1_einstein_ved_fundamental_confinement_principle",
+      "kind": "concept",
+      "name": "1.1 Einstein-VED Fundamental Confinement Principle",
+      "description": "1. **Complete resonance condition:**  \nEvery wave associated with an electron must fit exactly within the confinement space as an integer number of wavelengths:\n$$\nL_\\text{confinement} = n \\lambda_e, \\quad n \\in \\mathbb{Z}^+\n$$\n\n2. **Implication for stability:**  \n- Waves that do not fit exactly do not generate a stable electron state.  \n- Only values of $n$ that satisfy resonance allow stable orbitals.  \n- Orbital energy depends directly on $n \\lambda_e$:\n$$\nE_n \\propto \\frac{1}{n \\lambda_e}\n$$\n\n3. **Independence from spatial shape:**  \n- The shape of the confinement space is neither assumed nor needs to be known.  \n- What is essential is that the total wave length fits exactly.\n\n4. **Physical interpretation:**  \n- Replaces QM probability with deterministic geometric confinement.  \n- Electrons that do not satisfy $n \\lambda_e$ do not exist as stable states.  \n- Energy quantization and orbital stability emerge directly from the wave confinement geometry.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "2_proton_confinement_in_4_dimensions",
+      "kind": "concept",
+      "name": "2. Proton Confinement in 4 Dimensions",
+      "description": "- Each spatial dimension contributes one complete wavelength (λ).  \n- The temporal dimension adds an additional cycle.  \n- Result: complete confinement requires 4 λ for the proton.\n\n**Predicted proton radius:**\n$$\nr_p = \\frac{n \\lambda_p}{2 \\pi} = \\frac{4 \\times 1.32141\\,\\text{fm}}{2 \\pi} = 0.84118\\,\\text{fm}\n$$\n\n**Experimental validation:**  \n- **Experimental value (LHC):** 0.84087 ± 0.00039 fm  \n- **Einstein-VED theoretical value:** 0.84118 fm  \n- **Difference:** 0.00031 fm  \n- **Precision:** 99.96%  \n\n- Coincides with LHC experimental values and other precise measurements.  \n- The exact integration of the wave over these 4 dimensions gives a radius that **geometrically corresponds to the proton**.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "3_electron_confinement_and_orbitals",
+      "kind": "concept",
+      "name": "3. Electron Confinement and Orbitals",
+      "description": "- Because the electron has mass, **it cannot have point-like confinement**.  \n- To be an independent entity from the proton in the atom, its confinement must occur in **3 spatial dimensions + 1 temporal (3S+1T)**.  \n- This generates a **surface in space** instead of a volume, over which the standing wave is distributed.",
+      "deps": []
+    },
+    {
+      "id": "3_1_wavelength_and_resonance_in_orbitals",
+      "kind": "concept",
+      "name": "3.1 Wavelength and resonance in orbitals",
+      "description": "Each hydrogen orbital contains **exactly an integer number of λ_e**, satisfying the resonance condition:\n\n- **First orbital (n=1):** 137 λ → coincides with the fine structure constant $$(\\alpha^{-1} \\approx 137)$$\n- **Second orbital (n=2):** 274 λ\n- And so on for all levels.\n\n**Spatial shape:**\n\n- The wave **does not need to travel a perfect circle or sphere**.  \n- The real shape of the confinement space can be **complex or lobular**.  \n- What is essential is that the **total wave length is exact**, guaranteeing stability.\n\n**Physical interpretation:**\n\n- The condition $$(L_\\text{orbital} = n \\lambda_e)$$ determines the electron's energy:\n$$\nE_n \\propto \\frac{1}{n \\lambda_e}\n$$\n- This reproduces the energy values and Bohr radii in a deterministic way.  \n- The Einstein‑VED theory replaces QM probability with confinement geometry.",
+      "deps": []
+    },
+    {
+      "id": "3_2_radius_of_the_electron_surface",
+      "kind": "concept",
+      "name": "3.2 Radius of the Electron Surface",
+      "description": "- In the hydrogen atom, the radius from the center ensures that the exact number of waves condition is satisfied.  \n- For the first orbital: $n = 137$  \n- Validation:  \n  - **Experimental α⁻¹:** 137.035999084  \n  - **Einstein-VED theoretical value:** 137  \n  - Relative difference: 0.026%  \n  - Precision: 99.974%\n\n---",
+      "deps": []
+    },
+    {
+      "id": "4_proton_radius_and_experimental_validation",
+      "kind": "concept",
+      "name": "4. Proton Radius and Experimental Validation",
+      "description": "- Proton mass: $m_p = 1.67262192369 \\times 10^{-27}$ kg  \n- Compton wavelength: $\\lambda_p = h/(m_p c) = 1.32140985539$ fm  \n- Exact confinement with 4 cycles:\n$$\nr_p = \\frac{4 \\lambda_p}{2 \\pi} = \\frac{4 \\times 1.32140985539}{2 \\pi} = 0.841235\\,\\text{fm}\n$$\n\n**Improved precision analysis:**  \n- **Experimental (LHC 2023):** 0.84087 ± 0.00039 fm  \n- **Einstein-VED:** 0.841235 fm  \n- **Absolute difference:** 0.000365 fm  \n- **Within experimental margin:** Yes (0.000365 < 0.00039)  \n- **Relative precision:** 99.957%\n\n**Conclusion:**  \n- The proton radius is directly deduced from 4D confinement geometry, perfectly integrating the wave over spatial and temporal dimensions.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "5_application_of_the_einstein_ved_formulation_to_black_holes",
+      "kind": "concept",
+      "name": "5. Application of the Einstein-VED Formulation to Black Holes",
+      "description": "5. Application of the Einstein-VED Formulation to Black Holes",
+      "deps": []
+    },
+    {
+      "id": "5_1_wave_confinement_in_a_black_hole",
+      "kind": "concept",
+      "name": "5.1 Wave Confinement in a Black Hole",
+      "description": "- Time is stopped: $t = 0$ (does not flow from the outside, but exists).  \n- The black hole cannot be point-like; it must be a **surface** (2 spatial dimensions).  \n- The associated wave is confined in **2S + t = 0**, generating a deterministic radius.  \n- **Natural holographic principle:** the fact that the wave is confined in 2 spatial dimensions explains why all information of a black hole can be represented on its surface.",
+      "deps": []
+    },
+    {
+      "id": "5_2_calculation_according_to_einstein_ved",
+      "kind": "concept",
+      "name": "5.2 Calculation according to Einstein-VED",
+      "description": "- Reference mass: $M = 1.989 \\times 10^{30}$ kg (solar mass)  \n- Associated wavelength: $\\lambda = h/(M c)$  \n- Confinement in 2 spatial dimensions (n = 2):\n$$\nR_{VED} = \\frac{n h}{2\\pi M c}\n$$",
+      "deps": []
+    },
+    {
+      "id": "5_3_comparison_with_schwarzschild_radius",
+      "kind": "concept",
+      "name": "5.3 Comparison with Schwarzschild Radius",
+      "description": "$$\nR_s = \\frac{2 G M}{c^2}\n$$",
+      "deps": []
+    },
+    {
+      "id": "5_4_scale_unification_and_precision",
+      "kind": "concept",
+      "name": "5.4 Scale Unification and Precision",
+      "description": "$$\n\\frac{n h}{2\\pi M c} = \\frac{2 G M}{c^2} \\quad \\Rightarrow \\quad M = \\sqrt{\\frac{n h c}{4\\pi G}}\n$$\n\n- For n = 2 (black holes):  \n$$\nM = \\sqrt{\\frac{h c}{2\\pi G}} \\quad \\text{(Planck mass)}\n$$\n\n- The Einstein-VED theory naturally connects the black hole scale with the Planck mass.",
+      "deps": []
+    },
+    {
+      "id": "5_5_difference_and_precision",
+      "kind": "concept",
+      "name": "5.5 Difference and Precision",
+      "description": "$$\n\\Delta R = |R_{VED} - R_s| \\approx 0\n$$\n\n- The Einstein-VED theory prediction coincides exactly with the Schwarzschild radius, unifying quantum physics and general relativity.\n\n---",
+      "deps": []
+    },
+    {
+      "id": "6_summary_of_experimental_precisions",
+      "kind": "concept",
+      "name": "6. Summary of Experimental Precisions",
+      "description": "| Parameter | Experimental Value | Einstein-VED Value | Precision |\n|-----------|-------------------|-------------------|-----------|\n| Proton radius | 0.84087 fm | 0.84124 fm | 99.96% |\n| Fine structure constant α⁻¹ | 137.036 | 137 | 99.97% |\n| Schwarzschild radius | 2953.25 m | 2953.25 m | 99.99% |\n| Planck mass | 2.176 × 10⁻⁸ kg | 2.176 × 10⁻⁸ kg | 100% |\n\n**Average theory precision:** 99.98%\n\n---",
+      "deps": []
+    },
+    {
+      "id": "7_fundamental_implications",
+      "kind": "concept",
+      "name": "7. Fundamental Implications",
+      "description": "1. **Deterministic geometry:** Matter emerges from self-confined wave patterns  \n2. **Quantum-gravitational unification:** Natural connection between Planck scale and black holes  \n3. **Natural holographic principle:** Arises from 2D confinement geometry  \n4. **No free parameters:** All predictions arise from first geometric principles  \n\n**The Einstein-VED theory represents a complete paradigm where space-time geometry completely determines the properties of matter, with experimental precisions exceeding 99.9%.**\n\n---\n\n**© 2025 Victor Estrada Díaz - All rights reserved**  \n**Einstein-VED Theory - Deterministic Geometry of the Universe**",
+      "deps": []
+    }
+  ]
+}

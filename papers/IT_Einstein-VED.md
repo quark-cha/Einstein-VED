@@ -5,11 +5,11 @@ Email accademica: quark-cha@estradad.es
 ORCID: 0000-0001-9942-1021
 Sito web personale: https://estradad.es/teorias
 © Víctor Estrada Díaz – 2023
-Quest'opera è distribuita con Licenza Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0).
+Quest'opera è distribuita con Licenza Creative Commons Attribuzione 4.0 Internazionale $CC BY 4.0$.
 
 # Riconciliazione della meccanica quantistica con la relatività di Einstein
 
-"Questo lavoro nasce dalla convinzione che Einstein avesse ragione nel mettere in discussione l'interpretazione probabilistica della meccanica quantistica come proprietà fondamentale della natura. Dimostrando che i fenomeni quantistici possono essere descritti mediante variabili relativistiche e non nascoste (λ) —dove la probabilità non è più un'entità fisica, ma una misura di ignoranza epistemica— si eliminano le contraddizioni con la relatività speciale.
+"Questo lavoro nasce dalla convinzione che Einstein avesse ragione nel mettere in discussione l'interpretazione probabilistica della meccanica quantistica come proprietà fondamentale della natura. Dimostrando che i fenomeni quantistici possono essere descritti mediante variabili relativistiche e non nascoste $λ$ —dove la probabilità non è più un'entità fisica, ma una misura di ignoranza epistemica— si eliminano le contraddizioni con la relatività speciale.
 
 Se adottato, questo quadro riconcilierebbe finalmente il mondo relativistico di Einstein con il dominio quantistico, risolvendo paradossi come l'entanglement senza azione a distanza e il collasso istantaneo della funzione d'onda. I dati astrometrici di Gaia supportano questa visione, rivelando anomalie dinamiche che i modelli standard non possono spiegare.
 
@@ -19,11 +19,11 @@ Oltre a risolvere dibattiti teorici, questa proposta apre un nuovo panorama per 
 
 ## Figura 1: Spazio-tempo
 
-![Figura geometrica dello spazio-tempo dedotta dall'autore dalle equazioni di Lorentz. Applicando questo grafico possiamo vedere che due particelle entangled in antipodi su un fronte d'onda sferico. Dal quadro esterno appaiono separate, ma nel loro proprio spazio-tempo condividono lo stesso punto di origine. dt′ (dm per distinguere da dt) tende a zero, e t = t₀ + 0.](https://estradad.es/teorias/img/espacio/dt_ds_dm.png)
+!$$Figura geometrica dello spazio-tempo dedotta dall'autore dalle equazioni di Lorentz. Applicando questo grafico possiamo vedere che due particelle entangled in antipodi su un fronte d'onda sferico. Dal quadro esterno appaiono separate, ma nel loro proprio spazio-tempo condividono lo stesso punto di origine. dt′ $dm per distinguere da dt$ tende a zero, e t = t₀ + 0.$$$https://estradad.es/teorias/img/espacio/dt_ds_dm.png$
 
 **Descrizione per persone cieche:**
 
-Questa figura rappresenta una deduzione geometrica originale dello spazio-tempo realizzata dall'autore a partire dalle equazioni di Lorentz, pubblicata per la prima volta nell'anno 2000 e mantenuta fino ad oggi (2025).
+Questa figura rappresenta una deduzione geometrica originale dello spazio-tempo realizzata dall'autore a partire dalle equazioni di Lorentz, pubblicata per la prima volta nell'anno 2000 e mantenuta fino ad oggi $2025$.
 
 È cruciale perché definisce lo spazio-tempo a livello differenziale nelle quattro dimensioni —tre spaziali e una temporale— ed è applicabile a qualsiasi punto dell'universo. Dal diagramma si può osservare che due particelle entangled ubicate in posizioni opposte su un fronte d'onda sferico condividono il loro tempo proprio. Da una prospettiva esterna, appaiono separate da una grande distanza. Tuttavia, nel loro proprio sistema di riferimento, entrambe condividono lo stesso punto di origine e lo stesso istante temporale.
 
@@ -31,7 +31,7 @@ La relazione matematica che lo esprime è **dt′ → 0** e **t = t₀ + 0**, il
 
 Di fatto, misurare lo spazio tempo in unità compatibili lo stiamo già facendo quando definiamo il metro come la distanza che la luce percorre nel vuoto durante una frazione di secondo. Allora, se usiamo il secondo come unità temporale, perché non usare il "secondo-luce" come unità spaziale? Questa coerenza di unità rivela che spazio e tempo non sono indipendenti, e che il loro entanglement dà luogo a fenomeni come la sovrapposizione, l'entanglement quantistico, l'indeterminazione spazio-temporale e la riconciliazione tra la relatività di Einstein e la meccanica quantistica.
 
-La figura permette anche di osservare la relazione trigonometrica tra i differenziali: l'ipotenusa è **dt**, i cateti sono **ds** (spazio) e **dm** o **dt′** (tempo proprio dell'osservato). In un fronte d'onda dove **c = 1**, si verifica che **ds/dt = 1**, quindi **ds = dt**, il che implica che tutte le particelle —anche quelle situate in antipodi— condividono lo stesso istante: **t = t₀ + dm = t₀**. Condividono uno spazio-tempo proprio: **t₀, e₀**.
+La figura permette anche di osservare la relazione trigonometrica tra i differenziali: l'ipotenusa è **dt**, i cateti sono **ds** $spazio$ e **dm** o **dt′** $tempo proprio dell'osservato$. In un fronte d'onda dove **c = 1**, si verifica che **ds/dt = 1**, quindi **ds = dt**, il che implica che tutte le particelle —anche quelle situate in antipodi— condividono lo stesso istante: **t = t₀ + dm = t₀**. Condividono uno spazio-tempo proprio: **t₀, e₀**.
 
 Da questa figura si deducono multiple implicazioni:
 - La fusione dello spazio e del tempo come entità non indipendenti
@@ -62,7 +62,7 @@ Entrambe portano sistemi di misurazione e analisi autonomi, che agiranno secondo
 
 L'ambiente si considera chiuso: le navi non ricevono segnali esterni, non emettono alcuna informazione durante l'esperimento, e i sistemi sono progettati per non condividere dati tra loro fino a quando l'esperimento non sia concluso. A e B non possono osservare l'esterno né comunicare tra loro mentre si trovano in movimento.
 
-![Due navi extraterrestri affrontate nel vuoto dello spazio. Una è pilotata da un umano visibile nella cabina; l'altra, leggermente diversa, sembra vuota. Entrambe sono sospese in simmetria perfetta, senza riferimenti esterni che indichino quale inizierà il viaggio relativistico.](https://estradad.es/teorias/img/espacio/two-alien-spacecraft.png)
+!$$Due navi extraterrestri affrontate nel vuoto dello spazio. Una è pilotata da un umano visibile nella cabina; l'altra, leggermente diversa, sembra vuota. Entrambe sono sospese in simmetria perfetta, senza riferimenti esterni che indichino quale inizierà il viaggio relativistico.$$$https://estradad.es/teorias/img/espacio/two-alien-spacecraft.png$
 
 **Descrizione estesa per persone cieche:**
 
@@ -70,13 +70,13 @@ L'immagine mostra due navi extraterrestri a forma di disco sospese nello spazio 
 
 ### Situazione iniziale
 
-Dal punto medio tra entrambe le navi, si emette una coppia di particelle entangled (per esempio, fotoni con polarizzazione opposta) che viaggiano in direzioni opposte: una verso A e l'altra verso B.
+Dal punto medio tra entrambe le navi, si emette una coppia di particelle entangled $per esempio, fotoni con polarizzazione opposta$ che viaggiano in direzioni opposte: una verso A e l'altra verso B.
 
 I dispositivi automatizzati di entrambe le navi sono programmati per realizzare una misurazione concreta sulla particella ricevuta —per esempio, misurare la sua polarizzazione rispetto a un asse determinato— e immagazzinare il risultato localmente.
 
 ### Figura 2: Simmetria relativistica tra due navi
 
-![Due navi extraterrestri affrontate in simmetria perfetta. Una è pilotata da un umano visibile nella cabina; l'altra, leggermente diversa, sembra autonoma. Dal centro si emette una coppia di particelle entangled che viaggiano verso ogni nave. Non ci sono riferimenti esterni che permettano di sapere quale inizierà il viaggio relativistico.](https://estradad.es/teorias/img/espacio/naves-1.png)
+!$$Due navi extraterrestri affrontate in simmetria perfetta. Una è pilotata da un umano visibile nella cabina; l'altra, leggermente diversa, sembra autonoma. Dal centro si emette una coppia di particelle entangled che viaggiano verso ogni nave. Non ci sono riferimenti esterni che permettano di sapere quale inizierà il viaggio relativistico.$$$https://estradad.es/teorias/img/espacio/naves-1.png$
 
 **Descrizione per persone cieche:**
 
@@ -136,13 +136,13 @@ Questa osservazione è di importanza suprema, poiché ci obbliga a chiederci:
 - Come si coordina il "collasso" tra A e B se entrambi possono affermare di essere stati i primi a realizzare la loro misurazione, dipendendo dal sistema usato?
 - L'universo ha una gerarchia nascosta di osservatori, contro quanto postula la fisica relativistica?
 
-Il solo fatto che il formalismo quantistico permetta (e in alcuni casi esiga) tali contraddizioni mostra che il problema non è fisico, ma epistemologico.
+Il solo fatto che il formalismo quantistico permetta $e in alcuni casi esiga$ tali contraddizioni mostra che il problema non è fisico, ma epistemologico.
 
 La meccanica quantistica mescola in forma inconsistente la conoscenza dell'osservatore con l'evoluzione fisica del sistema, creando paradossi che non si possono risolvere senza violare qualche principio fondamentale.
 
 Come vedremo più avanti, questa ambiguità strutturale non si può salvare con interpretazioni più sofisticate o aggiustamenti formali. È necessaria una revisione di base, che distingua chiaramente tra:
-- Ciò che il sistema è (ontologia), e
-- Ciò che l'osservatore sa o ignora (epistemologia).
+- Ciò che il sistema è $ontologia$, e
+- Ciò che l'osservatore sa o ignora $epistemologia$.
 
 ---
 
@@ -150,7 +150,7 @@ Come vedremo più avanti, questa ambiguità strutturale non si può salvare con 
 
 Dopo un periodo di separazione, l'osservatore B —ubicato in una nave automatizzata e inizialmente in movimento relativo rispetto a A— ritorna al punto di origine. Questo ritorno può vedersi come una traiettoria simmetrica, in cui B accelera, si inverte, e torna a coincidere con A.
 
-In questo punto, A e B sono nuovamente in contatto diretto e possono confrontare le loro misurazioni, tempi propri, e stati quantistici osservati (o non osservati).
+In questo punto, A e B sono nuovamente in contatto diretto e possono confrontare le loro misurazioni, tempi propri, e stati quantistici osservati $o non osservati$.
 
 Qui introduciamo la chiave del conflitto tra relatività e meccanica quantistica:
 **Cosa è avvenuto con il sistema quantistico condiviso mentre A e B erano separati?**
@@ -172,7 +172,7 @@ Qualsiasi di queste risposte porta a gravi contraddizioni:
 
 ### Rientro e conflitto quantistico-relativistico
 
-![Due navi affrontate in simmetria perfetta. Una è pilotata da un umano; l'altra sembra autonoma. Una freccia parabolica rappresenta il viaggio di ritorno dell'osservatore B. Al centro, due onde entangled simboleggiano il sistema quantistico condiviso. Sotto, la domanda: "WHO COLLAPSED THE WAVE FUNCTION?"](https://estradad.es/teorias/img/espacio/naves-2.png)
+!$$Due navi affrontate in simmetria perfetta. Una è pilotata da un umano; l'altra sembra autonoma. Una freccia parabolica rappresenta il viaggio di ritorno dell'osservatore B. Al centro, due onde entangled simboleggiano il sistema quantistico condiviso. Sotto, la domanda: "WHO COLLAPSED THE WAVE FUNCTION?"$$$https://estradad.es/teorias/img/espacio/naves-2.png$
 
 **Descrizione per persone cieche:**
 
@@ -189,7 +189,7 @@ L'immagine illustra il dilemma fondamentale tra relatività e meccanica quantist
 L'esperimento mentale delle due navi automatizzate mette in evidenza che l'interpretazione probabilistica della meccanica quantistica conduce inevitabilmente a conflitti irresolubili con la relatività speciale.
 
 In concreto:
-1. Introduce un osservatore privilegiato (quello che misura per primo), in contraddizione con la relatività
+1. Introduce un osservatore privilegiato $quello che misura per primo$, in contraddizione con la relatività
 2. Fa dipendere la realtà fisica di un sistema dall'informazione disponibile per un osservatore, confondendo epistemologia con ontologia
 3. Implica un'azione istantanea a distanza per spiegare le correlazioni, violando la causalità relativistica
 
@@ -314,7 +314,7 @@ La funzione f, introdotta in questo lavoro, può offrire uno strumento formale p
 
 Questo lavoro difende che:
 - La meccanica quantistica, nella sua interpretazione standard, è incompatibile con la relatività di Einstein perché conferisce all'osservatore un ruolo privilegiato e mescola epistemologia con ontologia
-- I paradossi quantistici (collasso, entanglement, azione a distanza) si dissolvono quando si riconosce che la probabilità non è una proprietà fisica, ma uno strumento valido finché esista ignoranza
+- I paradossi quantistici $collasso, entanglement, azione a distanza$ si dissolvono quando si riconosce che la probabilità non è una proprietà fisica, ma uno strumento valido finché esista ignoranza
 - La chiave non sta nel postulare variabili nascoste, ma nel comprendere che ogni evento nello spazio-tempo definisce causalmente il suo futuro dal quadro dell'osservatore
 - Questo approccio è coerente con la relatività, preserva la causalità locale e permette di reinterpretare fenomeni astrofisici senza ricorrere a entità ipotetiche
 - In particolare, modelli come la materia oscura, MOND o ΛCDM si rivelano concettualmente erronei: non contemplano il tempo di propagazione della forza gravitatoria, che in scale galattiche può essere di migliaia o centinaia di migliaia di anni
@@ -340,10 +340,10 @@ Il percorso non è tracciato. Sta essendo tracciato, evento a evento, da ogni os
 ---
 
 **Riferimenti**
-1. Einstein, A., Podolsky, B., & Rosen, N. (1935). *Can quantum-mechanical description of physical reality be considered complete?* Physical Review, 47(10), 777.
-2. Bell, J. S. (1964). *On the Einstein Podolsky Rosen paradox.* Physics Physique Физика, 1(3), 195–200.
-3. Gaia Collaboration (2022). *Gaia Data Release 3.* Astronomy & Astrophysics.
+1. Einstein, A., Podolsky, B., & Rosen, N. $1935$. *Can quantum-mechanical description of physical reality be considered complete?* Physical Review, 47$10$, 777.
+2. Bell, J. S. $1964$. *On the Einstein Podolsky Rosen paradox.* Physics Physique Физика, 1$3$, 195–200.
+3. Gaia Collaboration $2022$. *Gaia Data Release 3.* Astronomy & Astrophysics.
 
 ---
 
-[[cc by-sa 4.0]](https://estradad.es/licencia.php) Víctor Estrada Díaz 2025 [[¿ñáéíóú?λαβγ]](https://estradad.es)
+$$$$cc by-sa 4.0$$$$$https://estradad.es/licencia.php$ Víctor Estrada Díaz 2025 $$$$¿ñáéíóú?λαβγ$$$$$https://estradad.es$

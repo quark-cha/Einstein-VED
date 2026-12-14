@@ -1,0 +1,239 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Einstein-VED Theory: Deterministic Geometric Unification",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "EN_01_Resumen_Ejecutivo.md",
+  "authors": [
+    {
+      "name": "Victor Estrada Díaz",
+      "conflict_of_interest": "none"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "einstein_ved_theory_deterministic_geometric_unification",
+      "kind": "concept",
+      "name": "Einstein-VED Theory: Deterministic Geometric Unification",
+      "description": "**Author:** Victor Estrada Díaz  \n**Repository:** https://github.com/quark-cha/Einstein-VED  \n**Date:** November 2025\n\n---",
+      "deps": []
+    },
+    {
+      "id": "fundamental_postulates",
+      "kind": "concept",
+      "name": "Fundamental Postulates",
+      "description": "Fundamental Postulates",
+      "deps": []
+    },
+    {
+      "id": "1_extended_equivalence_principle",
+      "kind": "concept",
+      "name": "1. Extended Equivalence Principle",
+      "description": "Matter = Energy = Structured space-time",
+      "deps": []
+    },
+    {
+      "id": "2_geometric_determinism",
+      "kind": "concept",
+      "name": "2. Geometric Determinism",
+      "description": "Quantum probability is epistemological, not ontological",
+      "deps": []
+    },
+    {
+      "id": "3_confinement_by_standing_waves",
+      "kind": "concept",
+      "name": "3. Confinement by Standing Waves",
+      "description": "L = nλ (geometric quantization condition)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "confinement_geometry",
+      "kind": "concept",
+      "name": "Confinement Geometry",
+      "description": "Confinement Geometry",
+      "deps": []
+    },
+    {
+      "id": "dimensionality_and_statistics",
+      "kind": "concept",
+      "name": "Dimensionality and Statistics",
+      "description": "| Particle | Confinement | Dimension | Characteristic n |\n|----------|-------------|-----------|------------------|\n| Proton | Volumetric | 3D | n = 4 |\n| Electron | Surface | 2D | n = 137 |\n| Photon | Unconfined | 0D | n = 0 |",
+      "deps": []
+    },
+    {
+      "id": "fundamental_equation",
+      "kind": "concept",
+      "name": "Fundamental Equation",
+      "description": "Particle_radius = (n × λ) / (2π)  \nwhere λ = h/(m·c)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "reinterpretation_of_particles",
+      "kind": "concept",
+      "name": "Reinterpretation of Particles",
+      "description": "Reinterpretation of Particles",
+      "deps": []
+    },
+    {
+      "id": "proton_as_3d_wave",
+      "kind": "concept",
+      "name": "Proton as 3D Wave",
+      "description": "n = 4 → 4 space-time dimensions  \nPredicted radius: 0.84118 fm  \nExperimental: 0.84087 ± 0.014 fm  \nPrecision: 99.96%",
+      "deps": []
+    },
+    {
+      "id": "electron_as_2d_surface",
+      "kind": "concept",
+      "name": "Electron as 2D Surface",
+      "description": "n = 137 = α⁻¹ (fine structure constant)  \nNOT a point particle - IS a complete surface",
+      "deps": []
+    },
+    {
+      "id": "quarks_as_geometric_dipoles",
+      "kind": "concept",
+      "name": "Quarks as Geometric Dipoles",
+      "description": "3 colors = anchoring to 3 spatial dimensions  \nCannot be isolated → dipole rupture creates jets",
+      "deps": []
+    },
+    {
+      "id": "neutron_as_composite_system",
+      "kind": "concept",
+      "name": "Neutron as Composite System",
+      "description": "Neutron = Proton(n=4) + Electron + Antineutrino  \nPredicted radius: 0.84367 fm vs Experimental: ≈ 0.842 fm\n\n---",
+      "deps": []
+    },
+    {
+      "id": "resolution_of_quantum_paradoxes",
+      "kind": "concept",
+      "name": "Resolution of Quantum Paradoxes",
+      "description": "Resolution of Quantum Paradoxes",
+      "deps": []
+    },
+    {
+      "id": "end_of_collapse",
+      "kind": "concept",
+      "name": "End of Collapse",
+      "description": "NO collapse - geometry always defined",
+      "deps": []
+    },
+    {
+      "id": "entanglement",
+      "kind": "concept",
+      "name": "Entanglement",
+      "description": "SHARED space-time geometry",
+      "deps": []
+    },
+    {
+      "id": "superposition",
+      "kind": "concept",
+      "name": "Superposition",
+      "description": "Ignorance of specific geometry",
+      "deps": []
+    },
+    {
+      "id": "double_slit",
+      "kind": "concept",
+      "name": "Double Slit",
+      "description": "Complete surface interacts with both slits",
+      "deps": []
+    },
+    {
+      "id": "quantum_statistics",
+      "kind": "concept",
+      "name": "Quantum Statistics",
+      "description": "Bose-Einstein (3D) vs Fermi-Dirac (2D)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "experimental_evidence",
+      "kind": "concept",
+      "name": "Experimental Evidence",
+      "description": "| Prediction | VED | Experimental | Precision |\n|------------|-----|--------------|-----------|\n| Proton radius | 0.84118 fm | 0.84087 fm | 99.96% |\n| Neutron radius | 0.84367 fm | ≈ 0.842 fm | 99.8% |\n| Bohr radius | 5.291e-11 m | 5.291e-11 m | 100% |\n\n---",
+      "deps": []
+    },
+    {
+      "id": "testable_predictions",
+      "kind": "concept",
+      "name": "Testable Predictions",
+      "description": "Testable Predictions",
+      "deps": []
+    },
+    {
+      "id": "quantitative_predictions",
+      "kind": "concept",
+      "name": "Quantitative Predictions",
+      "description": "- Pion mass from meson geometry\n- Proton magnetic moment: 0.01% precision\n- 2D↔3D dimensional transitions",
+      "deps": []
+    },
+    {
+      "id": "crucial_experiments",
+      "kind": "concept",
+      "name": "Crucial Experiments",
+      "description": "- Deep-inelastic scattering at 10⁻¹³ m\n- Single electron interferometry\n- Precision of fundamental constants\n\n---",
+      "deps": []
+    },
+    {
+      "id": "technological_applications",
+      "kind": "concept",
+      "name": "Technological Applications",
+      "description": "Technological Applications",
+      "deps": []
+    },
+    {
+      "id": "deterministic_electronics",
+      "kind": "concept",
+      "name": "Deterministic Electronics",
+      "description": "- Semiconductors with atomic precision\n- Elimination of chip variability\n- Band gaps calculated geometrically",
+      "deps": []
+    },
+    {
+      "id": "quantum_materials",
+      "kind": "concept",
+      "name": "Quantum Materials",
+      "description": "- Superconductors with predictable Tc\n- Designed topological insulators\n- Exact properties of 2D materials",
+      "deps": []
+    },
+    {
+      "id": "new_technologies",
+      "kind": "concept",
+      "name": "New Technologies",
+      "description": "- Precise molecular electronics\n- Deterministic quantum photonics\n- Atomic precision sensors\n\n---",
+      "deps": []
+    },
+    {
+      "id": "philosophical_implications",
+      "kind": "concept",
+      "name": "Philosophical Implications",
+      "description": "Philosophical Implications",
+      "deps": []
+    },
+    {
+      "id": "end_of_copenhagen",
+      "kind": "concept",
+      "name": "End of Copenhagen",
+      "description": "Standard QM is effective description, not fundamental",
+      "deps": []
+    },
+    {
+      "id": "scientific_realism",
+      "kind": "concept",
+      "name": "Scientific Realism",
+      "description": "Particles have defined properties",
+      "deps": []
+    },
+    {
+      "id": "unification",
+      "kind": "concept",
+      "name": "Unification",
+      "description": "General Relativity + Quantum Mechanics = Deterministic Geometry\n\n---",
+      "deps": []
+    },
+    {
+      "id": "conclusion",
+      "kind": "concept",
+      "name": "Conclusion",
+      "description": "- ✅ Replaces probability with geometric determinism\n- ✅ Explains paradoxes from space-time geometry\n- ✅ Predicts with verified experimental precision\n- ✅ Unifies quantum physics and relativity\n- ✅ Enables new technologies\n\n**Einstein was right:** The universe is geometrically deterministic.\n\n---\n\n*Einstein-VED Theory - Victor Estrada Díaz - December 2024*",
+      "deps": []
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "ADEC_nodes_input_v1",
+  "title": "Einstein-VED: Deterministic Theory of the Hydrogen Atom",
+  "version": "1.0",
+  "validation_mode": "article_analysis",
+  "source": "readme.md",
+  "authors": [],
+  "nodes": [
+    {
+      "id": "einstein_ved_deterministic_theory_of_the_hydrogen_atom",
+      "kind": "concept",
+      "name": "Einstein-VED: Deterministic Theory of the Hydrogen Atom",
+      "description": "Einstein-VED: Deterministic Theory of the Hydrogen Atom",
+      "deps": []
+    },
+    {
+      "id": "readme_english_espa_ol",
+      "kind": "concept",
+      "name": "README (English / Español)",
+      "description": "---",
+      "deps": []
+    },
+    {
+      "id": "english",
+      "kind": "concept",
+      "name": "🇬🇧 English",
+      "description": "🇬🇧 English",
+      "deps": []
+    },
+    {
+      "id": "overview",
+      "kind": "concept",
+      "name": "Overview",
+      "description": "**Einstein-VED** is a deterministic, geometric theory of the hydrogen atom that resolves Einstein’s long-standing objection to quantum probability. It derives exact values for atomic structure, including the proton radius, without relying on statistical models.",
+      "deps": []
+    },
+    {
+      "id": "key_contributions",
+      "kind": "concept",
+      "name": "Key Contributions",
+      "description": "- Resolves the quantum measurement problem with exact geometric confinement.\n- Derives the proton radius as **0.84118 fm**, matching experimental values with >99.9% precision.\n- Defines the first orbital radius as **137 × λ_Cpaton**, linking it to the fine-structure constant.\n- Models the proton as confined in **3D + time**, and the electron in **2D + time**.\n- Eliminates the need for wavefunction collapse and probabilistic interpretation.",
+      "deps": []
+    },
+    {
+      "id": "accessibility_and_ethics",
+      "kind": "concept",
+      "name": "Accessibility and Ethics",
+      "description": "- Published in **five languages**: Spanish, English, French, Italian, Czech.\n- Fully accessible for blind readers with narration and tactile diagrams.\n- Licensed under **CC BY-SA 4.0** and the **Estrada Ethical Principles**, which prohibit manipulation, exclusion, or unethical use.",
+      "deps": []
+    },
+    {
+      "id": "citation",
+      "kind": "concept",
+      "name": "Citation",
+      "description": "Zenodo DOI: [10.5281/zenodo.17620254](https://doi.org/10.5281/zenodo.17620254)\n\n---",
+      "deps": []
+    },
+    {
+      "id": "espa_ol",
+      "kind": "concept",
+      "name": "🇪🇸 Español",
+      "description": "🇪🇸 Español",
+      "deps": []
+    },
+    {
+      "id": "descripci_n_general",
+      "kind": "concept",
+      "name": "Descripción general",
+      "description": "**Einstein-VED** es una teoría geométrica y determinista del átomo de hidrógeno que resuelve la antigua objeción de Einstein a la probabilidad cuántica. Deriva valores exactos para la estructura atómica, incluido el radio del protón, sin recurrir a modelos estadísticos.",
+      "deps": []
+    },
+    {
+      "id": "aportaciones_clave",
+      "kind": "concept",
+      "name": "Aportaciones clave",
+      "description": "- Resuelve el problema de la medida cuántica mediante confinamiento geométrico exacto.\n- Deriva el radio del protón como **0.84118 fm**, coincidente con los valores experimentales con más del 99.9% de precisión.\n- Define el radio del primer orbital como **137 × λ_Cpaton**, vinculado a la constante de estructura fina.\n- Modela el protón como confinado en **3D + tiempo**, y el electrón en **2D + tiempo**.\n- Elimina la necesidad de colapso de la función de onda y de interpretación probabilística.",
+      "deps": []
+    },
+    {
+      "id": "accesibilidad_y_tica",
+      "kind": "concept",
+      "name": "Accesibilidad y ética",
+      "description": "- Publicado en **cinco idiomas**: español, inglés, francés, italiano, checo.\n- Totalmente accesible para personas ciegas, con narración y diagramas táctiles.\n- Licencia dual: **CC BY-SA 4.0** y **Principios Éticos Estrada**, que prohíben la manipulación, la exclusión y el uso no ético.",
+      "deps": []
+    },
+    {
+      "id": "cita",
+      "kind": "concept",
+      "name": "Cita",
+      "description": "Zenodo DOI: [10.5281/zenodo.17620254](https://doi.org/10.5281/zenodo.17620254)",
+      "deps": []
+    }
+  ]
+}

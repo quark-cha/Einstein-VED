@@ -1,0 +1,302 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {{ box-sizing: border-box; }}
+body {{
+    font-family: "DejaVu Sans", "Noto Sans", "Arial", sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}}
+.container {{
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 15mm;
+}}
+img {{
+    max-width: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    display: block;
+    margin: 1em auto;
+}}
+pre {{
+    background: #f6f8fa;
+    padding: 10px;
+    border-radius: 6px;
+    overflow: auto;
+    max-width: 100%;
+}}
+code {{ font-family: monospace; }}
+table {{
+    width: 100% !important;
+    max-width: 100% !important;
+    border-collapse: collapse;
+}}
+</style>
+<script>
+window.MathJax = {{
+  tex: {{
+    inlineMath: [['$', '$'], ['\(', '\)']],
+    displayMath: [['$$', '$$'], ['\[', '\]']]
+  }},
+  svg: {{ fontCache: 'global' }},
+  options: {{
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }}
+}};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+<div class="container">
+<h1>Geometría plegada del espacio-tiempo: partículas como cilindros espacio-temporales y origen geométrico de las cargas</h1>
+<h2>Aclaraciones complementarias a la teoría Einstein-VED</h2>
+<p>Este documento proporciona explicaciones adicionales y ampliaciones a la teoría original Einstein-VED, haciendo énfasis en interpretaciones geométricas, tiempo propio y efectos relacionados con la masa.<br />
+Sirve como complemento al trabajo original documentado en Zenodo:  </p>
+<p><a href="https://estradad.es/teorias/pdf/ES_Teoria_Einstein-VED.pdf">La teoría que reconciliará la Mecánica Cuántica con la Relatividad de Einstein (PDF en español)</a>  </p>
+<ul>
+<li><a href="https://zenodo.org/records/17203234">Registro en Zenodo</a>  </li>
+<li><a href="https://orcid.org/0000-0001-9942-1021">ORCID</a>  </li>
+<li><a href="https://estradad.es/licencia.php">Licencia</a></li>
+<li><a href="https://estradad.es">Web</a></li>
+</ul>
+<h2>1. Resumen</h2>
+<p>Se propone un marco conceptual donde las partículas no son puntos, sino <strong>cilindros espacio-temporales</strong> extendidos a lo largo de su historia temporal completa.  </p>
+<ul>
+<li>Todos los instantes son reales, formando un objeto tetradimensional en \(\mathbb{R}^4\).  </li>
+<li>Las propiedades físicas emergen de una serie numerable de <strong>doblamientos discretos</strong>, \(T_n\), con \(n \in \mathbb{N}\).  </li>
+</ul>
+<p>Interpretación de los doblamientos:  </p>
+<ul>
+<li>\(n = 2\): dualidad materia/antimateria y carga eléctrica  </li>
+<li>\(n = 3\): carga de color y confinamiento  </li>
+</ul>
+<p>Este enfoque unifica lo <strong>continuo</strong> (la línea de mundo) y lo <strong>discreto</strong> (los doblamientos), ofreciendo un marco aritmogeométrico para las simetrías fundamentales.</p>
+<hr />
+<h2>2. La línea de mundo como cilindro</h2>
+<p>Sea una partícula cuya historia temporal se describe como un <strong>cilindro espacio-temporal</strong>, llamado \(\Gamma\).  </p>
+<p>\[\Gamma = \{ (x, y, z, t) \mid (x, y, z) \in \Sigma(t), \ t \in \mathbb{R} \}\]</p>
+<p><strong>Descripción verbal para transcripción:</strong></p>
+<ul>
+<li>\(\Gamma\) es el conjunto de todos los cuádruples \((x, y, z, t)\), donde \(t\) recorre todos los números reales.  </li>
+<li>Para cada instante \(t\), la partícula ocupa la sección espacial \(\Sigma(t)\) en el espacio tridimensional.  </li>
+<li>Conceptualmente, \(\Sigma(t)\) representa la localización de la partícula en R³ en ese instante.  </li>
+<li>La partícula no aparece ni desaparece: existe en todos los instantes de \(\Gamma\).  </li>
+</ul>
+<p><strong>Propiedades clave:</strong></p>
+<ol>
+<li>Todos los puntos de \(\Gamma\) son reales, independiente del instante de observación \(t_0\).  </li>
+<li>Cada instante \(t_0\) define un <strong>corte observable</strong>, \(\Sigma(t_0)\).  </li>
+<li>La existencia completa se extiende a lo largo de toda la historia temporal.</li>
+</ol>
+<hr />
+<h2>3. Doblamientos discretos del espacio-tiempo</h2>
+<p>Se definen transformaciones discretas:</p>
+<p>\[T_n : \mathbb{R}^4 \rightarrow M_n, \quad n \in \mathbb{N}, n \ge 1\]</p>
+<p><strong>Verbalización:</strong></p>
+<ul>
+<li>Cada \(T_n\) toma el espacio-tiempo completo y genera un nuevo “pliegue” o simetría, denotado \(M_n\).  </li>
+<li>Cada \(T_n\) actúa sobre toda la línea de mundo \(\Gamma\), no solo en un instante.  </li>
+<li>Las propiedades físicas emergen de estos pliegues.</li>
+</ul>
+<h3>3.1 Nivel n = 1</h3>
+<ul>
+<li>Espacio-tiempo plano, sin doblamientos.  </li>
+<li>La línea de mundo existe, pero no hay polaridad ni color.</li>
+</ul>
+<h3>3.2 Nivel n = 2: doblamiento temporal</h3>
+<ul>
+<li>Se introduce un desdoblamiento sobre la dimensión temporal: \(t \mapsto t^+\) y \(t \mapsto t^-\).  </li>
+<li>Esto genera:</li>
+<li>Dualidad materia / antimateria  </li>
+<li>Polaridad eléctrica \(+/-\)  </li>
+<li>
+<p>Simetría U(1)  </p>
+</li>
+<li>
+<p><strong>Verbalización de la ecuación:</strong><br />
+  “Cada tiempo t se divide en dos ramas, t positivo y t negativo, representando materia y antimateria”.</p>
+</li>
+</ul>
+<h3>3.3 Nivel n = 3: doblamiento espacial</h3>
+<ul>
+<li>Involucra las tres direcciones espaciales \(x, y, z\).  </li>
+<li>Cada dirección genera un <strong>modo discreto de acoplamiento</strong> con la existencia temporal de la partícula.  </li>
+<li>Estos tres modos corresponden a los <strong>tres colores</strong> de la QCD: rojo, verde y azul.  </li>
+</ul>
+<p><strong>Confinamiento:</strong> solo la combinación de los tres modos reproduce la simetría completa y es observable.  </p>
+<ul>
+<li><strong>Verbalización de la restricción topológica:</strong><br />
+  Sigma_completo(t) = Sigma_rojo(t) ∪ Sigma_verde(t) ∪ Sigma_azul(t)<br />
+  “La unión de las tres secciones de color en cada instante t es la forma observable de la partícula.”</li>
+</ul>
+<hr />
+<h2>4. Correspondencia con grupos de simetría</h2>
+<table>
+<thead>
+<tr>
+<th>Nivel n</th>
+<th>Doblado sobre</th>
+<th>Grupo de simetría</th>
+<th>Manifestación física</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Ninguno</td>
+<td>—</td>
+<td>Espacio-tiempo plano</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Dimensión temporal</td>
+<td>U(1)</td>
+<td>Carga eléctrica, materia/antimateria</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Tres dimensiones espaciales</td>
+<td>SU(3)</td>
+<td>Carga de color, confinamiento</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Espacio-tiempo completo</td>
+<td>?</td>
+<td>Posible unificación o gravitación cuántica</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Cada \(T_n\) se interpreta como <strong>fibrado principal</strong> con grupo estructural \(G_n\).  </li>
+<li>Los generadores de SU(3) se corresponden con las tres dimensiones espaciales x, y, z.</li>
+</ul>
+<p><strong>Verbalización:</strong></p>
+<ul>
+<li>Un fibrado principal es un objeto que asigna a cada punto de \(\mathbb{R}^4\) un conjunto de fibras con simetría \(G_n\).  </li>
+<li>La acción de \(G_n\) sobre la fibra determina cómo las propiedades físicas (como color) se manifiestan.</li>
+</ul>
+<hr />
+<h2>5. Formalización del confinamiento</h2>
+<p>Sea Sigma(t) la sección espacial de un quark con color \(c_i\).  </p>
+<ul>
+<li>Solo la combinación de los tres colores es observable:</li>
+</ul>
+<p>\[\Sigma_{\text{completo}}(t) = \Sigma_{\text{rojo}}(t) \cup \Sigma_{\text{verde}}(t) \cup \Sigma_{\text{azul}}(t)\]</p>
+<ul>
+<li><strong>Verbalización:</strong><br />
+  “Sigma completo en tiempo t es la unión de las secciones de color rojo, verde y azul. Solo esta combinación puede ser observada físicamente; un color aislado no puede existir.”</li>
+</ul>
+<hr />
+<h2>6. Consecuencias y predicciones</h2>
+<ol>
+<li>Interpretación geométrica del confinamiento de color.  </li>
+<li>Relación directa entre tridimensionalidad del espacio y carga de color.  </li>
+<li>Constantes de acoplamiento como invariantes topológicos de los doblamientos.  </li>
+<li>Marco conceptual para extensiones n &gt; 3 y posible unificación con gravitación cuántica.</li>
+</ol>
+<hr />
+<h2>7. Continuidad y discreción</h2>
+<ul>
+<li>La línea de mundo Gamma es continua en R4.  </li>
+<li>Los doblamientos T_n introducen <strong>niveles discretos</strong> que generan simetrías y propiedades observables.  </li>
+<li>Lo continuo (Gamma) y lo discreto (doblamientos) se combinan en un <strong>marco aritmogeométrico</strong>.</li>
+</ul>
+<hr />
+<h2>8. Conclusión</h2>
+<ul>
+<li>La partícula es un <strong>cilindro espacio-temporal</strong>, real en todos los instantes.  </li>
+<li>Materia/antimateria, polaridad eléctrica y color emergen de la geometría del espacio-tiempo y de sus doblamientos discretos.  </li>
+<li>La propuesta unifica continuidad y discreción y ofrece una interpretación geométrica de las simetrías fundamentales.</li>
+</ul>
+<blockquote>
+<p>"El espacio no contiene a la materia; la materia es la geometría misma, doblada a lo largo de toda su historia temporal."</p>
+</blockquote>
+<h1>Esquema narrativo completo: partículas, antipartículas y reducción energética</h1>
+<h2>1. Introducción</h2>
+<ul>
+<li>Se propone un marco geométrico de partículas en el que cada partícula se representa como un cilindro espacio-temporal en cuatro dimensiones reales, no como un punto.  </li>
+<li>Este marco describe la persistencia temporal y la interacción espacial de partículas y antipartículas de manera continua.  </li>
+<li>Los postulados son consistentes con la relatividad y la física de partículas, y ofrecen un enfoque novedoso para modelar la aniquilación y la transformación energética.</li>
+</ul>
+<hr />
+<h2>2. Postulados fundamentales</h2>
+<h3>2.1 Línea de mundo y sección espacial</h3>
+<ul>
+<li>Cada partícula tiene una línea de mundo.  </li>
+<li>La primera partícula tiene la línea de mundo llamada Gamma uno. Gamma uno consiste en todos los cuádruples de la forma: posición X, posición Y, posición Z, y tiempo t, para todos los valores reales de t.  </li>
+<li>La segunda partícula tiene la línea de mundo Gamma dos, definida de forma análoga.  </li>
+<li>La sección espacial de la primera partícula en un instante t se llama Sigma uno de t.  </li>
+<li>La sección espacial de la segunda partícula en el mismo instante se llama Sigma dos de t.  </li>
+<li>Para casi todo tiempo t, Sigma uno de t y Sigma dos de t no se superponen, es decir, no hay coincidencia completa en el espacio tridimensional.</li>
+</ul>
+<h3>2.2 Reducción energética de la estructura espacial</h3>
+<ul>
+<li>Si existe un instante crítico t crítico tal que Sigma uno de t crítico es igual a Sigma dos de t crítico, ocurre la <strong>reducción energética de la estructura espacial</strong> o <strong>expansión resolutiva del espacio particular</strong>.  </li>
+<li>La sección espacial se transforma, liberando energía, mientras la dimensión temporal persiste.</li>
+</ul>
+<h3>2.3 Función de persistencia temporal f</h3>
+<ul>
+<li>La función f toma la unión de las líneas de mundo de las dos partículas y produce la línea de mundo remanente, llamada Gamma remanente.  </li>
+<li>Esto asegura que la existencia temporal continúa aun cuando la estructura espacial se transforma.  </li>
+<li>La función f también determina cómo se distribuye la energía liberada a lo largo de la línea de mundo remanente.</li>
+</ul>
+<h3>2.4 Aplicación a partículas y antipartículas</h3>
+<ul>
+<li>Partículas y antipartículas son estructuras complementarias.  </li>
+<li>Si Sigma de la partícula coincide con Sigma de la antipartícula en t crítico, ocurre la reducción energética de la estructura espacial.  </li>
+<li>Esto formaliza geométricamente la aniquilación de materia y antimateria y la liberación de energía.</li>
+</ul>
+<hr />
+<h2>3. Energía liberada</h2>
+<ul>
+<li>Sea rho la densidad de energía asociada a la sección espacial en el instante crítico t crítico.  </li>
+<li>La energía local en el instante crítico se obtiene sumando toda la densidad de energía en la sección espacial coincidente.  </li>
+<li>Para partículas con masas m uno y m dos, la densidad de energía se aproxima a la suma de las masas multiplicada por la velocidad de la luz al cuadrado, concentrada en la posición de coincidencia.  </li>
+<li>La energía total liberada se aproxima a la suma de las masas por c al cuadrado: energía liberada aproximadamente igual a (m uno más m dos) por c al cuadrado.  </li>
+</ul>
+<p><strong>Interpretación narrativa:</strong><br />
+- Toda la masa de las partículas se convierte en energía en el instante de coincidencia espacial.</p>
+<hr />
+<h2>4. Distribución temporal de la energía</h2>
+<ul>
+<li>La función f permite distribuir la energía liberada a lo largo de la línea de mundo remanente.  </li>
+<li>Antes del instante crítico t crítico, la energía liberada es cero.  </li>
+<li>Después de t crítico, la función f indica qué fracción de la energía se libera en cada instante.  </li>
+<li>Esto permite modelar una liberación progresiva o gradual de la energía en el tiempo.</li>
+</ul>
+<hr />
+<h2>5. Consecuencias y aportes</h2>
+<ol>
+<li>Formalización geométrica de partículas y antipartículas como cilindros espacio-temporales, incluyendo su historia temporal completa.  </li>
+<li>Exclusión espacial con persistencia temporal, evitando superposición completa mientras se mantiene la continuidad temporal.  </li>
+<li>Reducción energética de la estructura espacial, ofreciendo un marco geométrico para la aniquilación de materia-antimateria.  </li>
+<li>Función f de persistencia temporal, novedosa para modelar la redistribución de energía a lo largo del tiempo.  </li>
+<li>Estimación geométrica de energía liberada, consistente con E igual a m por c al cuadrado.  </li>
+<li>Aplicación conceptual a física de alta energía y cosmología, útil para colisiones extremas y densidades altas.</li>
+</ol>
+<hr />
+<h2>6. Potencial impacto</h2>
+<ul>
+<li>Este marco proporciona un <strong>nuevo enfoque conceptual y geométrico</strong> para la física teórica.  </li>
+<li>Puede inspirar simulaciones avanzadas de interacción de partículas y antipartículas considerando cilindros espacio-temporales completos.  </li>
+<li>Ofrece herramientas para explorar límites de densidad extrema, fusión, redistribución de energía y continuidad temporal en sistemas de partículas.</li>
+</ul>
+<hr />
+<h2>7. Conclusión</h2>
+<ul>
+<li>Se combinan relatividad, conservación de energía y teoría de partículas en un <strong>modelo geométrico riguroso y novedoso</strong>.  </li>
+<li>Se introducen postulados claros: exclusión espacial, reducción energética de la estructura espacial y persistencia temporal.  </li>
+<li>Se conecta directamente con fenómenos físicos conocidos, pero aporta <strong>una interpretación geométrica más completa</strong>, accesible para futuras investigaciones teóricas.</li>
+</ul>
+</div>
+</body>
+</html>
