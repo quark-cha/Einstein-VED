@@ -1,10 +1,10 @@
 """Gestor Git local de Víctor Estrada Díaz. https://estradad.es/licencia.php
-Código HL3 y condiciones éticas del autor. No publica automáticamente.
+Código HL3 y condiciones éticas del autor. Actualización automática solo mediante --actualizar, tras publica.py.
 """
 from pathlib import Path, PurePosixPath
 import os, re, subprocess, sys, json, importlib.util
 
-VERSION = '2026-12-14.2'
+VERSION = '2026-12-17.1'
 DENIED_DIRS = {'privado','privada','private','correos','conversaciones','credenciales',
               'secrets','respaldos','backups','bck','tmp','temp','logs','__pycache__',
               'venv','env','mi_entorno_virtual','node_modules','ejecuciones','src-ved','desarrollo'}
@@ -147,6 +147,10 @@ def fetch(root):
 
 def push(root):
     root=check_root(root); url=remote(root)
+    spec=importlib.util.spec_from_file_location('acuerdos_envio_manual', root/'proyecto/actualizacion_git.py')
+    agreements=importlib.util.module_from_spec(spec);spec.loader.exec_module(agreements)
+    policy=agreements.cargar(root/'proyecto/acuerdos_publicacion.py', 'politica_envio_manual')
+    _, channel=agreements.comprobar_destino(root, sys.modules[__name__], policy)
     reject_staged(root)
     branch=decode(git(root,'branch','--show-current'))
     if not branch: raise ErrorSeguro('No hay una rama activa.')
@@ -161,7 +165,7 @@ def push(root):
     commits=decode(git(root,'rev-list',*revisions)).splitlines()
     # Examinar todos los árboles que se enviarían, no solo el último estado.
     for c in commits:
-        bad=[p for p in paths(root,'ls-tree','-r','--name-only','-z',c) if forbidden(p)]
+        bad=[p for p in paths(root,'ls-tree','-r','--name-only','-z',c) if forbidden(p) or policy.motivo_acuerdo(root/p, channel) or (channel == 'github_publico' and policy.motivo_restriccion_publica(root/p))]
         if bad: raise ErrorSeguro('El historial pendiente contiene material excluido: '+', '.join(bad[:5])+'. No se envía.')
     if not commits: print('No hay commits nuevos para enviar.'); return
     print(f'Destino: {url}\nRama: {branch}\nCommits pendientes: {len(commits)}')
@@ -174,6 +178,10 @@ def push(root):
 def main(root=None,argv=None):
     root=Path(root or Path(__file__).resolve().parent.parent)
     args=list(sys.argv[1:] if argv is None else argv)
+    if args == ['--actualizar']:
+        spec=importlib.util.spec_from_file_location('actualizacion_git_autorizada', root/'proyecto/actualizacion_git.py')
+        module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+        module.actualizar(root, sys.modules[__name__]);return 0
     if args:
         if args==['--comprobar']:
             status(root); return 0

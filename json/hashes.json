@@ -1,5 +1,4 @@
 {
-  "aval.json": "5f3a687985d0189c9c77651f2ea96439",
   "EN_00_Einstein-VED.json": "00d3e15df54648911798b2a4e1b93d71",
   "EN_01_Resumen_Ejecutivo.json": "bd6b441a6d475caf957a2c48d462c92d",
   "EN_02_Base_Matematica_Intro.json": "9cbea630c71deca86943d6f14bd1efae",
@@ -53,10 +52,8 @@
   "IT_10_Apendice_Prueba_Matematica.json": "9831c7cb07e788dae6b60374a4a7e250",
   "IT_11_Apendice_Desarrollo_Completo.json": "c10e78262a7c745f4019690d949290c6",
   "IT_TOT_EINSTEIN-VED.json": "0ce3c174ff970852df793574bd6a8fe1",
-  "original.json": "6fd9451764a498c1b9f260131b32ab37",
   "OSF-desc.json": "f5d9326dcb793e22d8a87549f5b32b97",
   "readme.json": "4da03d32d759d7546dc10a9d8f0ce41f",
-  "registro_einstein_ved_limpio.json": "6e49727a30402e53b8d02b3804468ad2",
   "Relatividad_hologr\u00e1fica.json": "f0598bc02d4dd27f3d6e295c5eb951f6",
   "RG_y_Einstein-VED.json": "362790b328b05c34d6f767be4c2ea576"
 }
