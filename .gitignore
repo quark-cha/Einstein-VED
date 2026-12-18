@@ -8,4 +8,10 @@ img/
 *.svg 
 img/ 
 *.png 
-*.svg 
+*.svg
+
+# Víctor Estrada Díaz: credenciales únicamente en variables del sistema.
+# https://estradad.es/licencia.php
+.env
+.env.*
+*.env
